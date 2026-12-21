@@ -70,7 +70,7 @@ Pas de magie
 
 
 Battez l'ennemi le plus vite possible sans compter le nombre de PM utilisés.
-Privilégie l'affaiblissement de l'ennemi{315}et les altérations d'état
+Privilégie l'affaiblissement de l'ennemi et les altérations d'état
 Combattez en utilisant différents sorts et aptitudes de soutien.
 Faites attention aux PV de vos coéquipiers.
 Combattez sans utiliser de PM.
@@ -93,7 +93,7 @@ Oui{315}Non
 
 
 
-Impossible d'accéder aux données.{315}Éteignez la console et réinsérez la carte de jeu.
+Impossible d'accéder aux données. Éteignez la console et réinsérez la carte de jeu.
 
 
 
@@ -110,13 +110,13 @@ Impossible d'accéder aux données.{315}Éteignez la console et réinsérez la c
 
 
 Annuler
-Niveau F
-Niveau E
-Niveau D
-Niveau C
-Niveau B
-Niveau A
-Niveau X
+Rang F
+Rang E
+Rang D
+Rang C
+Rang B
+Rang A
+Rang X
 
 
 

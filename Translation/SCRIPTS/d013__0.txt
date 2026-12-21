@@ -82,7 +82,7 @@ STORE 0x18 0x1 0x40000000 0x2 0x41200000
 SYS_02 0x8 
 SYS_03 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} escorte Eugène et le Dr Flappy jusqu'à l'Albatros...{PAGE}"
+SAY "{COLOR=2}{E321}{NAME} escorte Eugène et le Dr Flappy jusqu'à l'Albatros..."
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x431e0000
@@ -154,11 +154,11 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}L'importance historique de cette découverte est phénoménale...{PAGE}{WAIT}{CLEAR}Imaginez... un Championnat des Dresseurs ici, sur cette île perdue！{PAGE}"
+SAY "{VOICE=07}L'importance historique de cette découverte est phénoménale...{WAIT}{CLEAR}Imaginez... un Championnat des Dresseurs ici, sur cette île perdue！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Si je ne m'abuse, ces taupes en savent plus qu'elles ne le laissent paraître.{PAGE}"
+SAY "{VOICE=07}Si je ne m'abuse, ces taupes en savent plus qu'elles ne le laissent paraître."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
@@ -194,11 +194,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x428c0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Pas si vite, mon p'tit gars！{PAGE}{WAIT}{CLEAR}Ta mère ne t'a donc pas dit de ne jamais faire confiance à une taupe？{PAGE}"
+SAY "{VOICE=07}Pas si vite, mon p'tit gars！{WAIT}{CLEAR}Ta mère ne t'a donc pas dit de ne jamais faire confiance à une taupe？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}On n'a pas le temps de se rouler dans la poussière avec une bande de taupes.{PAGE}{WAIT}{CLEAR}On a encore des passagers à sauver, je te signale！"
+SAY "{VOICE=07}On n'a pas le temps de se rouler dans la poussière avec une bande de taupes.{WAIT}{CLEAR}On a encore des passagers à sauver, je te signale！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -218,11 +218,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42c20000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Messieurs, voyons, restons courtois！{PAGE}{WAIT}{CLEAR}Bien, vous avez tous les deux d'excellents arguments...{PAGE}"
+SAY "{VOICE=03}Messieurs, voyons, restons courtois！{WAIT}{CLEAR}Bien, vous avez tous les deux d'excellents arguments..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}... mais je crains que toute cette agitation ne m'ait épuisé.{PAGE}"
+SAY "{VOICE=03}... mais je crains que toute cette agitation ne m'ait épuisé."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

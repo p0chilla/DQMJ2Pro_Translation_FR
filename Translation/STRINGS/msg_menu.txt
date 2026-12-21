@@ -38,7 +38,7 @@ Att.
 Déf.
 Agil.
 Sag.
-Niveau
+Rang
 Taille
 Exp.
 Max. PV
@@ -48,7 +48,7 @@ Max. PM
 Type
 Attributs
 Résistances
-Compétences
+Compét.
 É
 Aucun
 Monstres
@@ -61,7 +61,7 @@ Infos
 Caract.
 Oui
 Non
-Compétences
+Compét.
 Jeter
 Durée de jeu：
 OK
@@ -70,7 +70,7 @@ Monstre A
 Monstre B
 Confirmer
 Points
-Encore {322} points pour{315}apprendre：{324}
+Encore {322} points pour apprendre{315}{324}
 {31c}1Compétence améliorée！{31c}{00}{315}{30b}T
 Points
 Meilleure arme
@@ -103,7 +103,7 @@ Combat standard
 Aucun
 Veuillez donner un nom au héros.
 Veuillez nommer ce monstre.
-Changez le nom de {30b}.
+Changez le nom de {30b}{00}.
 Veuillez donner un nom à votre équipe.
 Continuer
 Nouvelle partie
@@ -118,7 +118,7 @@ Charger
 {23a} Enclos des monstres
 OK
 Annuler
-Dragon Quest Monsters : Joker 2
+Dragon Quest Monsters： Joker 2
 Aucune sauvegarde
 {322} en stock
 , etc.
@@ -139,14 +139,14 @@ Détenue par monstres sauvages.
 ☆☆☆☆☆☆☆
 ☆PROFESSIONAL☆
 Statut
-Attaque {322}
-Défense {322}
-Agilité {322}
-Sagesse {322}
-Isolation {322}
+Attaque
+Défense
+Agilité
+Sagesse
+Isolation
 Intoxiqué
 Vexé
-Tension {322}
+Tension
 Paralysé
 Endormi
 Confus
@@ -213,44 +213,44 @@ Infos
 
 
 F
-É
+E
 D
 C
 B
 A
 S
 X
-？？
+??
 Indiscriminé
-Niveau
+Rang
 F～D 
 C～A 
 S/X
-{321}{30b}{00} s'équipe de {328}！
+Équipé： {328}！
 Ceci peut être utilisé encore {322} fois！{315}L'utiliser maintenant？
-{321}L'équipe de {30f} récupère des PV！
-Personne dans l'équipe de {30f} n'utilise de magie de soins.
-{321}L'équipe de {30f} possède déjà le maximum de PV！
-L'équipe de {30f} récupère l'intégralité de ses PV et de ses PM！
-L'équipe de {30f} possède déjà le maximum de PV et de PM！
-Ceci ne peut être utilisé avant le retour de {30f} à l'Albatros.
+Les PV de l'équipe sont restaurés！
+Personne dans l'équipe n'utilise de magie de soins.
+L'équipe possède déjà le maximum de PV！
+L'équipe récupère tous ses PV et PM！
+L'équipe possède déjà le maximum de PV et de PM！
+Ceci ne peut être utilisé avant le retour à l'Albatros.
 Sauvegarde en cours...{315}N'éteignez pas la console.
 Sauvegarde terminée！
 Retour à l'écran titre.
 {321}{30b}{00} apprend{315}{31c}1{30b}T{31c}{00}！
-{321}Pour {30b}{00}, {30b}z devient {31c}1{30b}T{31c}{00}！
-{321}{30b}{00} maîtrise déjà {31c}T{30b}T{31c}{00}.
+Pour {321}{30b}{00}, {30b}z devient {31c}1{30b}T{31c}{00}！
+Aptitude déjà connue： {31c}T{30b}T{31c}{00}.
 {321}{30b}{00} maîtrise déjà {31c}T{30b}z{31c}{00}.
 
 
 Ceci ne peut être utilisé pour l'instant.
-{321}{30b}{00} n'a aucune aptitude{315}utilisable hors combat.
+Aucune aptitude utilisable hors combat.
 
 PM insuffisants！
 
 
 
-Mais impossible de ressusciter {30b}.
+Mais impossible de ressusciter {30b}{00}.
 
 
 Classés par famille！
@@ -258,8 +258,8 @@ Classés par niveau！
 Classés par niveau de compétition！
 Chargement en cours...{315}N'éteignez pas la console.
 Chargement des données réussi！
-Impossible d'accéder aux données.{315}Éteignez la console et réinsérez la carte de jeu.
-Un journal existe déjà.{315}Le journal actuel sera écrasé si vous sauvegardez.
+Impossible d'accéder aux données. Éteignez la console et réinsérez la carte de jeu.
+Un journal existe déjà.Le journal actuel sera écrasé si vous sauvegardez.
 Il y a encore {322} objets cachés dans cette zone.
 Il se peut que votre équipe présente des données de monstres non autorisées.{315}Veuillez la réorganiser.
 Il n'y a aucun objet caché dans cette zone.
@@ -303,7 +303,7 @@ Manuel du dresseur
 Monstrequinque
 Combats tombola
 Affichez des informations sur l'équipe
-Terminez l'attribution des{315}points de compétence.
+Terminez l'attribution des points de compétence.
 
 
 
@@ -359,14 +359,14 @@ Retournez à l'écran précédent.
 
 
 
-{321}{30b}{00} obtient {322} points{315}de compétence！
-{321}Le {30b}T de {30b}{00} augmente{315}de {322} points.
+{321}{30b}{00} obtient {30b}z points de compétence！
+{321}{30b}{00} voit son {30b}T augmenter de {30b}z points.
 
 
 
-Le prochain combat devrait faire{315}apparaître un monstre {30b}{00}.
+Le prochain combat devrait faire apparaître un monstre {30b}{00}.
 {321}{30b}{00} apprend{315}{30b}T！
-{321}{30b} possède trop de compétences. Choisissez-en une à oublier.
+Trop de compétences！ Choisissez-en une à oublier.
 
 {321}{30b}{00} oublie {30b}T et apprend {30b}z！
 
@@ -394,14 +394,13 @@ L'Exp de {30b}{00}{315}avant le prochain niveau{315}n'est plus que de 1！
 
 
 
-Utiliser un ticket métal pour{315}se rendre dans la zone métal？{315}Confirmer？
-{30f} a utilisé{315}un ticket métal！
+Utiliser un ticket métal pour se rendre dans la Métallo-Ménagerie？
+{30f} a utilisé un ticket métal！
 Impossible d'utiliser le ticket métal ici.{315}Essayez de l'utiliser ailleurs！
 Oui
 Non
 Commencer
 Annuler
-
 
 
 

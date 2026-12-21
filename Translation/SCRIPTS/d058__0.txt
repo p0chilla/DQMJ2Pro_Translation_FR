@@ -715,7 +715,7 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Félicie Fleurdelys"
-SAY "{VOICE=08}Mmpf. Visiblement, même un dresseur amateur comme vous a de la ressource.{PAGE}"
+SAY "{VOICE=08}Ha, heureusement que je suis tombée sur ce feu de camp de monstres, pas vrai？"
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x0 0x41400000
 STORE 0x18 0x1 0x3f800000 0x2 0x42d20000
@@ -725,7 +725,7 @@ STORE 0x18 0x1 0x0 0x0 0x41400000
 STORE 0x18 0x1 0x3f800000 0x2 0x42d40000
 SYS_18 0x8 
 SETNAME "Félicie Fleurdelys"
-SAY "{VOICE=08}Mais je vous en prie, dites-moi où vous avez réussi à trouver une torche.{PAGE}"
+SAY "{VOICE=08}Oui, oui. Ne faites pas attention à moi. Ce n'était rien. Ne vous inquiétez pas. De rien."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x42700000
@@ -740,7 +740,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x437a0000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x41a00000
 SETNAME "Félicie Fleurdelys"
-SAY "{VOICE=08}Alors ces traces menaient à un monstre qui prépare des feux de bois...{PAGE}"
+SAY "{VOICE=08}Bref, si vous suivez ces grosses empreintes, vous le trouverez vous aussi."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Félicie Fleurdelys"

@@ -4,7 +4,7 @@ Corps d'acier
 Tensio-actif
 Double dose
 Avantage critique
-Laminage
+Brise-métal
 Droit au but
 Dernier mot
 Prems
@@ -58,9 +58,9 @@ Quiquequoi
 Titillor
 Désenchantement
 Protection critique parfaite
-Sorts de prix
+Sorts coûteux
 Attallergie
-Somnambulle
+Somnambule
 Paralysite
 Frénésie
 Volonté de fer
@@ -192,7 +192,7 @@ Pré-Sceau magique
 Tilt incertain
 Vent contraire incertain
 Sceau magique incertain
-Tension super rare
+Super tension rare
 Isolation rare
 Brume de bataille rare
 

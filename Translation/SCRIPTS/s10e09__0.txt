@@ -740,19 +740,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_26d8
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2770
 L_26d8:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2730
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2770
 L_2730:
 JMP_REL L_2738
 L_2738:
 JMP_ABS 0xc L_2744
 L_2744:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2770
 L_2770:
 WAIT 0x10 0x2 0x42340000
@@ -764,7 +764,7 @@ JMP_IFNOT 0xc L_2c5c
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40400000
 JMP_IFNOT 0xc L_293c
-SAY "{COLOR=2}Le minerai mystère est en fait un monstre qui en avait pris l'apparence！"
+SAY "{COLOR=2}Surprise！{BREAK}Le minerai mystère est en fait un monstre！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x3f800000
@@ -783,7 +783,7 @@ JMP_ABS 0xc L_2c50
 L_293c:
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40800000
 JMP_IFNOT 0xc L_2c50
-SAY "{COLOR=2}Le sac est en fait un monstre déguisé！"
+SAY "{COLOR=2}Surprise！{BREAK}Le sac est en fait un monstre déguisé！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x42c80000
@@ -839,19 +839,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_2d58
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2df0
 L_2d58:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2db0
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2df0
 L_2db0:
 JMP_REL L_2db8
 L_2db8:
 JMP_ABS 0xc L_2dc4
 L_2dc4:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2df0
 L_2df0:
 WAIT 0x10 0x2 0x42340000
@@ -1223,7 +1223,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f19999a
 SYS_54 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} et son équipe{BREAK}récupèrent toute leur vitalité."
+SAY "{COLOR=2}Toute l'équipe est guérie."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1234,7 +1234,7 @@ L_44b0:
 JMP_ABS 0xc L_44bc
 L_44bc:
 SYS_42 0x8 
-SAY "{COLOR=2}Pas de réaction.{PAGE}{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
+SAY "{COLOR=2}Pas de réaction.{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1345,7 +1345,7 @@ STORE 0x18 0x0 0x426c0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x426c0000 0x2 0x0
 JMP_IFNOT 0xc L_4c7c
 SYS_42 0x8 
-SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{PAGE}{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses.{PAGE}"
+SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
@@ -1378,13 +1378,13 @@ SYS_A4 0x8
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41400000
 JMP_IFNOT 0xc L_4fb4
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportation！"
+SAY "{COLOR=2}{NAME} apprend le sort Téléportation！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de rejoindre en un instant une zone déjà visitée.{PAGE}"
+SAY "{COLOR=2}Ce sort permet à {NAME} de se téléporter dans les régions déjà visitées！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Sauf en de rares endroits, elle s'utilise partout, grottes comprises."
+SAY "{COLOR=2}{NAME} peut l'utiliser presque partout, même dans les cavernes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1421,7 +1421,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} peut désormais utiliser le sort Soigner tous！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Ce sort de guérison lui permet de restaurer tous les PV de son équipe！"
+SAY "{COLOR=2}Cette aptitude lui permet de restaurer tous les PV de son équipe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1444,7 +1444,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Détectrésor！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés alentour."
+SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés aux alentours."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1461,10 +1461,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportaïaut！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！{PAGE}"
+SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne.{PAGE}"
+SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Si vous apercevez un téléportail,{BREAK}examinez-le donc sans attendre."
@@ -1488,10 +1488,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} obtient le Monstrequinque！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe.{PAGE}"
+SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Contient trois doses.{PAGE}{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
+SAY "{COLOR=2}Contient trois doses.{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3299,22 +3299,22 @@ STORE 0x18 0x1 0x0 0x2 0x41d80000
 SYS_27 0x8 
 STORE 0x18 0x0 0x42b00000 0x1 0x0
 SYS_42 0x8 
-SETNAME "GJ"
+SETNAME "Eugène Étik"
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x0
 JMP_IFNOT 0xc L_cf8c
-SAY "{VOICE=03}Oh！ Vous voilà enfin, jeune homme！{BREAK}Cela fait un moment que je vous cherche！{PAGE}"
+SAY "{VOICE=03}Oh！ Vous voilà enfin, jeune homme！{BREAK}Cela fait un moment que je vous cherche！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}La première fois que je me suis égaré{BREAK}ici, j'étais trop troublé pour agir...{PAGE}"
+SAY "{VOICE=03}La première fois que je me suis égaré{BREAK}ici, j'étais trop troublé pour agir..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais à mon réveil, allez savoir pourquoi,{BREAK}l'envie de vous affronter m'a pris.{PAGE}"
+SAY "{VOICE=03}Mais à mon réveil, allez savoir pourquoi,{BREAK}l'envie de vous affronter m'a pris."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Le sang du dresseur que j'étais jadis{BREAK}doit bouillir encore dans mes veines.{PAGE}"
+SAY "{VOICE=03}Le sang du dresseur que j'étais jadis{BREAK}doit bouillir encore dans mes veines."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Alors voilà, qu'en dites-vous？{BREAK}Un petit combat de dresseurs avec moi？{PAGE}"
+SAY "{VOICE=03}Alors voilà, qu'en dites-vous？{BREAK}Un petit combat de dresseurs avec moi？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Battez-moi et vous aurez une récompense！{BREAK}Alors, on s'affronte tout de suite？{VOICE=09}"
@@ -3334,7 +3334,7 @@ JMP_ABS 0xc L_d0a8
 L_d018:
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x40000000
 JMP_IFNOT 0xc L_d0a8
-SAY "{VOICE=03}Oh, jeune homme！ On se retrouve！{BREAK}Alors, un combat de dresseurs avec moi？{VOICE=09}"
+SAY "{VOICE=03}Oh, jeune homme！ On se retrouve！{BREAK}Alors, envie d'un combat？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_d0a8
@@ -3351,7 +3351,7 @@ L_d128:
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x3f800000
 JMP_IFNOT 0xc L_d230
 L_d14c:
-SAY "{VOICE=03}Bien, bien！ Vous acceptez donc！{PAGE}"
+SAY "{VOICE=03}Bien, bien！ Vous acceptez donc！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Un combat de dresseurs, ça faisait un bail.{BREAK}Soyez un peu indulgent, hein."
@@ -3364,7 +3364,7 @@ JMP_ABS 0xc L_d2f4
 L_d230:
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x40000000
 JMP_IFNOT 0xc L_d2f4
-SAY "{VOICE=03}Ho ho ho！{BREAK}Voilà qui est parlé！{PAGE}"
+SAY "{VOICE=03}Ho ho ho！{BREAK}Voilà qui est parlé！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Allez, c'est parti！{BREAK}Moi, je ne retiendrai pas mes coups！"
@@ -3381,7 +3381,7 @@ JMP_REL L_d340
 L_d340:
 JMP_ABS 0xc L_d34c
 L_d34c:
-SAY "{VOICE=03}... Ah, je vois, je vois.{BREAK}Vous avez sûrement d'autres choses à faire.{PAGE}"
+SAY "{VOICE=03}... Ah, je vois, je vois.{WAIT}{CLEAR}Vous avez sûrement d'autres choses à faire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Ça me rend un brin nostalgique,{BREAK}mais ne vous en faites pas pour moi."
@@ -3498,11 +3498,11 @@ STORE 0x18 0x1 0x0 0x2 0x40400000
 SYS_24 0x8 
 STORE 0x18 0x0 0x42bc0000 0x1 0x0
 SYS_42 0x8 
-SETNAME "GJ"
-SAY "{VOICE=03}Bon sang de bonsoir！ J'ai perdu！{BREAK}Vous êtes vraiment fort, jeune homme.{PAGE}"
+SETNAME "Eugène Étik"
+SAY "{VOICE=03}Bon sang de bonsoir！ J'ai perdu！{BREAK}Vous êtes vraiment fort, jeune homme."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Tenez, pour me remercier de ce bon moment,{BREAK}je vais vous offrir un de mes monstres.{PAGE}"
+SAY "{VOICE=03}Tenez, pour me remercier de ce bon moment,{WAIT}{CLEAR}je vais vous offrir un de mes monstres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Voulez-vous un spécimen de la collection{BREAK}de monstres attrayants d'Eugène？{VOICE=09}"
@@ -3700,7 +3700,7 @@ JMP_REL L_e9f0
 L_e9f0:
 JMP_ABS 0xc L_e9fc
 L_e9fc:
-SAY "{VOICE=03}Allons！ Cessez de vous jouer d'un vieillard！{BREAK}Prenez celui que j'ai choisi！ Tenez！"
+SAY "{VOICE=03}Allons！ Cessez de vous jouer d'un vieillard！{WAIT}{CLEAR}Prenez celui que j'ai choisi！ Tenez！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3848,13 +3848,13 @@ STORE 0x18 0x1 0x0 0x2 0x41e00000
 SYS_27 0x8 
 STORE 0x18 0x0 0x42b80000 0x1 0x0
 SYS_42 0x8 
-SETNAME "GJ"
+SETNAME "Eugène Étik"
 CMP_LE 0x18 0x0 0x42b80000 0x2 0x40400000
 JMP_IFNOT 0xc L_f5b4
-SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment.{PAGE}"
+SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Bien. Je vais errer quelque temps{BREAK}en quête de monstres plus puissants.{PAGE}"
+SAY "{VOICE=03}Bien. Je vais errer quelque temps{BREAK}en quête de monstres plus puissants."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Revenez me trouver demain, jeune homme.{BREAK}Je vous attendrai avec impatience."
@@ -3866,7 +3866,7 @@ JMP_REL L_f5bc
 L_f5bc:
 JMP_ABS 0xc L_f5c8
 L_f5c8:
-SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment.{PAGE}"
+SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Bien. Nous nous sommes bien battus,{BREAK}il est temps pour moi de me réveiller."
@@ -4678,7 +4678,7 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41600000
 JMP_IFNOT 0xc L_12538
 SYS_42 0x8 
 SETNAME "Lionyxeau"
-SAY "{VOICE=07}Qu'est-ce que ça veut dire？ J'ai eu beau{BREAK}fouiller partout, pas trace du grand chef.{PAGE}"
+SAY "{VOICE=07}Qu'est-ce que ça veut dire？ J'ai eu beau{BREAK}fouiller partout, pas trace du grand chef."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}... Hein！？"
@@ -4725,7 +4725,7 @@ CMP_EQ 0x18 0x0 0x42ea0000 0x2 0x0
 JMP_IFNOT 0xc L_12650
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}Commence par écouter ce que sire{BREAK}King Sanguini a à te dire, meuh."
+SAY "{VOICE=07}Commence par écouter ce que le Roi{BREAK}Sanguini a à te dire, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4750,7 +4750,7 @@ CMP_EQ 0x18 0x0 0x42ea0000 0x2 0x0
 JMP_IFNOT 0xc L_1279c
 SYS_42 0x8 
 SETNAME "Sanguini rose"
-SAY "{VOICE=08}Veuillez d'abord écouter ce que sire{BREAK}King Sanguini a à vous dire."
+SAY "{VOICE=08}Veuillez d'abord écouter ce que le Roi{BREAK}Sanguini a à vous dire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4764,23 +4764,23 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40000000
 SYS_28 0x8 
 SYS_42 0x8 
 SETNAME "Sanguini rose"
-SAY "{VOICE=08}Vous êtes ici au guichet d'accueil{BREAK}de l'Arène des Champions.{PAGE}"
+SAY "{VOICE=08}Vous êtes ici au guichet d'accueil{BREAK}de l'Arène des Champions."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Permettez-moi de vous expliquer en deux{BREAK}mots ce qu'est l'Arène des Champions.{PAGE}"
+SAY "{VOICE=08}Permettez-moi de vous expliquer en deux{BREAK}mots ce qu'est l'Arène des Champions."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 L_128d8:
-SAY "{VOICE=08}Une scène de rêve où affronter les lauréats{BREAK}du Championnat du Monde des Monstres.{PAGE}"
+SAY "{VOICE=08}Une scène de rêve où affronter les lauréats{WAIT}{CLEAR}du Championnat du Monde des Monstres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Après avoir pris part au Championnat du{BREAK}Monde des Monstres, venez donc jusqu'ici...{PAGE}"
+SAY "{VOICE=08}Après avoir pris part au Championnat du{WAIT}{CLEAR}Monde des Monstres, venez donc jusqu'ici..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Trois des lauréats de ce championnat{BREAK}se présenteront à l'Arène des Champions.{PAGE}"
+SAY "{VOICE=08}Trois des lauréats de ce championnat{BREAK}se présenteront à l'Arène des Champions."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Jusqu'où va donc votre force...？{BREAK}Pourquoi ne pas en juger ici même？{PAGE}"
+SAY "{VOICE=08}Jusqu'où va donc votre force...？{BREAK}Pourquoi ne pas en juger ici même？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Alors, souhaitez-vous vous rendre{BREAK}sans tarder à l'Arène des Champions？{VOICE=09}"
@@ -4831,13 +4831,13 @@ JMP_ABS 0xc L_12d74
 L_12d74:
 CMP_EQ 0x18 0x0 0x42e80000 0x2 0x40400000
 JMP_IFNOT 0xc L_13000
-SAY "{VOICE=08}Euh, cher client...{BREAK}Il m'est fort pénible de vous l'annoncer...{PAGE}"
+SAY "{VOICE=08}Euh, cher client...{BREAK}Il m'est fort pénible de vous l'annoncer..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Il n'y a actuellement aucun adversaire{BREAK}à l'Arène des Champions.{PAGE}"
+SAY "{VOICE=08}Il n'y a actuellement aucun adversaire{BREAK}à l'Arène des Champions."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Avez-vous d'ailleurs pris part aujourd'hui{BREAK}au Championnat du Monde des Monstres？{VOICE=09}"
+SAY "{VOICE=08}Avez-vous d'ailleurs pris part aujourd'hui{WAIT}{CLEAR}au Championnat du Monde des Monstres？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -4865,7 +4865,7 @@ JMP_REL L_13008
 L_13008:
 JMP_ABS 0xc L_13014
 L_13014:
-SAY "{VOICE=08}Fort bien. Je vous conduis{BREAK}de ce pas à l'Arène des Champions.{PAGE}"
+SAY "{VOICE=08}Fort bien. Je vous conduis{BREAK}de ce pas à l'Arène des Champions."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Je prie pour que la fortune{BREAK}vous accompagne, cher client！"
@@ -4915,7 +4915,7 @@ CMP_GE 0x18 0x0 0x42ea0000 0x2 0x40000000
 JMP_IFNOT 0xc L_136e0
 SYS_42 0x8 
 SETNAME "Sanguini rose"
-SAY "{VOICE=08}Vous êtes ici au guichet d'accueil{BREAK}de l'Arène des Champions.{PAGE}"
+SAY "{VOICE=08}Vous êtes ici au guichet d'accueil{BREAK}de l'Arène des Champions."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x44028000
@@ -4923,7 +4923,7 @@ SYS_29 0x8
 STORE 0x18 0x0 0x42e80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42e80000 0x2 0x3f800000
 JMP_IFNOT 0xc L_134c8
-SAY "{VOICE=08}Cher client！ Les adversaires de l'arène{BREAK}ont changé depuis la dernière fois！{PAGE}"
+SAY "{VOICE=08}Cher client！ Les adversaires de l'arène{BREAK}ont changé depuis la dernière fois！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_134c8
@@ -4971,16 +4971,16 @@ L_136ec:
 CMP_EQ 0x18 0x0 0x42e60000 0x0 0x42da0000
 JMP_IFNOT 0xc L_1388c
 SYS_42 0x8 
-SAY "{VOICE=07}Youpi！ Nous voilà rentrés dans notre{BREAK}château, le palais Blanc！{PAGE}"
+SAY "{VOICE=07}Youpi！ Nous voilà rentrés dans notre{BREAK}château, le Palais Blanc！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}On s'était enfuis avec sire King Sanguini{BREAK}pour se cacher dans un autre monde！{PAGE}"
+SAY "{VOICE=07}On s'était enfuis avec le Roi Sanguini{BREAK}pour se cacher dans un autre monde！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Sire King Sanguini tremblait comme une{BREAK}feuille, aucun secours à en attendre！{PAGE}"
+SAY "{VOICE=07}Le Roi Sanguini tremblait comme une{BREAK}feuille, aucun secours à en attendre！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Pourtant, en colère, quelle tête il fait！"
+SAY "{VOICE=07}Pourtant, en colère, quelle tête il faisait！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4997,10 +4997,10 @@ STORE 0x18 0x1 0x0 0x2 0x440fc000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_2A 0x8 
 SYS_42 0x8 
-SAY "{VOICE=08}C'est toi qui as sauvé le palais Blanc,{BREAK}le héros {NAME}, n'est-ce pas！{PAGE}"
+SAY "{VOICE=08}C'est toi qui as sauvé le Palais Blanc,{BREAK}le héros {NAME}, n'est-ce pas！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Merci beaucoup！ En remerciement,{BREAK}je te fais un gros doudou？{VOICE=09}"
+SAY "{VOICE=08}Merci beaucoup！ En remerciement,{BREAK}je te fais un gros câlin？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 L_139f4:
@@ -5025,13 +5025,13 @@ SYS_3E 0x8
 SYS_03 0x8 
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
-SAY "{VOICE=08}Doudou... Doudou...{PAGE}"
+SAY "{VOICE=08}Câlin... Câlin..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Doudou... Doudou...{PAGE}"
+SAY "{VOICE=08}Câlin... Câlin..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Et pour finir, un grand doudou-dou-dou！"
+SAY "{VOICE=08}Et pour finir, un grand câlin-lin-lin！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5049,12 +5049,12 @@ SYS_3E 0x8
 SYS_03 0x8 
 WAIT 0x10 0x2 0x41700000
 SYS_42 0x8 
-SAY "{COLOR=2}Au contact de ce pelage si doux, {NAME}{BREAK}oublia un instant le monde des combats..."
+SAY "{COLOR=2}Au contact de ce pelage si doux,{WAIT}{CLEAR}{NAME} oublia un instant le monde des combats..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
 SYS_42 0x8 
-SAY "{VOICE=08}Héhé. Alors, mon doudou, il t'a plu？{BREAK}Si oui, reviens quand tu veux！"
+SAY "{VOICE=08}Héhé. Alors, mon câlin, il t'a plu？{BREAK}Si oui, reviens quand tu veux！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5064,7 +5064,7 @@ JMP_REL L_13e18
 L_13e18:
 JMP_ABS 0xc L_13e24
 L_13e24:
-SAY "{VOICE=08}Ah bon？ Bien, je n'insiste pas.{BREAK}Si l'envie te prend, viens faire un doudou！"
+SAY "{VOICE=08}Ah bon？ Bien, je n'insiste pas.{WAIT}{CLEAR}Si l'envie te prend, viens faire un câlin！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5077,10 +5077,10 @@ L_13eac:
 JMP_ABS 0xc L_13eb8
 L_13eb8:
 SYS_42 0x8 
-SAY "{VOICE=08}Coucou, {NAME}！{BREAK}Tu as l'air bien fatigué, dis donc...{PAGE}"
+SAY "{VOICE=08}Coucou, {NAME}！{BREAK}Tu as l'air bien fatigué, dis donc..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Alors？ Un petit doudou pour la route？{VOICE=09}"
+SAY "{VOICE=08}Alors？ Un petit câlin pour la route？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_139f4
@@ -5189,10 +5189,10 @@ STORE 0x18 0x1 0x40000000 0x2 0x41700000
 SYS_02 0x8 
 SYS_42 0x8 
 SETNAME "Roi Sanguini"
-SAY "{VOICE=03}Va donc annoncer à tous les gens de la{BREAK}ville de Pipit que l'île est sauvée.{PAGE}"
+SAY "{VOICE=03}Va donc annoncer à tous les gens de la{BREAK}ville de Pipit que l'île est sauvée."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Pendant ce temps, je m'occuperai{BREAK}d'avancer les préparatifs.{PAGE}"
+SAY "{VOICE=03}Pendant ce temps, je m'occuperai{BREAK}d'avancer les préparatifs."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Sur ce, {NAME}！{BREAK}À bientôt！"
@@ -5248,7 +5248,7 @@ STORE 0x18 0x1 0x0 0x2 0x40c00000
 SYS_60 0x8 
 WAIT 0x10 0x2 0x41700000
 SYS_42 0x8 
-SAY "{COLOR=2}Quelque chose semble flotter dans le ciel.{BREAK}Voulez-vous vous en approcher？{VOICE=09} "
+SAY "{COLOR=2}Quelque chose semble flotter dans le ciel.{WAIT}{CLEAR}Voulez-vous vous en approcher？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -5282,7 +5282,7 @@ STORE 0x18 0x1 0x40000000 0x2 0x41700000
 SYS_3E 0x8 
 SYS_03 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}L'immense chose suspendue dans le ciel{BREAK}vous fixe sans ciller...{PAGE}"
+SAY "{COLOR=2}L'immense chose suspendue dans le ciel{BREAK}vous fixe sans ciller..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5325,7 +5325,7 @@ STORE 0x18 0x1 0x40a00000 0x2 0x0
 SYS_51 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{VOICE=03}Dresseur de monstres détecté droit devant！{BREAK}Évaluation de sa puissance en cours！{PAGE}"
+SAY "{VOICE=03}Dresseur de monstres détecté droit devant！{WAIT}{CLEAR}Évaluation de sa puissance en cours！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5340,10 +5340,10 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3e800000
 SYS_B2 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{VOICE=03}Barrière Réflexo, activée！{BREAK}Barrière Contre-action, activée！{PAGE}"
+SAY "{VOICE=03}Barrière Réflexo, activée！{BREAK}Barrière Contre-action, activée！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Dresseur {NAME}, verrouillé！{BREAK}Arme galactique satélitte Gluant, décollage！"
+SAY "{VOICE=03}Dresseur {NAME}, verrouillé！{WAIT}{CLEAR}Arme galactique satellite Gluant, décollage！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5436,19 +5436,19 @@ CMP_EQ 0x18 0x0 0x43000000 0x2 0x0
 JMP_IFNOT 0xc L_159b4
 SYS_42 0x8 
 SETNAME "Roi Sanguini"
-SAY "{VOICE=03}Ah, {NAME}, te voilà enfin.{PAGE}"
+SAY "{VOICE=03}Ah, {NAME}, te voilà enfin."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Le Combat sans Fin et l'Arène des{BREAK}Champions sont fin prêts！{PAGE}"
+SAY "{VOICE=03}Le Combat sans Fin et l'Arène des{BREAK}Champions sont fin prêts！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Pour tenter le Combat sans Fin,{BREAK}adresse-toi au sanguini vache que voici.{PAGE}"
+SAY "{VOICE=03}Pour tenter le Combat sans Fin,{BREAK}adresse-toi au sanguini vache que voici."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Pour tenter l'Arène des Champions,{BREAK}adresse-toi au sanguini rose que voici.{PAGE}"
+SAY "{VOICE=03}Pour tenter l'Arène des Champions,{BREAK}adresse-toi au sanguini rose que voici."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Lors de ton premier essai, écoute bien{BREAK}les explications de l'un et de l'autre.{PAGE}"
+SAY "{VOICE=03}Lors de ton premier essai, écoute bien{BREAK}les explications de l'un et de l'autre."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Sur ce, amuse-toi tout ton soûl！{BREAK}Fo fo fo fo."
@@ -5469,10 +5469,10 @@ JMP_ABS 0xc L_159c8
 L_159c8:
 SYS_42 0x8 
 SETNAME "Roi Sanguini"
-SAY "{VOICE=03}Ah, {NAME}, te voilà enfin.{BREAK}Alors, comment ça se passe？{PAGE}"
+SAY "{VOICE=03}Ah, {NAME}, te voilà enfin.{BREAK}Alors, comment ça se passe？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Le Combat sans Fin comme l'Arène des{BREAK}Champions cachent bien des subtilités.{PAGE}"
+SAY "{VOICE=03}Le Combat sans Fin comme l'Arène des{BREAK}Champions cachent bien des subtilités."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Prends ton temps et savoure-les bien.{BREAK}Fo fo fo fo."
@@ -5866,7 +5866,7 @@ STORE 0x18 0x1 0x40400000 0x2 0x42040000
 SYS_FD 0x8 
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}Je ne t'ai pas encore remis ta récompense{BREAK}pour tes 100 victoires d'affilée, meuh.{PAGE}"
+SAY "{VOICE=07}Je ne t'ai pas encore remis ta récompense{BREAK}pour tes 100 victoires d'affilée, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Allez, ce {E322},{BREAK}prends-le donc, meuh！"
@@ -5905,10 +5905,10 @@ JMP_ABS 0xc L_17328
 L_17328:
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}Je ne t'ai pas encore remis ta récompense{BREAK}pour tes 100 victoires d'affilée, meuh.{PAGE}"
+SAY "{VOICE=07}Je ne t'ai pas encore remis ta récompense{BREAK}pour tes 100 victoires d'affilée, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Fais de la place dans l'enclos, puis{BREAK}reviens me voir, meuh.{PAGE}"
+SAY "{VOICE=07}Fais de la place dans l'enclos, puis{BREAK}reviens me voir, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5925,7 +5925,7 @@ CMP_EQ 0x18 0x0 0x43180000 0x2 0x0
 JMP_IFNOT 0xc L_17558
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}Désolé, meuh.{BREAK}Le Combat sans Fin, c'est une fois par jour.{PAGE}"
+SAY "{VOICE=07}Désolé, meuh. Le Combat sans Fin, c'est une fois par jour."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}J'attends ton défi de demain{BREAK}avec impatience, meuh！"
@@ -5939,28 +5939,28 @@ CMP_EQ 0x18 0x0 0x43130000 0x2 0x3f800000
 JMP_IFNOT 0xc L_17b7c
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}Bienvenue au Combat sans Fin, meuh！{BREAK}Meuh, je t'explique tout de suite.{PAGE}"
+SAY "{VOICE=07}Bienvenue au Combat sans Fin, meuh！{BREAK}Meuh, je t'explique tout de suite."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}C'est un match de survie où tu affrontes{BREAK}les ennemis les uns après les autres, meuh.{PAGE}"
+SAY "{VOICE=07}C'est un match de survie où tu affrontes{WAIT}{CLEAR}les ennemis les uns après les autres, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Les adversaires se renforcent à chaque{BREAK}match, sans fin jusqu'à ta défaite, meuh！{PAGE}"
+SAY "{VOICE=07}Les adversaires se renforcent à chaque match,{WAIT}{CLEAR}sans fin jusqu'à ta défaite, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Tu peux donner des ordres et permuter{BREAK}librement, mais ni objets ni dressage, meuh.{PAGE}"
+SAY "{VOICE=07}Tu peux donner des ordres et permuter librement{WAIT}{CLEAR}mais ni objets ni dressage, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Cela dit, perdre ne te coûtera pas un{BREAK}sou, alors ne t'en fais pas, meuh！{PAGE}"
+SAY "{VOICE=07}Cela dit, perdre ne te coûtera pas un{BREAK}sou, alors ne t'en fais pas, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Mieux encore, je t'offrirai une prime{BREAK}selon ta série de victoires, meuh！{PAGE}"
+SAY "{VOICE=07}Mieux encore, je t'offrirai une prime{BREAK}selon ta série de victoires, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Et en plus！ Si tu gagnes 100 matchs de{BREAK}suite, tu auras un monstre ultra-rare, meuh！{PAGE}"
+SAY "{VOICE=07}Et en plus！ Si tu gagnes 100 matchs de suite,{WAIT}{CLEAR}tu auras un monstre ultra-rare, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Mais le Combat sans Fin, c'est une fois{BREAK}par jour. Garde bien ça en tête, meuh.{PAGE}"
+SAY "{VOICE=07}Mais le Combat sans Fin, c'est une fois{BREAK}par jour. Garde bien ça en tête, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Voilà, l'explication est terminée, meuh.{BREAK}On lance le Combat sans Fin maintenant？{VOICE=09}"
@@ -5970,7 +5970,7 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x43160000 0x1 0x0
 CMP_EQ 0x18 0x0 0x43160000 0x2 0x0
 JMP_IFNOT 0xc L_17ab0
-SAY "{VOICE=07}Meuh！ J'ouvre donc la porte du Combat{BREAK}sans Fin, grouillant de monstres féroces！{PAGE}"
+SAY "{VOICE=07}Meuh！ J'ouvre donc la porte {WAIT}{CLEAR}du Combat sans Fin, grouillant de monstres féroces！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Bats-toi de toutes tes forces pour{BREAK}battre ton record, meuh！"
@@ -6028,7 +6028,7 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x43160000 0x1 0x0
 CMP_EQ 0x18 0x0 0x43160000 0x2 0x0
 JMP_IFNOT 0xc L_17e58
-SAY "{VOICE=07}Meuh！ J'ouvre donc la porte du Combat{BREAK}sans Fin, grouillant de monstres féroces！{PAGE}"
+SAY "{VOICE=07}Meuh！ J'ouvre donc la porte du Combat{BREAK}sans Fin, grouillant de monstres féroces！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Bats-toi de toutes tes forces pour{BREAK}battre ton record, meuh！"
@@ -6051,25 +6051,25 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x43160000 0x1 0x0
 CMP_EQ 0x18 0x0 0x43160000 0x2 0x0
 JMP_IFNOT 0xc L_18414
-SAY "{VOICE=07}C'est un match de survie où tu affrontes{BREAK}les ennemis les uns après les autres, meuh.{PAGE}"
+SAY "{VOICE=07}C'est un match de survie où tu affrontes{BREAK}les ennemis les uns après les autres, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Les adversaires se renforcent à chaque{BREAK}match, sans fin jusqu'à ta défaite, meuh！{PAGE}"
+SAY "{VOICE=07}Les adversaires se renforcent à chaque match,{WAIT}{CLEAR}sans fin jusqu'à ta défaite, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Tu peux donner des ordres et permuter{BREAK}librement, mais ni objets ni dressage, meuh.{PAGE}"
+SAY "{VOICE=07}Tu peux donner des ordres et permuter librement{WAIT}{CLEAR}mais ni objets ni dressage, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Cela dit, perdre ne te coûtera pas un{BREAK}sou, alors ne t'en fais pas, meuh！{PAGE}"
+SAY "{VOICE=07}Cela dit, perdre ne te coûtera pas un{BREAK}sou, alors ne t'en fais pas, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Mieux encore, je t'offrirai une prime{BREAK}selon ta série de victoires, meuh！{PAGE}"
+SAY "{VOICE=07}Mieux encore, je t'offrirai une prime{BREAK}selon ta série de victoires, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Et en plus！ Si tu gagnes 100 matchs de{BREAK}suite, tu auras un monstre ultra-rare, meuh！{PAGE}"
+SAY "{VOICE=07}Et en plus！ Si tu gagnes 100 matchs de suite,{WAIT}{CLEAR}tu auras un monstre ultra-rare, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Mais le Combat sans Fin, c'est une fois{BREAK}par jour. Garde bien ça en tête, meuh.{PAGE}"
+SAY "{VOICE=07}Mais le Combat sans Fin, c'est une fois{BREAK}par jour. Garde bien ça en tête, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Voilà, l'explication est terminée, meuh.{BREAK}On lance le Combat sans Fin maintenant？{VOICE=09}"
@@ -6079,7 +6079,7 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x43160000 0x1 0x0
 CMP_EQ 0x18 0x0 0x43160000 0x2 0x0
 JMP_IFNOT 0xc L_1838c
-SAY "{VOICE=07}Meuh！ J'ouvre donc la porte du Combat{BREAK}sans Fin, grouillant de monstres féroces！{PAGE}"
+SAY "{VOICE=07}Meuh！ J'ouvre donc la porte du Combat{BREAK}sans Fin, grouillant de monstres féroces！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Bats-toi de toutes tes forces pour{BREAK}battre ton record, meuh！"
@@ -6198,12 +6198,12 @@ STORE 0x18 0x1 0x3f800000 0x0 0x43110000
 SYS_A8 0x8 
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}Beau travail, meuh.{BREAK}Voyons voir ton record...{PAGE}"
+SAY "{VOICE=07}Beau travail, meuh.{BREAK}Voyons voir ton record..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 CMP_EQ 0x18 0x0 0x431d0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_18ae0
-SAY "{VOICE=07}Meuuuh！ {E322} matchs enchaînés, meuh！{BREAK}Tu as battu ton record, bravo, meuh！{PAGE}"
+SAY "{VOICE=07}Meuuuh！ {E322} matchs enchaînés, meuh！{BREAK}Tu as battu ton record, bravo, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Le Combat sans Fin, c'est un duel contre{BREAK}soi-même. Vise encore plus haut, meuh！"
@@ -6213,7 +6213,7 @@ JMP_ABS 0xc L_18ea8
 L_18ae0:
 CMP_LE 0x18 0x0 0x43110000 0x2 0x41100000
 JMP_IFNOT 0xc L_18bcc
-SAY "{VOICE=07}Meuh... Seulement {E322} matchs, meuh.{BREAK}La route est encore bien longue, meuh.{PAGE}"
+SAY "{VOICE=07}Meuh... Seulement {E322} matchs, meuh.{BREAK}La route est encore bien longue, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Et si tu montais un peu le niveau de tes{BREAK}alliés avant de retenter, meuh？"
@@ -6223,7 +6223,7 @@ JMP_ABS 0xc L_18ea8
 L_18bcc:
 CMP_LE 0x18 0x0 0x43110000 0x2 0x42440000
 JMP_IFNOT 0xc L_18cbc
-SAY "{VOICE=07}Meuh！ {E322} matchs enchaînés, meuh！{BREAK}Tu te débrouilles plutôt bien, meuh！{PAGE}"
+SAY "{VOICE=07}Meuh！ {E322} matchs enchaînés, meuh！{BREAK}Tu te débrouilles plutôt bien, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Mais tu peux viser plus haut, meuh！{BREAK}Renforce tes alliés et retente ta chance！"
@@ -6233,7 +6233,7 @@ JMP_ABS 0xc L_18ea8
 L_18cbc:
 CMP_LE 0x18 0x0 0x43110000 0x2 0x42c60000
 JMP_IFNOT 0xc L_18db8
-SAY "{VOICE=07}Meumeuuh！ {E322} matchs enchaînés, meuh！{BREAK}Les 100 matchs ne sont plus un rêve, meuh！{PAGE}"
+SAY "{VOICE=07}Meumeuuh！ {E322} matchs enchaînés, meuh！{WAIT}{CLEAR}Les 100 matchs ne sont plus un rêve, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Tu n'es pas tombé à court de PM, meuh？{BREAK}Réfléchis bien aux aptitudes à apprendre！"
@@ -6245,7 +6245,7 @@ JMP_REL L_18dc0
 L_18dc0:
 JMP_ABS 0xc L_18dcc
 L_18dcc:
-SAY "{VOICE=07}Meumeumeuuh！ {E322} victoires d'affilée, meuh！{BREAK}Voilà du travail de professionnel, meuh！{PAGE}"
+SAY "{VOICE=07}Meumeumeuuh！ {E322} victoires d'affilée, meuh！{WAIT}{CLEAR}Voilà du travail de professionnel, meuh！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Meuh, je n'ai plus rien à t'apprendre.{BREAK}Vise toujours plus haut, meuh！"
@@ -6377,7 +6377,7 @@ STORE 0x18 0x1 0x40400000 0x2 0x42040000
 SYS_FD 0x8 
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}Meuh！ Comme promis, voici ta{BREAK}récompense pour 100 matchs enchaînés...{PAGE}"
+SAY "{VOICE=07}Meuh！ Comme promis, voici ta{BREAK}récompense pour 100 matchs enchaînés..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}{E322},{BREAK}je te l'offre, meuh！"
@@ -6416,10 +6416,10 @@ JMP_ABS 0xc L_19840
 L_19840:
 SYS_42 0x8 
 SETNAME "Sanguini vache"
-SAY "{VOICE=07}... Enfin, c'est ce que je voulais dire,{BREAK}mais l'enclos est plein, meuh.{PAGE}"
+SAY "{VOICE=07}... Enfin, c'est ce que je voulais dire,{BREAK}mais l'enclos est plein, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Fais de la place dans l'enclos, puis{BREAK}reviens me voir, meuh.{PAGE}"
+SAY "{VOICE=07}Fais de la place dans l'enclos, puis{BREAK}reviens me voir, meuh."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Alors j'attends ton prochain défi{BREAK}avec impatience, meuh！"
@@ -6658,7 +6658,7 @@ STORE 0x18 0x0 0x432c0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x432c0000 0x2 0x0
 JMP_IFNOT 0xc L_1a6fc
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} a terrassé{BREAK}l'arme galactique satélitte Gluant！"
+SAY "{COLOR=2}{NAME} a terrassé{BREAK}l'arme galactique satellite Gluant！"
 SYS_165 0x8 
 STORE 0x18 0x1 0x0 0x2 0x42780000
 SYS_A5 0x8 
@@ -6689,7 +6689,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40000000
 SYS_28 0x8 
 SYS_42 0x8 
 SETNAME "Sanguini rose"
-SAY "{VOICE=08}Bon retour parmi nous, cher client.{BREAK}Comment était l'Arène des Champions？{PAGE}"
+SAY "{VOICE=08}Bon retour parmi nous, cher client.{BREAK}Comment était l'Arène des Champions？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Nous attendons votre prochaine{BREAK}visite avec impatience."
@@ -6705,7 +6705,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40400000
 SYS_28 0x8 
 SYS_42 0x8 
 SETNAME "Sanguini rose"
-SAY "{VOICE=08}Bon retour parmi nous, cher client.{BREAK}Comment était l'Arène des Champions？{PAGE}"
+SAY "{VOICE=08}Bon retour parmi nous, cher client.{BREAK}Comment était l'Arène des Champions？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Nous attendons votre prochaine{BREAK}visite avec impatience."

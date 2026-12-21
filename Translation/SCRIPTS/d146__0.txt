@@ -78,14 +78,14 @@ STORE 0x18 0x1 0x0 0x2 0x42820000
 SYS_A5 0x8 
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}......Hé......"
+SAY "{VOICE=07}... Hé-oh！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Hé, debout！ Réveille-toi, {NAME}, le clandestin！"
+SAY "{VOICE=07}Ohé, réveille-toi, petit clandestin！{BREAK}Tu as assez dormi！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -151,7 +151,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}... Hé-oh！{PAGE}"
+SAY "{VOICE=07}Je n'ai pas fermé l'œil de la nuit. Je n'ai pas arrêté de réfléchir à tout ça...{WAIT}{CLEAR}Mais j'ai élaboré un plan d'action！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -162,23 +162,23 @@ STORE 0x18 0x1 0x0 0x0 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x428c0000
 SYS_18 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Ohé, réveille-toi, petit clandestin！{BREAK}Tu as assez dormi！"
+SAY "{VOICE=07}On va aller dans cette jungle, fiston！ Ce sera dangereux...{WAIT}{CLEAR}... mais il y a peut-être d'autres survivants qui ont besoin de nous."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Je n'ai pas fermé l'œil de la nuit. Je n'ai pas arrêté de réfléchir à tout ça...{PAGE}{WAIT}{CLEAR}Mais j'ai élaboré un plan d'action！{PAGE}"
+SAY "{VOICE=07}Pour le moment, je vais devoir essayer de réparer ce vaisseau déglingué."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}On va aller dans cette jungle, fiston！ Ce sera dangereux...{PAGE}{WAIT}{CLEAR}... mais il y a peut-être d'autres survivants qui ont besoin de nous.{PAGE}"
+SAY "{VOICE=07}Pendant que j'aurai les mains dans le cambouis, tu exploreras les lieux."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Pour le moment, je vais devoir essayer de réparer ce vaisseau déglingué.{PAGE}"
+SAY "{VOICE=07}Donc je pense qu'il serait préférable{BREAK}que je te montre un peu le secteur."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Pendant que j'aurai les mains dans le cambouis, tu exploreras les lieux.{PAGE}{WAIT}{CLEAR}Donc je pense qu'il serait préférable{BREAK}que je te montre un peu le secteur.{PAGE}"
+SAY "{VOICE=07}Allez, fiston！ Il n'y a pas de temps à perdre！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -198,7 +198,7 @@ SYS_18 0x8
 STORE 0x18 0x0 0x0 0x2 0x3f800000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Allez, fiston！ Il n'y a pas de temps à perdre！"
+SAY "{VOICE=07}Oh, j'ai failli oublier！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -235,7 +235,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x428c0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Oh, j'ai failli oublier！{PAGE}"
+SAY "{VOICE=07}Tu n'as pas un seul monstre à toi, hein？ Tu ferais mieux de venir avec moi."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

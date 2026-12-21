@@ -143,7 +143,7 @@ SPAWN 0x10 L_2dcc
 DATA 0x00000009
 SYS_42 0x8 
 SETNAME "Taupla"
-SAY "{VOICE=07}... M-Mais qui êtes-vous！?{PAGE}"
+SAY "{VOICE=07}... M-Mais qui êtes-vous！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -304,7 +304,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Taupla"
-SAY "{VOICE=07}Quoi！? Ces créatures sont des... \"êtres humains\"！?"
+SAY "{VOICE=07}Quoi！？ Ces créatures sont des... \"êtres humains\"！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -319,15 +319,15 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41700000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}J'espère que vous pardonnerez les mauvaises manières de mes subalternes.{PAGE}{WAIT}{CLEAR}C'est moi, le seul et l'unique Mister Taupe： le Parrain des taupes！{PAGE}"
+SAY "{VOICE=07}J'espère que vous pardonnerez les mauvaises manières de mes subalternes.{WAIT}{CLEAR}C'est moi, le seul et l'unique Mister Taupe,{WAIT}{CLEAR}le Parrain des taupes！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Et sinon, quand vous vous battiez contre mes petits camarades bigleux...{PAGE}{WAIT}{CLEAR}... j'ai remarqué que vous possédiez un objet incroyablement brillant.{PAGE}"
+SAY "{VOICE=07}Et sinon, quand vous vous battiez contre mes petits camarades bigleux...{WAIT}{CLEAR}... j'ai remarqué que vous possédiez un objet incroyablement brillant."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}À moins que mes yeux me trompent, c'est un sacré bijou que vous portez là！{PAGE}"
+SAY "{VOICE=07}À moins que mes yeux me trompent, c'est un sacré bijou que vous portez là！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -343,7 +343,7 @@ WAIT 0x10 0x2 0x428c0000
 SYS_CF 0x8 
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}On nous a dit qu'un jour, un humain monterait sur scène avec cette médaille.{PAGE}{WAIT}{CLEAR}Il semblerait que ce jour soit arrivé.{PAGE}"
+SAY "{VOICE=07}On nous a dit qu'un jour, un humain monterait sur scène avec cette médaille.{WAIT}{CLEAR}Il semblerait que ce jour soit arrivé."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40000000
@@ -364,7 +364,7 @@ STORE 0x18 0x1 0x0 0x2 0x42b40000
 SYS_14 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Écoutez-moi！ L'heure est venue pour les taupes de faire leur devoir.{PAGE}{WAIT}{CLEAR}Mes frères et mes sœurs！{BREAK}Êtes-vous prêts à descendre？"
+SAY "{VOICE=07}Écoutez-moi！ L'heure est venue pour les taupes de faire leur devoir.{WAIT}{CLEAR}Mes frères et mes sœurs！{BREAK}Êtes-vous prêts à descendre？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -410,7 +410,7 @@ SPAWN 0x10 L_2dcc
 DATA 0x00000009
 SYS_42 0x8 
 SETNAME "Taupla"
-SAY "{VOICE=07}M-Mister Taupe！ Vous êtes sérieux？ C'est l'heure du vous-savez-quoi...?"
+SAY "{VOICE=07}M-Mister Taupe！ Vous êtes sérieux？ C'est l'heure du vous-savez-quoi...？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -432,15 +432,15 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Je ne le dirai qu'une fois, alors écoutez-moi bien！{PAGE}{WAIT}{CLEAR}Ce garçon est venu comme on nous l'avait prédit. Il faut se mettre au travail！{PAGE}"
+SAY "{VOICE=07}Je ne le dirai qu'une fois, alors écoutez-moi bien！{WAIT}{CLEAR}Ce garçon est venu comme on nous l'avait prédit. Il faut se mettre au travail！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Nous devons monter le grand spectacle du Championnat des Dresseurs, vu？{PAGE}"
+SAY "{VOICE=07}Nous devons monter le grand spectacle du Championnat des Dresseurs, vu？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Venez, chers humains groovy.{BREAK}Par ici..."
+SAY "{VOICE=07}Venez, chers confrères groovy.{BREAK}Par ici..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

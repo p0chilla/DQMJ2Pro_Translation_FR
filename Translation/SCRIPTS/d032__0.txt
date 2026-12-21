@@ -108,7 +108,7 @@ SPAWN 0x10 L_3a04
 DATA 0x00000008
 SYS_42 0x8 
 SETNAME "Taupla"
-SAY "{VOICE=07}Hé, qu'est-ce que vous faites sur nos plates-bandes？{PAGE}{WAIT}{CLEAR}Vous tentez une invasion en solo！?"
+SAY "{VOICE=07}Hé, qu'est-ce que vous faites sur nos plates-bandes？{WAIT}{CLEAR}Vous tentez une invasion en solo！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -163,7 +163,7 @@ SYS_33 0x8
 WAIT 0x10 0x2 0x40a00000
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}... Une invasion！? Je n'ai jamais rien entendu d'aussi grotesque！{PAGE}{WAIT}{CLEAR}Je suis juste un vieil homme qui vient en paix.{PAGE}"
+SAY "{VOICE=03}... Une invasion！？ Je n'ai jamais rien entendu d'aussi grotesque！{WAIT}{CLEAR}Je suis juste un vieil homme qui vient en paix."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"
@@ -195,7 +195,7 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Miopy"
-SAY "{VOICE=08}Oubliez ça, papy！ Mais qu'est-ce que vous êtes, au juste！?{PAGE}{WAIT}{CLEAR}Je n'avais encore jamais vu de monstre comme vous."
+SAY "{VOICE=08}Oubliez ça, papy！ Mais qu'est-ce que vous êtes, au juste！？{WAIT}{CLEAR}Je n'avais encore jamais vu de monstre comme vous."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -208,7 +208,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42c20000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Chère Madame, je puis vous assurer que je ne suis pas un monstre.{PAGE}{WAIT}{CLEAR}Je suis un authentique être humain！"
+SAY "{VOICE=03}Chère Mademoiselle Taupe, je puis vous assurer que je ne suis point un monstre.{WAIT}{CLEAR}Je suis un authentique être humain！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -251,7 +251,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41880000
 SYS_42 0x8 
 SETNAME "Iggytaupe"
-SAY "{VOICE=07}Bon... Dans un moment pareil, une taupe perplexe n'a qu'une chose à faire...{PAGE}{WAIT}{CLEAR}... consulter ce bon docteur！"
+SAY "{VOICE=07}Bon... Dans un moment pareil, une taupe perplexe n'a qu'une chose à faire...{WAIT}{CLEAR}... consulter ce bon docteur！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -259,7 +259,7 @@ SPAWN 0x10 L_3704
 DATA 0x00000005
 SYS_42 0x8 
 SETNAME "Miopy"
-SAY "{VOICE=08}Ça, c'est parlé, mon frère！ Le Dr Flappy est notre expert en synthèse.{PAGE}{WAIT}{CLEAR}S'il ignore quelque chose sur les monstres, c'est que ça n'a aucun intérêt.{PAGE}"
+SAY "{VOICE=08}Bien dit, mon frère！ Le Dr Flappy est notre expert en synthèse.{WAIT}{CLEAR}S'il ignore quelque chose sur les monstres, c'est que ça n'a aucun intérêt."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Miopy"
@@ -306,7 +306,7 @@ DATA 0x0000000a
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}J-Je vous en prie！ Ne me faites pas de mal！ Où m'emmenez-vous...!?"
+SAY "{VOICE=03}J-Je vous en prie！ Ne me faites pas de mal！ Où m'emmenez-vous...！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -381,7 +381,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3e6147ae
 SYS_54 0x8 
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Oh, très cher jeune homme, quel soulagement de voir un visage familier！{PAGE}{WAIT}{CLEAR}Tous ces événements ont été très éprouvants. Je n'ai plus 20 ans！{PAGE}"
+SAY "{VOICE=03}Oh, très cher jeune homme, quel soulagement de voir un visage familier！{WAIT}{CLEAR}Tous ces événements ont été très éprouvants. Je n'ai plus 20 ans！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"
@@ -586,7 +586,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Iggytaupe"
-SAY "{VOICE=07}Il en veut encore！? On dirait qu'il aime bien se faire tabasser."
+SAY "{VOICE=07}Il en veut encore！？ On dirait qu'il aime bien se faire tabasser."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

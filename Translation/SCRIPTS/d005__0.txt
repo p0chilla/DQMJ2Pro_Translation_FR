@@ -94,7 +94,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42a00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Youhou！ Vous n'avez pas obtenu cette médaille par hasard, mon frère.{PAGE}{WAIT}{CLEAR}Ça ne rigole pas！{PAGE}"
+SAY "{VOICE=07}Youhou！ Vous n'avez pas obtenu cette médaille par hasard, mon frère.{WAIT}{CLEAR}Ça ne rigole pas！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
@@ -158,11 +158,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Ce chemin, il ne permettrait pas de quitter cette île, par hasard？{PAGE}"
+SAY "{VOICE=07}Ce chemin, il ne permettrait pas de quitter cette île, par hasard？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}J'ai eu l'occasion d'étudier les livres de votre bibliothèque...{PAGE}"
+SAY "{VOICE=07}J'ai eu l'occasion d'étudier les livres de votre bibliothèque..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
@@ -192,7 +192,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Alors vous mettez en doute la parole de Mister Taupe？{PAGE}"
+SAY "{VOICE=07}Alors vous mettez en doute la parole de Mister Taupe？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x42240000
@@ -202,7 +202,7 @@ STORE 0x18 0x1 0x0 0x2 0x42240000
 STORE 0x18 0x1 0x3f800000 0x2 0x41700000
 SYS_17 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Je vais vous dire une chose, mon jeune ami. Si vous survivez au niveau D...{PAGE}{WAIT}{CLEAR}... je vous parlerai d'un endroit funky que je connais...{PAGE}"
+SAY "{VOICE=07}Je vais vous dire une chose, mon jeune ami. Si vous survivez au niveau D...{WAIT}{CLEAR}... je vous parlerai d'un endroit funky que je connais..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"

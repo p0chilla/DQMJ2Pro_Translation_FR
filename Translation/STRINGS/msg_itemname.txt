@@ -213,10 +213,10 @@ Fouet ensorcelé
 Flamme du renouveau
 Larme de dragon
 Cristal du temps
-Plaque des plaines
-Plaque des cimes enneigées
-Plaque des falaises
-Plaque de la côte
+Plaque des Plaines
+Plaque des Cimes enneigées
+Plaque des Falaises
+Plaque de la Côte
 Plaque du Dieu guerrier
 Epée galactique
 Lame de feu
@@ -243,9 +243,9 @@ Mégadécéléro
 Mégamutisme
 Soma du Phénix
 Parchemin Anti-lame
-Parchemin Anti-sort
-Parchemin Anti-souffle
-Parchemin de guérison
+Parchemin Antimage
+Parchemin Anti-dragon
+Parchemin Nettoyeur
 Parchemin de Morry
 Parchemin de l'arène
 

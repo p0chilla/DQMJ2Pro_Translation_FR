@@ -346,7 +346,7 @@ Joker
 
 Dawk
 Magarugi
-Seigneur hyurde
+Seigneur Hyurde
 Bête du malin
 Disciple de zoma
 Gadis
@@ -511,6 +511,6 @@ Atoukaro
 Salmigondis
 Atlas
 
-X
-XY
+ X
+ XY
 

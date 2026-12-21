@@ -309,7 +309,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x428c0000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}On dirait que tu m'as trouvée, gamin.{PAGE}"
+SAY "{VOICE=08}On dirait que tu m'as trouvée, gamin."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -336,11 +336,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3e4ccccd
 SYS_54 0x8 
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Mais ne te fais pas de fausses idées. Je n'ai pas fait ça parce que je suis ruinée.{PAGE}"
+SAY "{VOICE=08}Mais ne te fais pas de fausses idées. Je n'ai pas fait ça parce que je suis ruinée."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Ce n'est pas mon genre...{PAGE}"
+SAY "{VOICE=08}Ce n'est pas mon genre..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -393,7 +393,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Une arène souterraine dans un endroit appelé Prairia, tu dis？ Allons-y！{PAGE}"
+SAY "{VOICE=08}Une arène souterraine dans un endroit appelé Prairia, tu dis？ Allons-y！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"

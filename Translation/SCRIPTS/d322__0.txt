@@ -117,11 +117,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42c80000
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Oh！ Messire {NAME}！{BREAK}Vous voilà enfin de retour！{PAGE}"
+SAY "{VOICE=03}Oh！ Messire {NAME}！{BREAK}Vous voilà enfin de retour！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Tiko m'a tout raconté！{BREAK}Quels magnifiques exploits que les vôtres！{PAGE}"
+SAY "{VOICE=03}Tiko m'a tout raconté！{BREAK}Quels magnifiques exploits que les vôtres！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41400000
@@ -183,7 +183,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42700000
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}... Bien. Tiko, Kukri.{BREAK}Le concours de dressage, vous n'oubliez pas？"
+SAY "{VOICE=03}... Bien. Tiko, Kukri. Le concours, vous n'avez pas oublié？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -196,7 +196,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43410000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Celui qui ramènerait le guerrier vainqueur{BREAK}d'Hyurde deviendrait Ancien, c'est bien ça？"
+SAY "{VOICE=08}Celui qui ramènerait le guerrier qui vaincrait Hyurde deviendrait Ancien,{WAIT}{CLEAR}c'est bien ça？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -283,7 +283,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x434a0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Quoi donc... Moi qui allais te désigner{BREAK}du doigt avec un geste bien théâtral..."
+SAY "{VOICE=03}Quoi donc... Moi qui allais te désigner{BREAK}de l'aile avec un geste bien théâtral..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -296,7 +296,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43410000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Euh, Ancien. Justement, à ce sujet...{PAGE}"
+SAY "{VOICE=08}Euh, Ancien. Justement, à ce sujet..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -369,7 +369,7 @@ SYS_43 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Ah, non, ce n'est pas ça du tout...{PAGE}"
+SAY "{VOICE=08}Ah, non, ce n'est pas ça du tout..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -463,11 +463,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43410000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Oui. En suivant {NAME},{BREAK}mon horizon s'élargit à une vitesse folle.{PAGE}"
+SAY "{VOICE=08}Oui. En suivant {NAME},{BREAK}mon horizon s'élargit à une vitesse folle."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"
-SAY "{VOICE=08}Il existe tant de monstres dans le monde,{BREAK}et chacun a sa propre force à lui...{PAGE}"
+SAY "{VOICE=08}Il existe tant de monstres dans le monde,{BREAK}et chacun a sa propre force à lui..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"
@@ -516,7 +516,7 @@ WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x0 0x40a00000 0x2 0x3f800000
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Sotte. Celle qui s'est enfuie en pleine{BREAK}bataille décisive ne saurait être Ancienne.{PAGE}"
+SAY "{VOICE=03}Sotte. Celle qui s'est enfuie en pleine{BREAK}bataille décisive ne saurait être Ancienne."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
@@ -526,7 +526,7 @@ WAIT 0x10 0x2 0x41700000
 STORE 0x18 0x0 0x40e00000 0x2 0x3f800000
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Je resterai Ancien quelque temps encore.{BREAK}Tiko... va, et reviens-nous.{PAGE}"
+SAY "{VOICE=03}Je resterai Ancien quelque temps encore.{BREAK}Tiko... va, et reviens-nous."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41b00000
@@ -590,7 +590,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Allez, {NAME}.{BREAK}Désolée d'avoir décidé toute seule...{PAGE}"
+SAY "{VOICE=08}Allez, {NAME}.{BREAK}Désolée d'avoir décidé toute seule..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x41300000
@@ -637,11 +637,11 @@ STORE 0x18 0x1 0x0 0x0 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x43430000
 SYS_18 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Cette fois, c'est à toi{BREAK}de me recruter dans ton équipe！{PAGE}"
+SAY "{VOICE=08}Cette fois, c'est à toi{BREAK}de me recruter dans ton équipe！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"
-SAY "{VOICE=08}Pas besoin d'accroquettes, hein！{BREAK}Je suis déjà cent pour cent partante！{PAGE}"
+SAY "{VOICE=08}Pas besoin d'accroquettes, hein！{BREAK}Je suis déjà cent pour cent partante！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x41300000

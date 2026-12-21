@@ -71,7 +71,7 @@ Catégorie libre
 Le combat va commencer.
 Votre équipe contient au moins deux monstres de la même famille.{315}Impossible de commencer le combat.
 Votre équipe contient au moins deux monstres de la même espèce.{315}Impossible de commencer le combat.
-Impossible de sortir ce monstre{315}{23a} de l'enclos pour le moment.
+Impossible de sortir ce monstre{315}de l'enclos{315}pour le moment.
 
 
 

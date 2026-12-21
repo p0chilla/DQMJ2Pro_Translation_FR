@@ -277,22 +277,22 @@ SYS_02 0x8
 SYS_03 0x8 
 L_11a4:
 SYS_42 0x8 
-SAY "{VOICE=07}Je suis la créature divine connue sous le nom d'Incarnus.{PAGE}"
+SAY "{VOICE=07}Je suis la créature divine connue sous le nom d'Incarnus."
 SYS_44 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}J'ai utilisé le pouvoir sacré dont je dispose pour vous amener ici.{PAGE}"
-SYS_44 0x8 
-WAIT 0x10 0x2 0x41200000
-SETNAME "Incarnus"
-SAY "{VOICE=07}Je cherche un maître dresseur à qui je puisse confier mon précieux Incarminus.{PAGE}"
+SAY "{VOICE=07}J'ai utilisé le pouvoir sacré dont je dispose pour vous amener ici."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Incarminus est une incarnation de moi-même... ma génération suivante.{PAGE}"
+SAY "{VOICE=07}Je cherche un maître dresseur à qui je puisse confier mon précieux Incarminus."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Maintenant, vous devez prouver que vous êtes digne de recevoir Incarminus.{PAGE}"
+SAY "{VOICE=07}Incarminus est une incarnation de moi-même... ma génération suivante."
+SYS_44 0x8 
+WAIT 0x10 0x2 0x41200000
+SETNAME "Incarnus"
+SAY "{VOICE=07}Maintenant, vous devez prouver que vous êtes digne de recevoir Incarminus."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
@@ -389,22 +389,22 @@ SYS_02 0x8
 SYS_03 0x8 
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}{E321}{NAME}, je vous attendais...{PAGE}"
+SAY "{VOICE=07}{E321}{NAME}, je vous attendais..."
 SYS_44 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Ho ho！ Vous avez l'air assez déconcerté par ma transformation.{PAGE}"
-SYS_44 0x8 
-WAIT 0x10 0x2 0x41200000
-SETNAME "Incarnus"
-SAY "{VOICE=07}Le divin Incarnus se développe en se transformant de cette manière.{PAGE}"
+SAY "{VOICE=07}Ho ho！ Vous avez l'air assez déconcerté par ma transformation."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Savez-vous pourquoi je vous ai conduit ici？{PAGE}"
+SAY "{VOICE=07}Le divin Incarnus se développe en se transformant de cette manière."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Je cherche un maître dresseur à qui je puisse confier mon précieux Incarminus.{PAGE}"
+SAY "{VOICE=07}Savez-vous pourquoi je vous ai conduit ici？"
+SYS_44 0x8 
+WAIT 0x10 0x2 0x41200000
+SETNAME "Incarnus"
+SAY "{VOICE=07}Je cherche un maître dresseur à qui je puisse confier mon précieux Incarminus."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
@@ -449,7 +449,7 @@ SYS_02 0x8
 SYS_03 0x8 
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Je suis le divin Incarnus. Je cherche un dresseur à qui confier Incarminus.{PAGE}"
+SAY "{VOICE=07}Je suis le divin Incarnus. Je cherche un dresseur à qui confier Incarminus."
 SYS_44 0x8 
 SETNAME "Incarnus"
 SAY "{VOICE=07}Je dois vous tester pour voir si je peux vous confier Incarminus."
@@ -546,18 +546,18 @@ SYS_02 0x8
 SYS_03 0x8 
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}{E321}{NAME}, je vous attendais...{PAGE}"
+SAY "{VOICE=07}{E321}{NAME}, je vous attendais..."
 SYS_44 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Je vous ai promis de vous expliquer comment synthétiser des monstres divins.{PAGE}"
-SYS_44 0x8 
-WAIT 0x10 0x2 0x41200000
-SETNAME "Incarnus"
-SAY "{VOICE=07}Un monstre divin ne peut pas être transformé en un monstre inférieur.{PAGE}"
+SAY "{VOICE=07}Je vous ai promis de vous expliquer comment synthétiser des monstres divins."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Pour moi, la synthèse est un moyen de modifier ma forme et d'évoluer.{PAGE}"
+SAY "{VOICE=07}Un monstre divin ne peut pas être transformé en un monstre inférieur."
+SYS_44 0x8 
+WAIT 0x10 0x2 0x41200000
+SETNAME "Incarnus"
+SAY "{VOICE=07}Pour moi, la synthèse est un moyen de modifier ma forme et d'évoluer."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
@@ -602,7 +602,7 @@ SYS_02 0x8
 SYS_03 0x8 
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Je suis le divin Incarnus. Je cherche un dresseur à qui confier Incarminus.{PAGE}"
+SAY "{VOICE=07}Je suis le divin Incarnus. Je cherche un dresseur à qui confier Incarminus."
 SYS_44 0x8 
 SETNAME "Incarnus"
 SAY "{VOICE=07}Je dois vous tester pour voir si je peux vous confier Incarminus."
@@ -750,22 +750,22 @@ SYS_03 0x8
 L_3370:
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}{E321}{NAME}, je vous attendais...{PAGE}"
+SAY "{VOICE=07}{E321}{NAME}, je vous attendais..."
 SYS_44 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Hormis quelques transformations spéciales, ceci est ma dernière forme.{PAGE}"
-SYS_44 0x8 
-WAIT 0x10 0x2 0x41200000
-SETNAME "Incarnus"
-SAY "{VOICE=07}Ce qui signifie que ce sera la dernière fois que je testerai votre force.{PAGE}"
+SAY "{VOICE=07}Hormis quelques transformations spéciales, ceci est ma dernière forme."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Je vous suis profondément reconnaissant pour ces moments passés ensemble.{PAGE}"
+SAY "{VOICE=07}Ce qui signifie que ce sera la dernière fois que je testerai votre force."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Faites votre maximum, car je peux vous assurer que je ne vous épargnerai pas.{PAGE}"
+SAY "{VOICE=07}Je vous suis profondément reconnaissant pour ces moments passés ensemble."
+SYS_44 0x8 
+WAIT 0x10 0x2 0x41200000
+SETNAME "Incarnus"
+SAY "{VOICE=07}Faites votre maximum, car je peux vous assurer que je ne vous épargnerai pas."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"

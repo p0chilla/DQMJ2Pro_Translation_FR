@@ -162,7 +162,7 @@ SYS_B1 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Au nom du peuple funky des taupes...{PAGE}{WAIT}{CLEAR}... je prends la médaille du Mérite et brise le sceau！{PAGE}"
+SAY "{VOICE=07}Au nom du funky peuple des taupes...{WAIT}{CLEAR}... je prends la médaille du Mérite et brise le sceau！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -306,7 +306,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x42700000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Waouh！ Est-ce bien le grand Mynos l'Ancien que je vois devant moi！?"
+SAY "{VOICE=07}Waouh！ Est-ce bien le grand Mynos l'Ancien que je vois devant moi！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -343,15 +343,15 @@ STORE 0x18 0x0 0x40000000 0x2 0x3f800000
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Et c'est vous qui avez apporté la médaille{BREAK}du Mérite？ Voilà une bien noble tâche.{PAGE}"
+SAY "{VOICE=03}Et c'est vous qui avez apporté la médaille{BREAK}du Mérite？ Voilà une bien noble tâche."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Celui qui détient la médaille du Mérite...{PAGE}{WAIT}{CLEAR}... a le droit de se soumettre au test ultime du Championnat des Dresseurs.{PAGE}"
+SAY "{VOICE=03}Celui qui détient la médaille du Mérite...{WAIT}{CLEAR}... a le droit de se soumettre au test ultime du Championnat des Dresseurs."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Mais je crains que vous ne puissiez pas passer cette épreuve pour le moment.{PAGE}"
+SAY "{VOICE=03}Mais je crains que vous ne puissiez pas passer cette épreuve pour le moment."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -407,11 +407,11 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}À l'origine, le Championnat des Dresseurs de l'île n'avait qu'un but...{PAGE}{WAIT}{CLEAR}... nous rapprocher du Divin Guerrier.{PAGE}"
+SAY "{VOICE=03}À l'origine, le Championnat des Dresseurs de l'île n'avait qu'un but...{WAIT}{CLEAR}... nous rapprocher du Divin Guerrier."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}L'ultime épreuve consistait à affronter le Divin Guerrier...{PAGE}{WAIT}{CLEAR}... et à nous réjouir devant ces combats spectaculaires.{PAGE}"
+SAY "{VOICE=03}L'ultime épreuve consistait à affronter le Divin Guerrier...{WAIT}{CLEAR}... et à nous réjouir devant ces combats spectaculaires."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -438,11 +438,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Mais certains habitants de cette île ont été corrompus par l'avidité.{PAGE}{WAIT}{CLEAR}Ils ont voulu acquérir une puissance supérieure à celle du Divin Guerrier.{PAGE}"
+SAY "{VOICE=03}Mais certains habitants de cette île ont été corrompus par l'avidité.{WAIT}{CLEAR}Ils ont voulu acquérir une puissance supérieure à celle du Divin Guerrier."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}C'est à cette fin qu'ils ont créé une arme monstrueuse qui a perverti l'Être suprême.{PAGE}"
+SAY "{VOICE=03}C'est à cette fin qu'ils ont créé une arme monstrueuse qui a perverti l'Être suprême."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -493,11 +493,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Sa bienveillance a été corrompue et il s'est transformé en démon.{PAGE}{WAIT}{CLEAR}Nous n'avons pas eu d'autre choix que de l'enfermer et d'attendre...{PAGE}"
+SAY "{VOICE=03}Sa bienveillance a été corrompue et il s'est transformé en démon.{WAIT}{CLEAR}Nous n'avons pas eu d'autre choix que de l'enfermer et d'attendre..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}D'attendre quoi？{PAGE}{WAIT}{CLEAR}Une personne digne de porter la médaille du Mérite...{PAGE}{WAIT}{CLEAR}... et qui aurait la force d'anéantir le mal qui a pris possession de l'Être suprême."
+SAY "{VOICE=03}D'attendre quoi？{WAIT}{CLEAR}Une personne digne de porter la médaille du Mérite...{WAIT}{CLEAR}... et qui aurait la force d'anéantir le mal qui a pris possession de l'Être suprême."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -514,11 +514,11 @@ STORE 0x18 0x1 0x0 0x2 0x42b40000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}C'est exact. Et Mynos a confié aux taupes l'organisation du championnat.{PAGE}"
+SAY "{VOICE=07}C'est exact. Et Mynos a confié aux taupes l'organisation du championnat."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Il ne ressemble pas tout à fait à l'original. Ah ça non, mon frère.{PAGE}{WAIT}{CLEAR}Le but est de trouver, d'une manière un peu funky, celui qui sera assez fort."
+SAY "{VOICE=07}Il ne ressemble pas tout à fait à l'original.{BREAK}Ah ça non, mon frère.{WAIT}{CLEAR}Le but est de trouver, d'une manière un peu funky, celui qui sera assez fort."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -545,7 +545,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Et nous avons trouvé quelqu'un qui dispose de la force nécessaire...{PAGE}{WAIT}{CLEAR}C'est de vous que je parle, bien sûr.{PAGE}"
+SAY "{VOICE=03}Et nous avons trouvé quelqu'un qui dispose de la force nécessaire...{WAIT}{CLEAR}C'est de vous que je parle, bien sûr."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -565,11 +565,11 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Vous, qui êtes digne de la médaille, nous prêterez-vous votre puissance？{PAGE}"
+SAY "{VOICE=03}Vous, qui êtes digne de la médaille, nous prêterez-vous votre puissance？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Allez voir le Divin Guerrier, qui a été si souillé par le mal. Réveillez-le！{PAGE}"
+SAY "{VOICE=03}Allez voir le Divin Guerrier, qui a été si souillé par le mal. Réveillez-le！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -593,7 +593,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0xc2240000
 SYS_1E 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Attendez une seconde！{PAGE}"
+SAY "{VOICE=07}Attendez une seconde！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -661,11 +661,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Il a disputé ce Championnat des Dresseurs{BREAK}pour le bien de tous les passagers！{PAGE}"
+SAY "{VOICE=07}Il a disputé ce Championnat des Dresseurs{BREAK}pour le bien de tous les passagers！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Et jadis, Empyréa a permis à des gens de quitter cette île par les airs.{PAGE}"
+SAY "{VOICE=07}Et jadis, Empyréa a permis à des gens de quitter cette île par les airs."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
@@ -689,7 +689,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42c20000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Les monstres géants de cette île n'ont juré allégeance qu'à un seul maître...{PAGE}{WAIT}{CLEAR}... le Divin Guerrier.{PAGE}"
+SAY "{VOICE=03}Les monstres géants de cette île n'ont juré allégeance qu'à un seul maître...{WAIT}{CLEAR}... le Divin Guerrier."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
@@ -705,7 +705,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Mais oui！ Une autre personne a autrefois obtenu les faveurs du Divin Guerrier...{PAGE}{WAIT}{CLEAR}... et c'était ce légendaire dresseur de monstres！{PAGE}"
+SAY "{VOICE=07}Mais oui！ Une autre personne a autrefois obtenu les faveurs du Divin Guerrier...{WAIT}{CLEAR}... et c'était ce légendaire dresseur de monstres！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41a00000
 STORE 0x18 0x1 0x0 0x2 0x42cc0000
@@ -745,7 +745,7 @@ STORE 0x18 0x1 0x0 0x0 0x40c00000
 STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}{E321}{NAME}, je sais que vous pouvez y arriver！{PAGE}{WAIT}{CLEAR}Vous aussi, vous pouvez devenir un dresseur légendaire！"
+SAY "{VOICE=07}{E321}{NAME}, je sais que vous pouvez y arriver！{WAIT}{CLEAR}Vous aussi, vous pouvez devenir un dresseur légendaire！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -788,7 +788,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Bien！ Assez bavardé. Sans plus de cérémonie...{PAGE}"
+SAY "{VOICE=03}Bien！ Assez bavardé. Sans plus de cérémonie..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

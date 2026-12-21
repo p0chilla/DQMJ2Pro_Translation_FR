@@ -133,11 +133,11 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}... Je suis navré de vous annoncer que le capitaine a été gravement blessé...{PAGE}{WAIT}{CLEAR}C'est incroyable qu'il ait réussi à tenir debout aussi longtemps.{PAGE}"
+SAY "{VOICE=03}... Je suis navré de vous annoncer que le capitaine a été gravement blessé...{WAIT}{CLEAR}C'est incroyable qu'il ait réussi à tenir debout aussi longtemps."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Nous ne pourrons pas faire grand-chose tant que nous serons sur cette île.{PAGE}{WAIT}{CLEAR}Nous devons rentrer chez nous, et vite！{PAGE}"
+SAY "{VOICE=03}Nous ne pourrons pas faire grand-chose tant que nous serons sur cette île.{WAIT}{CLEAR}Nous devons rentrer chez nous, et vite！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -173,7 +173,7 @@ WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Oh, je ne vais pas vous mentir. Ça ne va pas du tout.{PAGE}{WAIT}{CLEAR}Ça irait sans doute plus vite de construire un nouveau vaisseau."
+SAY "{VOICE=07}Oh, je ne vais pas vous mentir. Ça ne va pas du tout.{WAIT}{CLEAR}Ça irait sans doute plus vite de construire un nouveau vaisseau."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -226,14 +226,14 @@ JMP_ABS 0xc L_e5c
 L_f18:
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Désolé, Capitaine！ Je vous ai encore laissé tomber！{PAGE}{WAIT}{CLEAR}Après tout ce qu'on a traversé ensemble...!"
+SAY "{VOICE=07}Désolé, Capitaine！ Je vous ai encore laissé tomber！{WAIT}{CLEAR}Après tout ce qu'on a traversé ensemble...！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x42a00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Excusez-moi. Puis-je faire une petite suggestion？{PAGE}"
+SAY "{VOICE=07}Excusez-moi. Puis-je faire une petite suggestion？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -274,7 +274,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Je propose que ce soit {NAME} qui s'occupe du problème.{PAGE}"
+SAY "{VOICE=07}Je propose que ce soit {NAME} qui s'occupe du problème."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -299,12 +299,12 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Je suis certain que {NAME} nous trouvera{BREAK}un moyen de nous en sortir！{PAGE}"
+SAY "{VOICE=07}Je suis certain que {NAME} nous trouvera un moyen de nous en sortir！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x42480000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Empyréa nous a dit de nous en remettre aux forces du destin.{PAGE}{WAIT}{CLEAR}Si elle dit vrai, je crois que nous pouvons confier notre destin à {NAME}."
+SAY "{VOICE=07}Empyréa nous a dit de croire aux forces du destin. Si elle dit vrai,{WAIT}{CLEAR}je crois que nous pouvons confier notre destin à {NAME}."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -345,7 +345,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Capitaine！{PAGE}"
+SAY "{VOICE=07}Capitaine！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -460,11 +460,11 @@ WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Quand l'Albatros a fait le grand plongeon, j'ai dû nager pour survivre.{PAGE}{WAIT}{CLEAR}J'ai réussi à atteindre la côte...{PAGE}"
+SAY "{VOICE=07}Quand l'Albatros a fait le grand plongeon, j'ai dû nager pour survivre.{WAIT}{CLEAR}J'ai réussi à atteindre la côte..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Et là, j'ai repéré un véritable titan... le plus gros monstre que j'aie jamais vu.{PAGE}"
+SAY "{VOICE=07}Et là, j'ai repéré un véritable titan... le plus gros monstre que j'aie jamais vu."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
@@ -518,7 +518,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}{NAME}... Tel que tu es devenu...{BREAK}tu sauras atteindre cette côte...{PAGE}"
+SAY "{VOICE=07}{NAME}... Tel que tu es devenu...{BREAK}tu sauras atteindre cette côte..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"

@@ -78,7 +78,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x432a0000
 SYS_42 0x8 
 SETNAME "Khalamar"
-SAY "{VOICE=07}Encore toi！? Tu es revenu perturber mon sommeil, c'est ça？{PAGE}"
+SAY "{VOICE=07}Encore toi！？ Tu es revenu perturber mon sommeil, c'est ça？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -146,7 +146,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41200000
 SYS_17 0x8 
 SYS_42 0x8 
 SETNAME "Khalamar"
-SAY "{VOICE=07}... QUOI！? Tu es en train de me dire que cette petite boule de poils horripilante...{PAGE}{WAIT}{CLEAR}... était en fait le cœur de Lionyx, l'Être suprême！?{PAGE}"
+SAY "{VOICE=07}... QUOI！？ Tu es en train de me dire que cette petite boule de poils horripilante...{WAIT}{CLEAR}... était en fait le cœur de Lionyx, l'Être suprême！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40400000
@@ -258,15 +258,15 @@ STORE 0x18 0x1 0x40400000 0x2 0x0
 SYS_38 0x8 
 WAIT 0x10 0x2 0x3f800000
 SETNAME "Khalamar"
-SAY "{VOICE=07}Ç-Ça alors. Attends un peu...{PAGE}"
+SAY "{VOICE=07}Ç-Ça alors. Attends un peu..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Khalamar"
-SAY "{VOICE=07}Alors tu envisages de m'intégrer dans ton équipe et de m'emmener avec toi？{PAGE}"
+SAY "{VOICE=07}Alors tu envisages de m'intégrer dans ton équipe et de m'emmener avec toi？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Khalamar"
-SAY "{VOICE=07}Eh bien, si tu as battu l'Être suprême, je n'ai aucune chance de t'en empêcher.{PAGE}"
+SAY "{VOICE=07}Eh bien, si tu as battu l'Être suprême, je n'ai aucune chance de t'en empêcher."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Khalamar"
@@ -342,7 +342,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x432a0000
 SYS_42 0x8 
 SETNAME "Khalamar"
-SAY "{VOICE=07}Ah, c'est toi. Mes tentacules trépignaient d'impatience en t'attendant.{PAGE}"
+SAY "{VOICE=07}Ah, c'est toi. Mes tentacules trépignaient d'impatience en t'attendant."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -360,11 +360,11 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Khalamar"
-SAY "{VOICE=07}Bien, alors fais-moi rejoindre ton équipe et emmène-moi dans un endroit exotique.{PAGE}"
+SAY "{VOICE=07}Bien, alors fais-moi rejoindre ton équipe et emmène-moi dans un endroit exotique."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Khalamar"
-SAY "{VOICE=07}Si tu as réussi à battre l'Être suprême, je n'ai aucune chance de t'en empêcher.{PAGE}"
+SAY "{VOICE=07}Si tu as réussi à battre l'Être suprême, je n'ai aucune chance de t'en empêcher."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Khalamar"

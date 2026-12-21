@@ -105,7 +105,7 @@ STORE 0x18 0x1 0x40000000 0x2 0x41f00000
 SYS_02 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{VOICE=08}Je suis Empyréa, souveraine des cieux.{PAGE}"
+SAY "{VOICE=08}Je suis Empyréa, souveraine des cieux."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40a00000
@@ -123,7 +123,7 @@ STORE 0x18 0x1 0x0 0x2 0x41400000
 SYS_14 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Je suis Empyréa, souveraine des cieux.{PAGE}"
+SAY "{VOICE=08}Vous devez être ces créatures que l'on appelle \"humains\". Que me voulez-vous？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -164,15 +164,15 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Vous devez être ces créatures que l'on appelle \"humains\". Que me voulez-vous？"
+SAY "{VOICE=08}Je vois. Vous voulez que je me joigne à vous et que je vous aide à partir."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Je vois. Vous voulez que je me joigne à vous et que je vous aide à partir.{PAGE}"
+SAY "{VOICE=08}Je crains de ne pouvoir réaliser votre souhait.{WAIT}{CLEAR}Je ne sers qu'un seul maître..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Je crains de ne pouvoir réaliser votre souhait. Je ne sers qu'un seul maître...{PAGE}"
+SAY "{VOICE=08}Maintenant, si vous voulez bien m'excuser..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -190,16 +190,16 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Maintenant, si vous voulez bien m'excuser...{PAGE}"
+SAY "{VOICE=08}... C-Cette médaille！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Empyréa"
-SAY "{VOICE=08}... Cette médaille！{BREAK}... Je vois. Ça change tout.{PAGE}"
+SAY "{VOICE=08}... Je vois. Ça change tout."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Je suppose que c'est Mister Taupe qui vous a envoyés ici me chercher.{PAGE}"
+SAY "{VOICE=08}Je suppose que c'est Mister Taupe qui vous a envoyés ici me chercher."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -215,11 +215,11 @@ STORE 0x18 0x1 0x0 0x2 0x41200000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Il s'investit beaucoup pour l'avenir de cette île... et pour notre avenir à tous.{PAGE}"
+SAY "{VOICE=08}Il s'investit beaucoup pour l'avenir de cette île... et pour notre avenir à tous."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Vous ne pouviez pas trouver allié plus digne de confiance.{PAGE}"
+SAY "{VOICE=08}Vous ne pouviez pas trouver allié plus digne de confiance."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -274,7 +274,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43ff0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Écoutez-moi, humains！ Vous devez faire confiance aux forces du destin.{PAGE}"
+SAY "{VOICE=08}Entendez-moi, humains！{BREAK}Faites confiance aux forces du destin."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
@@ -373,11 +373,11 @@ SYS_4E 0x8
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Elle est partie...{PAGE}"
+SAY "{VOICE=07}Elle est partie..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Je crois que la \"créature suprême\" des taupes n'était pas cet oiseau.{PAGE}"
+SAY "{VOICE=07}Je crois que la \"créature suprême\" des taupes n'était pas cet oiseau."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -522,7 +522,7 @@ DATA 0x00000004
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Bétanie"
-SAY "{VOICE=08}Capitaine Hoess！ Qu'est-ce qu'il y a！? Que quelqu'un fasse quelque chose！"
+SAY "{VOICE=08}Capitaine Hoess！ Qu'est-ce qu'il y a！？{BREAK}Que quelqu'un fasse quelque chose！"
 WAIT 0x10 0x2 0x428c0000
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_04 0x8 

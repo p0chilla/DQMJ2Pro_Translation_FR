@@ -84,11 +84,11 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}... QUOI！ Tu as rencontré{BREAK}celui que j'étais enfant！？{PAGE}"
+SAY "{VOICE=07}... QUOI！ Tu as rencontré{BREAK}celui que j'étais enfant！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Et je tremblais devant le Seigneur Hyurde,{BREAK}incapable de faire un geste, c'est cela！？{PAGE}"
+SAY "{VOICE=07}Et je tremblais devant le Seigneur Hyurde,{BREAK}incapable de faire un geste, c'est cela！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
@@ -112,7 +112,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Moi-même, j'avais oublié cette histoire{BREAK}vieille comme le monde...{PAGE}"
+SAY "{VOICE=07}Moi-même, j'avais oublié cette histoire{BREAK}vieille comme le monde..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"

@@ -155,7 +155,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Misérable... Es-tu vraiment{BREAK}ce Hyurde que j'ai connu？{PAGE}"
+SAY "{VOICE=07}Misérable... Es-tu vraiment{BREAK}ce Hyurde que j'ai connu？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
@@ -173,7 +173,7 @@ DATA 0x00000003
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Seigneur Hyurde"
-SAY "{VOICE=03}Kek kek kek... Pendant que vous lambiniez,{BREAK}j'ai puisé le pouvoir du sanctuaire.{PAGE}"
+SAY "{VOICE=03}Kek kek kek... Pendant que vous lambiniez,{BREAK}j'ai puisé le pouvoir du sanctuaire."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41b80000
@@ -238,11 +238,11 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Seigneur Hyurde"
-SAY "{VOICE=03}Ka ka ka ka... M'être égaré en ces lieux{BREAK}aura été une chance inouïe.{PAGE}"
+SAY "{VOICE=03}Ka ka ka ka... M'être égaré en ces lieux{BREAK}aura été une chance inouïe."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Seigneur Hyurde"
-SAY "{VOICE=03}Je vais aspirer ce pouvoir en entier{BREAK}et devenir le roi des monstres！{PAGE}"
+SAY "{VOICE=03}Je vais aspirer ce pouvoir en entier{BREAK}et devenir le roi des monstres！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40400000
@@ -339,7 +339,7 @@ SYS_43 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Inutile de faire le brave. Devant un tel{BREAK}adversaire, la peur n'a rien de honteux.{PAGE}"
+SAY "{VOICE=07}Inutile de faire le brave. Devant un tel{BREAK}adversaire, la peur n'a rien de honteux."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
@@ -415,7 +415,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Seigneur Hyurde"
-SAY "{VOICE=03}Kek kek kek... Soit.{BREAK}C'est toi qui tomberas sous mes coups.{PAGE}"
+SAY "{VOICE=03}Kek kek kek... Soit.{BREAK}C'est toi qui tomberas sous mes coups."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Seigneur Hyurde"

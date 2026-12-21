@@ -135,7 +135,7 @@ STORE 0x18 0x1 0x40000000 0x2 0x41f00000
 SYS_02 0x8 
 WAIT 0x10 0x2 0x42b40000
 SYS_42 0x8 
-SAY "{VOICE=08}Je ne peux pas arriver au Championnat des Dresseurs à bord d'une poubelle..."
+SAY "{VOICE=08}C'est une plaisanterie, j'espère..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -161,29 +161,29 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42680000
 SYS_18 0x8 
 STORE 0x18 0x0 0x41000000 0x2 0x3f800000
 SYS_42 0x8 
-SAY "{VOICE=07}Désolé de vous avoir fait attendre, Mademoiselle. Je suis Eliès Hoess...{PAGE}{WAIT}{CLEAR}... le capitaine de ce beau vaisseau.{PAGE}"
+SAY "{VOICE=07}Désolé de vous avoir fait attendre, Mademoiselle. Je suis Eliès Hoess...{WAIT}{CLEAR}... le capitaine de ce beau vaisseau."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}C'est un véritable honneur d'accueillir la championne en titre à bord.{PAGE}"
+SAY "{VOICE=07}C'est un véritable honneur d'accueillir la championne en titre à bord."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{VOICE=08}Je vais demander à ma mère de m'affréter un vaisseau de luxe."
+SAY "{VOICE=08}Euh... Je vais plutôt m'abstenir, merci quand même.{WAIT}{CLEAR}Je doute que cette épave rouillée arrive à bon port en un seul morceau."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}... Eh bien, si c'est ce que vous voulez.{PAGE}{WAIT}{CLEAR}Pour être honnête, je suis plutôt soulagé que vous ne voyagiez pas avec nous."
+SAY "{VOICE=07}... Eh bien, si c'est ce que vous voulez.{WAIT}{CLEAR}Pour être honnête, je suis plutôt soulagé que vous ne voyagiez pas avec nous."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{VOICE=08}Hein！?"
+SAY "{VOICE=08}Hein！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -196,11 +196,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Il y a beaucoup de marchandises et je cherchais à alléger l'appareil...{PAGE}"
+SAY "{VOICE=07}Il y a beaucoup de marchandises et je cherchais à alléger l'appareil..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Vous me rendez service en annulant...{PAGE}{WAIT}{CLEAR}Maintenant, je pense pouvoir amener mes passagers à destination en un temps record."
+SAY "{VOICE=07}Vous me rendez service en annulant...{WAIT}{CLEAR}Maintenant, je pense pouvoir amener mes passagers à destination en un temps record."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -238,7 +238,7 @@ STORE 0x18 0x1 0x0 0x0 0x41100000
 STORE 0x18 0x1 0x3f800000 0x2 0x43140000
 SYS_18 0x8 
 SYS_42 0x8 
-SAY "{VOICE=08}Une seconde！ Êtes-vous en train de me dire que je suis trop lourde！?"
+SAY "{VOICE=08}Une seconde！ Êtes-vous en train de me dire que je suis trop lourde！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -344,10 +344,10 @@ STORE 0x18 0x1 0x0 0x0 0x41100000
 STORE 0x18 0x1 0x3f800000 0x2 0x43140000
 SYS_18 0x8 
 SYS_42 0x8 
-SAY "{VOICE=08}Mmpf. Eh bien, ravie de vous épargner la terrible épreuve de me transporter.{PAGE}"
+SAY "{VOICE=08}Mmpf. Eh bien, ravie de vous épargner la terrible épreuve de me transporter."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
-SAY "{VOICE=08}Bonne chance pour faire tout le trajet aux commandes de ce tas de ferraille！{PAGE}"
+SAY "{VOICE=08}Bonne chance pour faire tout le trajet aux commandes de ce tas de ferraille！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SAY "{VOICE=08}À mon avis, quand vous arriverez enfin, le tournoi sera déjà terminé."

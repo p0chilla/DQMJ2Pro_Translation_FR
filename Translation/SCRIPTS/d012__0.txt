@@ -264,19 +264,19 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Waouh！ Voilà ces vrais êtres humains qui font leur défilé！{PAGE}"
+SAY "{VOICE=07}Waouh！Voilà ces humains groovy qui font leur défilé！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Vous savez depuis combien de temps on vous attend, mes potes bigleux et moi？{PAGE}{WAIT}{CLEAR}On se demandait quand quelqu'un viendrait avec cette super médaille.{PAGE}"
+SAY "{VOICE=07}Vous savez depuis combien de temps on vous attend, mes potes bigleux et moi？{WAIT}{CLEAR}On se demandait quand quelqu'un viendrait avec cette super médaille."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Elle prouve que vous êtes digne du Championnat des Dresseurs de l'île.{PAGE}"
+SAY "{VOICE=07}Elle prouve que vous êtes digne du Championnat des Dresseurs de l'île."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Animer ce championnat est la tâche la plus top pour une taupe, voyez-vous？{PAGE}"
+SAY "{VOICE=07}Animer ce championnat est la tâche la plus top pour une taupe, voyez-vous？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -338,7 +338,7 @@ SYS_53 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Mesdames et Messieurs, le spectacle va commencer... bientôt！{PAGE}"
+SAY "{VOICE=07}Mes taupes et Messieurs, le spectacle va commencer！"
 STORE 0x18 0x1 0x0 0x2 0x43530000
 SYS_41 0x8 
 SYS_44 0x8 
@@ -375,11 +375,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Je vous expliquerai les règles une fois que tout sera prêt...{PAGE}"
+SAY "{VOICE=07}Je vous expliquerai les règles une fois que tout sera prêt..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}... et alors nous verrons si vous êtes à la hauteur pour le championnat.{PAGE}"
+SAY "{VOICE=07}... et alors nous verrons si vous êtes assez branchés pour le championnat."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -400,7 +400,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}D'après les règles sacrées du tournoi, vous avez droit à un coup de main...{PAGE}"
+SAY "{VOICE=07}Et selon les règles sacrées du tournoi, vous avez le droit à un coup de main..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SPAWN 0x10 L_28d8
@@ -414,7 +414,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41b80000
 STORE 0x18 0x0 0x40800000 0x2 0x3f800000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Dr Flappy, venez me rejoindre sur scène！{PAGE}"
+SAY "{VOICE=07}Dr Flappy, venez me rejoindre sur scène！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -485,15 +485,15 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Ce petit monsieur est le Dr Flappy.{PAGE}{WAIT}{CLEAR}Il est le maître incontesté de la synthèse, le magicien des mélanges.{PAGE}"
+SAY "{VOICE=07}Ce petit monsieur est le Dr Flappy.{WAIT}{CLEAR}Il est le maître incontesté de la synthèse, le magicien des mélanges."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}La synthèse est la chose la plus belle et la plus funky au monde.{PAGE}{WAIT}{CLEAR}Elle consiste à fusionner deux monstres pour en créer un plus fort, plus groovy！{PAGE}"
+SAY "{VOICE=07}La synthèse est la chose la plus belle et la plus funky au monde.{WAIT}{CLEAR}Elle consiste à fusionner deux monstres pour en créer un plus fort, plus groovy！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Si vous ne vous servez pas de la synthèse, vous n'avez aucune chance.{PAGE}"
+SAY "{VOICE=07}Sans synthèse à gogo, aucune chance, mon ami."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -521,11 +521,11 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Bon, mes potes et moi, on va s'occuper de tout installer ici.{PAGE}{WAIT}{CLEAR}Et si vous retourniez dans votre engin volant pendant un petit moment？{PAGE}"
+SAY "{VOICE=07}Bon, mes potes et moi, on va s'occuper de tout installer ici.{WAIT}{CLEAR}Et si vous retourniez dans votre engin volant pendant un petit moment？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Enchaînez les victoires au championnat et le chemin s'ouvrira devant vous！ "
+SAY "{VOICE=07}Enchaînez les victoires au championnat et le chemin s'ouvrira devant vous！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

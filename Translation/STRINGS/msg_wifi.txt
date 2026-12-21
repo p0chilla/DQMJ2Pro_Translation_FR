@@ -29,8 +29,8 @@ DB Reprendre au 5e combat
 DB　Effacer les résultats
 DB
 DB　Effacer le profil joueur
-Zone Nintendo{315} Lieu : {322}{315} N° : {324}
-Zone Nintendo{315} Type : {322}{315} PA : {324}
+Zone Nintendo{315} Lieu： {322}{315} N°： {324}
+Zone Nintendo{315} Type： {322}{315} PA： {324}
 
 
 Utilisez la connexion Wi-Fi Nintendo pour participer au Championnat du Monde des Monstres (CMM).
@@ -60,7 +60,7 @@ Voir la description
 Championnat du Monde
 À propos des classements
 À propos des catégories
-À propos des matchs à "domicile" et à "l'extérieur"
+À propos des matchs à "domicile"et à"l'extérieur"
 Organisation du tournoi
 Règles d'inscription
 
@@ -183,7 +183,7 @@ Origine
 RANG
 Équipe
 Points de victoire
-Catégorie : {322}
+Catégorie： {322}
 Rang de l'équipe
 Classement mondial
 Classement régional
@@ -191,7 +191,7 @@ Victoires / Défaites
 {322} Victoire(s)
 {322} Défaite(s)
 Victoires
-Rang : {322}
+Rang： {322}
 {322}e Tournoi ({324})
 {322}e tour
 +
@@ -224,7 +224,7 @@ Historique contre cet adversaire
 ☆6
 ☆7
 ☆PRO
-Rang de l'équipe :
+Rang de l'équipe：
 Autres points obtenus
 ・
 
@@ -246,9 +246,9 @@ Vous devez déterminer un lieu de résidence dans "Config. données utilisateur"
 Il se peut que votre équipe présente des données de monstres non autorisées.{315}Veuillez la réorganiser dans "Config. données utilisateur".
 Votre équipe ne peut pas compter deux monstres de la même espèce！{315}Veuillez la réorganiser dans "Config. données utilisateur".
 Vos données d'inscription n'ayant pas été mises à jour depuis un certain temps, elles ont été supprimées des résultats du Championnat du Monde des Monstres.
-Vous recevez {315}{322} en guise de prix de participation！
+Vous recevez{315}{322} en guise de prix de participation！
 Valider l'inscription pour le {322}？
-Pour votre participation, vous recevez :{315}{322} × {324}！
+Pour votre participation, vous recevez：{315}{322} × {324}！
 L'enclos des monstres est plein！{315}À moins de relâcher un monstre, vous ne pourrez pas recevoir la récompense.{315}Voulez-vous relâcher un monstre？
 Inscription terminée！
 Vérification du contenu de l'inscription.
@@ -262,14 +262,14 @@ Incroyable！ Un cadeau spécial de SQEX{315}vous a été envoyé！！
 Les monstres portant la marque "Invité"{315}ne peuvent pas participer au Championnat{315}du Monde des Monstres.
 {322}
 
-Il n'y a pas eu suffisamment de participants au Championnat du Monde des Monstres en cours, aucun classement n'est donc disponible pour l'instant. 
+Il n'y a pas eu suffisamment de participants au Championnat du Monde des Monstres en cours, aucun classement n'est donc disponible pour l'instant.
 Le serveur du Championnat du Monde des Monstres rencontre actuellement quelques problèmes.{315}Veuillez essayer de vous reconnecter ultérieurement.
 
 Le Championnat du Monde des Monstres n'est pas encore ouvert.{315}Rendez-vous sur le site de DQM Joker 2 Professional pour plus d'informations.
 
 
 
-Voici le classement de la catégorie {322}{315}autour du rang de votre équipe.{315}{315}" Rang moyen des équipes d'hier : {324}
+Voici le classement de la catégorie {322}{315}autour du rang de votre équipe.{315}{315}" Rang moyen des équipes d'hier： {324}
 Vos données n'apparaissent pas encore,{315}car vous participez pour la première fois{315}au Championnat du Monde des Monstres aujourd'hui.{315}Veuillez patienter le temps que le calcul{315}des résultats des combats soit terminé.
 
 Téléchargement des données en cours...
@@ -278,11 +278,11 @@ Un monstre de votre équipe ne correspond{315}pas aux critères de la catégorie
 Vérification du contenu en cours.{315}Veuillez patienter un moment.
 Création de vos données d'utilisateur{315}en cours.
 Pour commencer, veuillez choisir{315}le nom de votre équipe.
-La catégorie d'inscription a été{315}configurée sur : {322}
+La catégorie d'inscription a été{315}configurée sur： {322}
 Dans le CMM n°{322} ({324}) vous étiez classé {30b}z.
 Félicitations！{315}Vous avez remporté le CMM n°{322} ({324}).
 Vous avez gagné une récompense！{315}Vous recevez：{322}×{324}！
-En guise de prix de la victoire,{315}vous recevez : {322}！
+En guise de prix de la victoire,{315}vous recevez： {322}！
 Se connecter à la{315}connexion Wi-Fi Nintendo？
 Déconnexion de la{315}connexion Wi-Fi Nintendo.
 Vous n'êtes plus connecté à la connexion Wi-Fi Nintendo.{315}Vos données vont être enregistrées. N'éteignez pas la console.
@@ -306,7 +306,7 @@ Comme il s'agit de votre première inscription,{315}aucune donnée d'utilisateur
 Connexion au Wi-Fi en cours et{315}envoi des résultats de combat.{315}Veuillez patienter un moment.
 
 
-Vous ne pouvez pas enregistrer votre équipe car elle contient des monstres invités.{315}Réorganisez votre équipe dans "Config. données utilisateur". 
+Vous ne pouvez pas enregistrer votre équipe car elle contient des monstres invités.{315}Réorganisez votre équipe dans "Config. données utilisateur".
 Si vous n'accédez pas à la connexion Wi-Fi Nintendo, les résultats ne seront pas transmis et votre progression ne sera pas enregistrée.{315}Vous ne pourrez pas non plus recevoir de récompense en cas de victoire.
 Voulez-vous toujours quitter le Championnat du Monde des Monstres sans accéder à la connexion Wi-Fi Nintendo？
 
@@ -322,7 +322,7 @@ Votre compte de points du jour sera reflété{315}dans le classement de demain.
 Nous espérons vous revoir demain au Championnat du Monde des Monstres.
 {322} se relève{315}et vous regarde en semblant vouloir devenir votre ami.{315}Voulez-vous qu'il rejoigne votre équipe？
 Vous avez gagné une récompense - {322}！
-En guise de récompense,{315}vous recevez : {322} × {324}！
+En guise de récompense,{315}vous recevez： {322} × {324}！
 Malheureusement, pas de récompense pour vous cette fois-ci.{315}Donnez tout ce que vous avez et visez le haut du classement la prochaine fois！
 Les résultats des combats à l'extérieur apparaîtront dans le classement de demain.
 {322} a rejoint vos rangs{315}et a été envoyé à l'enclos.
@@ -330,15 +330,15 @@ Vous avez battu l'équipe {322}！
 Vous avez perdu contre l'équipe {322}！
 {322} a rejoint votre équipe！
 Vous ne pouvez participer au Championnat du Monde des Monstres qu'une fois par jour.{315}Le Championnat du Monde des Monstres d'aujourd'hui étant terminé, vous ne pouvez plus participer.
-Quand vous remportez un combat, votre{315}compte de points de victoire augmente.{315}Plus votre compte est élevé, plus vous {315}grimperez vers le haut du classement.{315}Le classement change quotidiennement, {315}reflétant le compte de victoires et de{315}défaites.
-Dans le Championnat du Monde des{315}Monstres, il existe des combats{315}à domicile et à l'extérieur.{315}Dans les combats à domicile, vous{315}téléchargez les données de votre{315}adversaire, dans les combats à{315}l'extérieur, vos propres données sont {315}téléchargées par l'adversaire.
+Quand vous remportez un combat, votre{315}compte de points de victoire augmente.{315}Plus votre compte est élevé, plus vous{315}grimperez vers le haut du classement.{315}Le classement change quotidiennement,{315}reflétant le compte de victoires et de{315}défaites.
+Dans le Championnat du Monde des{315}Monstres, il existe des combats{315}à domicile et à l'extérieur.{315}Dans les combats à domicile, vous{315}téléchargez les données de votre{315}adversaire, dans les combats à{315}l'extérieur, vos propres données sont{315}téléchargées par l'adversaire.
 {322} - Que le combat avec l'équipe {324} commence！
 Vous avez déclaré forfait pour le Championnat du Monde des Monstres.{315}Vous serez également déclaré forfait pour tous les combats suivants.
 C'est tout pour aujourd'hui, dresseur！{315}Les combats sont terminés！
-Les catégories d'inscription sont divisées{315}selon le RANG de vos monstres. Il y a la{315}" Catégorie RANG F-D " pour les rangs F à D,{315}" Catégorie RANG C-A " pour les rangs C à A,{315}" Catégorie RANG S/SS " pour les rangs S et SS,{315}et la " Catégorie Sans restriction ", soit un{315}total de 4 catégories dans lesquelles combattre.
+Les catégories d'inscription sont divisées{315}selon le RANG de vos monstres. Il y a la{315}"Catégorie RANG F-D" pour les rangs F à D,{315}"Catégorie RANG C-A" pour les rangs C à A,{315}"Catégorie RANG S/SS" pour les rangs S et SS,{315}et la "Catégorie Sans restriction", soit un{315}total de 4 catégories dans lesquelles combattre.
 {322}part{315}dans l'enclos des monstres.
 Bienvenue au Championnat du Monde des Monstres！
-Visez le haut du classement et essayez {315}de prendre la première place！
+Visez le haut du classement et essayez{315}de prendre la première place！
 Sans plus attendre, voici le dernier classement！
 Vous êtes actuellement numéro un！{315}Continuez cet excellent travail！
 Vous faites actuellement partie des dix meilleurs！{315}La première place est à portée de main！
@@ -389,8 +389,8 @@ Il n'y a aucune donnée disponible{315}concernant les anciens champions.
 Il n'y a aucune donnée disponible{315}concernant les anciens champions.
 Veuillez sélectionner la catégorie{315}que vous souhaitez modifier.
 Si vous changez de catégorie,{315}vos points de victoire retomberont à 0.{315}Voulez-vous vraiment continuer？
-La catégorie a bien été modifiée.{315}En raison de ce changement, votre équipe contient{315}des monstres non autorisés. Vous allez être{315}redirigé vers l'écran " Former l'équipe ".{315}Veuillez choisir des monstres éligibles.
-Les inscriptions pour aujourd'hui sont closes.{315}Pour plus de détails concernant les horaires,{315}veuillez consulter le site officiel de{315}Dragon Quest Monsters : Joker 2 Professional.
+La catégorie a bien été modifiée.{315}En raison de ce changement, votre équipe contient{315}des monstres non autorisés. Vous allez être{315}redirigé vers l'écran "Former l'équipe".{315}Veuillez choisir des monstres éligibles.
+Les inscriptions pour aujourd'hui sont closes.{315}Pour plus de détails concernant les horaires,{315}veuillez consulter le site officiel de{315}Dragon Quest Monsters： Joker 2 Professional.
 La catégorie a bien été modifiée.
 Sanguini Vache vous donne {322}！{315}
 Sanguini Vache vous donne {322} x{324}！{315}
@@ -407,9 +407,9 @@ Affichez les dix meilleures équipes du classement régional.
 Affichez un classement de 10 joueurs{315}centré autour de votre propre rang.
 Affichez les anciens champions du Championnat du Monde des Monstres.
 Personne n'est enregistré dans votre liste d'amis.
-Si vous supprimez cette entrée de votre liste d'amis, {315}vous ne pourrez plus affronter cet ami via la connexion Wi-Fi Nintendo {315}jusqu'à ce que vous l'ajoutiez à nouveau à votre liste d'amis.
+Si vous supprimez cette entrée de votre liste d'amis,{315}vous ne pourrez plus affronter cet ami via la connexion Wi-Fi Nintendo{315}jusqu'à ce que vous l'ajoutiez à nouveau à votre liste d'amis.
 Supprimée de votre liste d'amis.{315}
-Voulez-vous vraiment supprimer {315}cette entrée de votre liste d'amis？
+Voulez-vous vraiment supprimer{315}cette entrée de votre liste d'amis？
 Chargement des données en cours...{315}Veuillez patienter.
 Quelqu'un avec qui vous avez échangé vos codes ami.{315}
 Supprimez une entrée de votre liste d'amis.
@@ -429,22 +429,22 @@ Veuillez saisir un code ami.
 Code ami enregistré！
 Voulez-vous enregistrer un autre code ami？
 Enregistrement des codes ami terminé.
-Ce code ami est incorrect. {315}Veuillez le vérifier puis essayez à nouveau de le saisir.
-Votre liste d'amis est pleine. {315}Veuillez supprimer une entrée avant d'en ajouter une autre.{315}
+Ce code ami est incorrect.{315}Veuillez le vérifier puis essayez à nouveau de le saisir.
+Votre liste d'amis est pleine.{315}Veuillez supprimer une entrée avant d'en ajouter une autre.{315}
 Veuillez saisir un code ami.
 Ce code ami a déjà été saisi.
-Vous n'avez pas encore de code ami.{315}Ce code permet à vos amis de vous identifier pendant que vous jouez {315}via la connexion Wi-Fi Nintendo.
-La connexion Wi-Fi Nintendo considère {315}votre carte DS et votre console comme un ensemble. 
+Vous n'avez pas encore de code ami.{315}Ce code permet à vos amis de vous identifier pendant que vous jouez{315}via la connexion Wi-Fi Nintendo.
+La connexion Wi-Fi Nintendo considère{315}votre carte DS et votre console comme un ensemble.
 Accès à la connexion Wi-Fi Nintendo...{315}Veuillez patienter...
 Les informations d'utilisateur de la connexion Wi-Fi Nintendo de cette console ont été sauvegardées sur la carte DS. À partir de maintenant, utilisez cette console pour vous connecter à la connexion Wi-Fi Nintendo.
 Votre code ami est {322}.
 Déconnexion de la{315}connexion Wi-Fi Nintendo.
 Vous avez été déconnecté de la{315}connexion Wi-Fi Nintendo.
 La récupération du code ami a été{315}annulée. Retour au menu de la{315}connexion Wi-Fi Nintendo.
-Vous avez déjà un code ami.{315}Votre code ami est {315}{322}.
+Vous avez déjà un code ami.{315}Votre code ami est{315}{322}.
 Les informations d'utilisateur de la connexion Wi-Fi Nintendo de cette console et de la carte DS ne correspondent pas. Impossible de se connecter à la{315}connexion Wi-Fi Nintendo.
 Vous perdrez toutes les données utilisées pour vous connecter à la connexion Wi-Fi Nintendo si vous continuez.
-Vos informations d'utilisateur de la{315}connexion Wi-Fi Nintendo peuvent avoir été{315}effacées. Vérifiez vos paramètres de la{315} connexion Wi-Fi Nintendo.
+Vos informations d'utilisateur de la{315}connexion Wi-Fi Nintendo peuvent avoir été{315}effacées. Vérifiez vos paramètres de la{315}connexion Wi-Fi Nintendo.
 En échangeant vos codes ami,{315}vous pourrez vous affronter via{315}la connexion Wi-Fi Nintendo.
 Dummy
 Obtenir un code ami？
@@ -474,7 +474,7 @@ Le service de connexion Wi-Fi Nintendo pour ce logiciel a été interrompu. Visi
 Le point d'accès n'est pas disponible. Vous ne pouvez pas vous connecter. Veuillez réessayer ultérieurement.{315}Pour toute assistance, visitez le site support.nintendo.com.{315}Code d'erreur： {322}
 Aucun point d'accès ne se trouve à proximité. Veuillez réessayer en vous rapprochant d'un point d'accès. Pour toute assistance, visitez le site support.nintendo.com.{315}Code d'erreur： {322}
 Aucun point d'accès compatible ne se trouve à proximité. Veuillez vérifier vos paramètres de connexion et réessayer.{315}Pour toute assistance, visitez le site support.nintendo.com.{315}Code d'erreur： {322}
-Connexion au connecteur Wi-Fi USB{315}Nintendo impossible. Veuillez vérifier{315}les paramètres du connecteur Wi-Fi USB{315}dans la configuration de la Connexion Wi-Fi Nintendo.{315}Code erreur : {322}
+Connexion au connecteur Wi-Fi USB{315}Nintendo impossible. Veuillez vérifier{315}les paramètres du connecteur Wi-Fi USB{315}dans la configuration de la Connexion Wi-Fi Nintendo.{315}Code erreur： {322}
 Impossible de se connecter à la{315}connexion Wi-Fi Nintendo. Vérifiez les paramètres de la connexion puis réessayez. Pour toute assistance, visitez le site support.nintendo.com.{315}Code d'erreur： {322}
 Aucune réponse. Le joueur n'est pas connecté à la connexion Wi-Fi Nintendo ou vous n'êtes pas dans sa liste d'amis.{315}Code d'erreur： {322}
 Erreur de communication. Pour toute assistance, visitez le site support.nintendo.com.{315}Code d'erreur： {322}
@@ -496,7 +496,7 @@ Composition de l'équipe
 Consulter les règles
 
 
-Mise à jour de la liste d'amis de :{315}{322}.
+Mise à jour de la liste d'amis de：{315}{322}.
 {322}a changé son nom en {324}.{315}C'est ce nouveau nom qui sera utilisé dans le jeu désormais.
 En attente de la confirmation de l'adversaire.{315}Veuillez patienter quelques instants.
 {322}{315}est parti...
@@ -516,18 +516,18 @@ Adversaire
 Rang de l'équipe
 {322}V
 {322}D
-{322}Combat(s)
-Meilleur rang : Chpt du Monde
-Catégorie Rangs F-D
-Catégorie Rangs C-A
-Catégorie Rangs S-SS
-Catégorie Libre
+{322} combats
+Meilleur rang： Chpt du Monde
+Rangs F-D
+Rangs C-A
+Rangs S-SS
+Libre
 
 {322}e Place
 Match aléatoire
 Mode Passant
 Défi Survie
-Temps de jeu
+Durée
 Monstrothèque
 {322}Équipe(s)
 Le profil est actuellement affiché{315}sur l'écran supérieur.
@@ -536,7 +536,7 @@ Le profil est actuellement affiché{315}sur l'écran supérieur.
 Impossible d'accéder à la{315}connexion Wi-Fi Nintendo avec ce nom de héros. Veuillez changer le nom du héros.
 Impossible d'accéder à la connexion Wi-Fi{315}Nintendo avec ce nom de monstre ({322}).{315}Veuillez changer le nom du monstre.
 Il se peut que votre équipe présente des données de monstres non autorisées.{315}Veuillez la réorganiser dans{315}"Composition de l'équipe".
-Le combat contre {322}{315}de la région : {324}{315}va commencer！
+Le combat contre {322}{315}de la région： {324}{315}va commencer！
 Le combat contre {322}{315}va commencer！
 Combattre
 Composition de l'équipe
@@ -593,7 +593,7 @@ Hiroshima
 Yamaguchi
 Tokushima
 Kagawa
-Ehime 
+Ehime
 Kochi
 Fukuoka
 Saga

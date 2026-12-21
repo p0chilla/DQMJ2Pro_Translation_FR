@@ -51,7 +51,7 @@ officielle française du jeu (donc cohérents avec ce que vous voyez à l'écran
 
 ---
 
-## Installation
+## Installation (à préciser)
 
 1. Procurez-vous **votre propre ROM japonaise** de *Joker 2 Professional*
    (fichier `.nds`, environ 256 Mo). **Aucune ROM n'est distribuée ici**, ni avant
@@ -82,6 +82,11 @@ Le guide joueur détaille la procédure pas à pas.
 ---
 
 ## Crédits
+**Traduction française**
+- **Reflex** : traduction, relecture et adaptation de l'ensemble des textes, playtest.
+- **Sfynx** : traduction (également auteur des VF de *Joker 3*, *Joker 3
+  Professional* et *DQM2 3DS*) et playtest, correctifs.
+- **TheFrenchPepeAI** : traduction, outillage 
 
 **Développement technique**
 - **Ceris White** : boîte à outils Python de modification de la ROM + injection du
@@ -98,13 +103,6 @@ Le guide joueur détaille la procédure pas à pas.
 **Nouvelles recettes de synthèse**
 - **Darko, Hoodiniebobeenie, Anthcny** : création des recettes et équilibrage.
 
-**Traduction française**
-- **Sfynx** : traduction (également auteur des VF de *Joker 3*, *Joker 3
-  Professional* et *DQM2 3DS*).
-- **TheFrenchPepeAI** : traduction, outillage d'extraction et de contrôle,
-  transplantation de la version officielle, écrans personnalisés.
-- **Reflex** : traduction, playtest.
-
 **Testeurs (version anglaise)** : Ilario, Reflex, Gerb, Darko, GemSlimee,
 Hoodinibobeenie, Mad Raigo, Matthew McConville, Nurfed, Chris, diortememirp,
 Nightaura, Sloppydeck, Anti-Tank Guided Missile, Ghostface, Blark.
@@ -113,31 +111,6 @@ Nightaura, Sloppydeck, Anti-Tank Guided Missile, Ghostface, Blark.
 pour héberger la collaboration.
 
 ---
-
-## Notes techniques (pour les traducteurs)
-
-Le fichier **[ERREURS_CORRIGEES.md](ERREURS_CORRIGEES.md)** détaille, en français
-et en anglais, tous les pièges du moteur rencontrés et leur correction (tampon de
-combat caché, débordements de tampons, codes de variables, etc.). De quoi gagner
-des dizaines d'heures pour une traduction vers une autre langue. En résumé :
-
-- **`grow_msg_pool` est obligatoire** (sinon le jeu se fige après la saisie du nom
-  du héros : les textes traduits, plus longs, débordent la mémoire d'origine).
-- **Les codes de variables `{E3xx}` doivent être conservés** : le moteur les
-  utilise pour résoudre les variables (nom du héros, nom d'objet, accord des
-  articles). Les retirer casse leur affichage. `{E32A}` (nom d'objet côté européen)
-  doit être réécrit `{E328}` (côté *Professional*).
-- **`msg_battle` a un tampon de combat dédié** calibré ~taille anglaise : s'il
-  déborde, tout le menu et les messages de combat s'affichent vides. À condenser.
-
-Pour patcher **manuellement** (sans le patcheur graphique), ou sur console réelle
-par une autre méthode, un patch anti-piracy doit être pré-appliqué, sinon un
-personnage nécessaire à la progression (« Eugene Pool », le vieil homme du
-zeppelin) reste introuvable. Ce mécanisme ne se déclenche pas en émulation. **Le
-patcheur graphique fourni s'en charge déjà automatiquement.**
-
----
-
 ## Cadre légal
 
 Aucune ROM n'est distribuée, patchée ou non. Ce dépôt ne contient que des outils

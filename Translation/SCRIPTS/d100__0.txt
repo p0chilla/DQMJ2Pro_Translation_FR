@@ -169,7 +169,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Mesdames et Messieurs！{BREAK}Et chers monstres, bien sûr！{PAGE}"
+SAY "{VOICE=07}Mesdames et Messieurs！{BREAK}Et chers monstres, bien sûr！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -186,7 +186,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}L'heure est enfin venue de déclarer le Vrai Championnat des Dresseurs ouvert！{PAGE}{WAIT}{CLEAR}Commençons par faire connaissance avec nos jeunes et vaillants dresseurs！{PAGE}"
+SAY "{VOICE=07}L'heure est enfin venue de déclarer le Vrai Championnat des Dresseurs ouvert！{WAIT}{CLEAR}Commençons par faire connaissance avec nos jeunes et vaillants dresseurs！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -225,7 +225,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{PAGE}{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！{PAGE}"
+SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -264,7 +264,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42e60000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et face à lui ce soir, une poigne de fer sous des oreilles de lapin... Bétanie！{PAGE}"
+SAY "{VOICE=07}Et face à lui ce soir, une poigne de fer sous des oreilles de lapin... Bétanie！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -281,7 +281,7 @@ SYS_1F 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Elle n'est pas la dresseuse la plus expérimentée du monde...{PAGE}{WAIT}{CLEAR}En fait, elle est peut-être la moins expérimentée du monde...{PAGE}{WAIT}{CLEAR}Mais voyons comment elle va s'en sortir face à notre champion！"
+SAY "{VOICE=07}Elle n'est pas la dresseuse la plus expérimentée du monde...{WAIT}{CLEAR}En fait, elle est peut-être la moins expérimentée du monde...{WAIT}{CLEAR}Mais voyons comment elle va s'en sortir face à notre champion！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -301,7 +301,7 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Bétanie"
-SAY "{VOICE=08}Oh là là！ La Bande de Brutes de Bétanie affronte {NAME} en premier！{PAGE}{WAIT}{CLEAR}Oooh, ma vieille maman serait si fière de moi, bénie soit-elle！"
+SAY "{VOICE=08}Oh là là！ La Bande de Brutes de Bétanie affronte {NAME} en premier！{WAIT}{CLEAR}Oooh, ma vieille maman serait si fière de moi, bénie soit-elle！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -314,7 +314,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42e60000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Attachez vos ceintures, la 1re manche de qualification va commencer！{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！... FRAPPEZ！!!"
+SAY "{VOICE=07}Attachez vos ceintures, la 1re manche de qualification va commencer！{WAIT}{CLEAR}... À vos marques！ ... Prêts！... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -376,7 +376,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Mesdames, Messieurs et chers monstres！{PAGE}"
+SAY "{VOICE=07}Mesdames, Messieurs et chers monstres！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -393,7 +393,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Le Vrai Championnat des Dresseurs ouvre à nouveau ses portes！{PAGE}{WAIT}{CLEAR}Commençons par faire connaissance avec nos concurrents！{PAGE}"
+SAY "{VOICE=07}Le Vrai Championnat des Dresseurs ouvre à nouveau ses portes！{WAIT}{CLEAR}Commençons par faire connaissance avec nos concurrents！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -432,7 +432,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{PAGE}{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！{PAGE}"
+SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -471,7 +471,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42e60000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et face à lui ce soir, une poigne de fer sous des oreilles de lapin... Bétanie！{PAGE}"
+SAY "{VOICE=07}Et face à lui ce soir, une poigne de fer sous des oreilles de lapin... Bétanie！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -514,7 +514,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42e60000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Attachez vos ceintures, la 1re manche de qualification va commencer！{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！... FRAPPEZ！!!"
+SAY "{VOICE=07}Attachez vos ceintures, la 1re manche de qualification va commencer！{WAIT}{CLEAR}... À vos marques！ ... Prêts！... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -576,7 +576,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et le vainqueur de cette 1re manche est... notre champion en titre, {NAME}！{PAGE}"
+SAY "{VOICE=07}Et le vainqueur de cette 1re manche est... notre champion en titre, {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -593,7 +593,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Passons tout de suite à la 2e manche de qualification. Voilà votre adversaire...{PAGE}"
+SAY "{VOICE=07}Passons tout de suite à la 2e manche de qualification. Voilà votre adversaire..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -636,7 +636,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42880000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Ce mécanicien a fait voler l'Albatros pendant 25 ans pour Eliès Hoess...{PAGE}{WAIT}{CLEAR}... le bestial Bob Lattirail！{PAGE}"
+SAY "{VOICE=07}Ce mécanicien a fait voler l'Albatros pendant 25 ans pour Eliès Hoess...{WAIT}{CLEAR}... le bestial Bob Lattirail！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -663,7 +663,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x428c0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Si Bob se masse l'épaule, ce n'est pas parce qu'il se fait vieux. Oh non！{PAGE}{WAIT}{CLEAR}Il se prépare juste à cogner le premier qui osera l'énerver！"
+SAY "{VOICE=07}Si Bob se masse l'épaule, ce n'est pas parce qu'il se fait vieux. Oh non！{WAIT}{CLEAR}Il se prépare juste à cogner le premier qui osera l'énerver！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -689,7 +689,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42880000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Ha ha！ Hum. Sans plus de cérémonie, voici la 2e manche de qualification！{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Ha ha！ Hum. Sans plus de cérémonie, voici la 2e manche de qualification！{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -748,7 +748,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et le vainqueur de cette 1re manche est... notre champion en titre, {NAME}！{PAGE}"
+SAY "{VOICE=07}Et le vainqueur de cette 1re manche est... notre champion en titre, {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -765,7 +765,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Passons tout de suite à la 2e manche de qualification. Voilà votre adversaire...{PAGE}"
+SAY "{VOICE=07}Passons tout de suite à la 2e manche de qualification. Voilà votre adversaire..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -836,7 +836,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}La mécanique de l'Albatros n'est peut-être pas parfaite...{PAGE}{WAIT}{CLEAR}... mais je connais tous les rouages d'une bonne équipe de monstres！"
+SAY "{VOICE=07}La mécanique de l'Albatros n'est peut-être pas parfaite...{WAIT}{CLEAR}... mais je connais tous les rouages d'une bonne équipe de monstres！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -855,7 +855,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42880000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Alors sans plus de cérémonie, continuons avec cette 2e manche de qualification！{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Alors sans plus de cérémonie, continuons avec cette 2e manche de qualification！{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -932,7 +932,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et le vainqueur de la 2e manche est... notre champion, {NAME}！{PAGE}"
+SAY "{VOICE=07}Et le vainqueur de la 2e manche est... notre champion, {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -949,7 +949,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Sans plus attendre, passons à la 3e manche de qualification...{PAGE}{WAIT}{CLEAR}... au cours de laquelle votre adversaire sera... TA-DA！{PAGE}"
+SAY "{VOICE=07}Sans plus attendre, passons à la 3e manche de qualification...{WAIT}{CLEAR}... au cours de laquelle votre adversaire sera... TA-DA！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -992,7 +992,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42d00000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}D'après mes notes, le sanguini vache adoré de notre prochaine concurrente...{PAGE}{WAIT}{CLEAR}... euh... était en fait... un DIEU！? (Est-ce possible！?){PAGE}{WAIT}{CLEAR}Eh bien, je suis sûr qu'elle a su gérer tout ça, voici Félicie... FLEURDELYS！!!{PAGE}"
+SAY "{VOICE=07}D'après mes notes, le sanguini vache adoré de notre prochaine concurrente...{WAIT}{CLEAR}... euh... était en fait... un DIEU！？{BREAK}(Est-ce possible！？){WAIT}{CLEAR}Eh bien, je suis sûr qu'elle a su gérer tout ça, voici Félicie... FLEURDELYS！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1009,7 +1009,7 @@ SYS_1F 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Maintenant, tout le monde se demande qui a pris la place de Comtesse.{PAGE}{WAIT}{CLEAR}Tous les regards sont tournés vers vous et vos monstres, Félicie."
+SAY "{VOICE=07}Maintenant, tout le monde se demande qui a pris la place de Comtesse.{WAIT}{CLEAR}Tous les regards sont tournés vers vous et vos monstres, Félicie."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1022,7 +1022,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Félicie Fleurdelys"
-SAY "{VOICE=08}Eh bien, forte de mon récent statut de bras droit du Divin Guerrier...{PAGE}{WAIT}{CLEAR}... je suis tout à fait prête à récupérer ma couronne de Reine des dresseurs！"
+SAY "{VOICE=08}Eh bien, forte de mon récent statut de bras droit du Divin Guerrier...{WAIT}{CLEAR}... je suis tout à fait prête à récupérer ma couronne de Reine des dresseurs！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1032,11 +1032,11 @@ STORE 0x18 0x1 0x0 0x2 0x42700000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Si {NAME} remporte cette manche, il aura passé les qualifications.{PAGE}"
+SAY "{VOICE=07}Si {NAME} remporte cette manche, il aura passé les qualifications."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Alors place à notre 3e et dernière manche de qualification！{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Alors place à notre 3e et dernière manche de qualification！{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -1095,7 +1095,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et le vainqueur de la 2e manche est... notre champion, {NAME}！{PAGE}"
+SAY "{VOICE=07}Et le vainqueur de la 2e manche est... notre champion, {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1112,7 +1112,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Sans reprendre notre souffle, passons à la 3e manche de qualification...{PAGE}{WAIT}{CLEAR}... au cours de laquelle votre adversaire sera... TA-DA！{PAGE}"
+SAY "{VOICE=07}Sans reprendre notre souffle, passons à la 3e manche de qualification...{WAIT}{CLEAR}... au cours de laquelle votre adversaire sera... TA-DA！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1189,11 +1189,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40a00000
 SYS_1F 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Si {NAME} remporte cette manche, il ira en finale.{PAGE}"
+SAY "{VOICE=07}Si {NAME} remporte cette manche, il ira en finale."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Alors passons à notre 3e et dernière manche de qualification！{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Alors passons à notre 3e et dernière manche de qualification！{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -1280,7 +1280,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Mesdames et Messieurs！{BREAK}Et chers monstres, bien sûr！{PAGE}"
+SAY "{VOICE=07}Mesdames et Messieurs！{BREAK}Et chers monstres, bien sûr！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1297,7 +1297,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}L'heure est enfin venue d'assister à notre grand événement！{PAGE}{WAIT}{CLEAR}Commençons par la présentation des concurrents！{PAGE}"
+SAY "{VOICE=07}L'heure est enfin venue d'assister à notre grand événement！{WAIT}{CLEAR}Commençons par la présentation des concurrents！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1336,7 +1336,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{PAGE}{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！{PAGE}"
+SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1379,7 +1379,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42680000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et face à lui, l'homme qui fait toujours passer ses passagers avant tout...{PAGE}{WAIT}{CLEAR}... le capitaine... Eliès... HOESS！!!{PAGE}"
+SAY "{VOICE=07}Et face à lui, l'homme qui fait toujours passer ses passagers avant tout...{WAIT}{CLEAR}... le capitaine... Eliès... HOESS！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1400,7 +1400,7 @@ SYS_1F 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Les archives nous révèlent qu'Eliès était un excellent dresseur...{PAGE}{WAIT}{CLEAR}... jusqu'à ce qu'il soit disqualifié pour avoir voyagé clandestinement！"
+SAY "{VOICE=07}Les archives nous révèlent qu'Eliès était un excellent dresseur...{WAIT}{CLEAR}... jusqu'à ce qu'il soit disqualifié pour avoir voyagé clandestinement！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1423,7 +1423,7 @@ STORE 0x18 0x1 0x0 0x2 0x42700000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Voyons lequel de ces deux concurrents va mettre son adversaire en échec.{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Voyons lequel de ces deux concurrents va mettre son adversaire en échec.{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -1477,7 +1477,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Mesdames, Messieurs et chers monstres！{PAGE}"
+SAY "{VOICE=07}Mesdames, Messieurs et chers monstres！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1494,7 +1494,7 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}L'heure est enfin venue d'assister à notre grand événement！{PAGE}{WAIT}{CLEAR}Commençons par la présentation des concurrents！{PAGE}"
+SAY "{VOICE=07}L'heure est enfin venue d'assister à notre grand événement！{WAIT}{CLEAR}Commençons par la présentation des concurrents！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1533,7 +1533,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{PAGE}{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！{PAGE}"
+SAY "{VOICE=07}Tout d'abord... un jeune homme nettement moins exubérant que sa coiffure...{WAIT}{CLEAR}... notre champion en titre, le mystérieux, l'inquiétant... {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1576,7 +1576,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42680000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et face à lui, l'homme qui fait toujours passer ses passagers avant tout...{PAGE}{WAIT}{CLEAR}... le capitaine... Eliès... HOESS！!!{PAGE}"
+SAY "{VOICE=07}Et face à lui, l'homme qui fait toujours passer ses passagers avant tout...{WAIT}{CLEAR}... le capitaine... Eliès... HOESS！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1619,7 +1619,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40a00000
 SYS_1F 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Voyons lequel de ces deux concurrents va mettre son adversaire en échec.{PAGE}{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Voyons lequel de ces deux concurrents va mettre son adversaire en échec.{WAIT}{CLEAR}... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -1687,7 +1687,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et le vainqueur de ce premier combat est notre champion... {NAME}！{PAGE}"
+SAY "{VOICE=07}Et le vainqueur de ce premier combat est notre champion... {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1704,13 +1704,13 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}La tension est palpable...{PAGE}{WAIT}{CLEAR}Ce combat sera-t-il le dernier？{PAGE}"
+SAY "{VOICE=07}La tension est palpable...{WAIT}{CLEAR}Ce combat sera-t-il le dernier？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Passons au dernier concurrent qui va affronter {NAME}.{PAGE}{WAIT}{CLEAR}Qui d'autre cela pouvait-il être？{PAGE}"
+SAY "{VOICE=07}Passons au dernier concurrent qui va affronter {NAME}.{WAIT}{CLEAR}Qui d'autre cela pouvait-il être？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1753,7 +1753,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43120000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Une dresseuse bien élevée, issue d'une famille au palmarès inégalé...{PAGE}{WAIT}{CLEAR}... mademoiselle Argine Baccara, connue sous le nom de Patience！{PAGE}"
+SAY "{VOICE=07}Une dresseuse bien élevée, issue d'une famille au palmarès inégalé...{WAIT}{CLEAR}... mademoiselle Argine Baccara, connue sous le nom de Patience！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1783,15 +1783,15 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Que PERSONNE ne m'appelle Argine Baccara！ Mon nom est Patience, compris？{PAGE}"
+SAY "{VOICE=08}Que PERSONNE ne m'appelle Argine Baccara！ Mon nom est Patience, compris？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}En effet, je fais partie de l'élite. D'où je viens, on ne perd jamais deux fois.{PAGE}"
+SAY "{VOICE=08}En effet, je fais partie de l'élite. D'où je viens, on ne perd jamais deux fois."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}J'espère que tu ne m'en voudras pas si je me sers de ta tête de hérisson...{PAGE}{WAIT}{CLEAR}... pour monter sur la première marche du podium."
+SAY "{VOICE=08}J'espère que tu ne m'en voudras pas si je me sers de ta tête de hérisson...{WAIT}{CLEAR}... pour monter sur la première marche du podium."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1801,11 +1801,11 @@ STORE 0x18 0x1 0x0 0x2 0x42700000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Ce combat marquera-t-il la fin du Vrai Championnat des Dresseurs？{PAGE}{WAIT}{CLEAR}Si {NAME} en sort vainqueur, il sera sacré champion！{PAGE}"
+SAY "{VOICE=07}Ce combat marquera-t-il la fin du Vrai Championnat des Dresseurs？{WAIT}{CLEAR}Si {NAME} en sort vainqueur, il sera sacré champion！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Allons-y！... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Allons-y！... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -1864,7 +1864,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et le vainqueur de ce premier combat est notre champion... {NAME}！{PAGE}"
+SAY "{VOICE=07}Et le vainqueur de ce premier combat est notre champion... {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1881,13 +1881,13 @@ STORE 0x18 0x1 0x0 0x2 0x42a20000
 SYS_32 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}La tension est palpable...{PAGE}{WAIT}{CLEAR}Ce combat sera-t-il le dernier？{PAGE}"
+SAY "{VOICE=07}La tension est palpable...{WAIT}{CLEAR}Ce combat sera-t-il le dernier？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Passons au dernier concurrent qui va affronter {NAME}.{PAGE}{WAIT}{CLEAR}De qui pourrait-il bien s'agir？{PAGE}"
+SAY "{VOICE=07}Passons au dernier concurrent qui va affronter {NAME}.{WAIT}{CLEAR}De qui pourrait-il bien s'agir？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1948,19 +1948,19 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Pourquoi tu fais cette tête！? On dirait un bouledogue qui a avalé une guêpe！{PAGE}{WAIT}{CLEAR}Je ne vois pas pourquoi je n'ai pas été sacrée championne après t'avoir battu.{PAGE}"
+SAY "{VOICE=08}Pourquoi tu fais cette tête！？ On dirait un bouledogue qui a avalé une guêpe！{WAIT}{CLEAR}Je ne vois pas pourquoi je n'ai pas été sacrée championne après t'avoir battu."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Mmpf. Après t'avoir mis une telle raclée, j'ai dû me déconcentrer.{PAGE}"
+SAY "{VOICE=08}Mmpf. Après t'avoir mis une telle raclée, j'ai dû me déconcentrer."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Mais tu peux être sûr que je ne vais pas faire deux fois la même erreur.{PAGE}"
+SAY "{VOICE=08}Mais tu peux être sûr que je ne vais pas faire deux fois la même erreur."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}J'espère que tu ne m'en voudras pas si je me sers de ta tête de hérisson...{PAGE}{WAIT}{CLEAR}... pour monter sur la première marche du podium."
+SAY "{VOICE=08}J'espère que tu ne m'en voudras pas si je me sers de ta tête de hérisson...{WAIT}{CLEAR}... pour monter sur la première marche du podium."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1970,11 +1970,11 @@ STORE 0x18 0x1 0x0 0x2 0x42700000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Ce combat marquera-t-il la fin du Vrai Championnat des Dresseurs？{PAGE}{WAIT}{CLEAR}Si {NAME} en sort vainqueur, il sera sacré champion！{PAGE}"
+SAY "{VOICE=07}Ce combat marquera-t-il la fin du Vrai Championnat des Dresseurs？{WAIT}{CLEAR}Si {NAME} en sort vainqueur, il sera sacré champion！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Allons-y！... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Allons-y！... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -2055,7 +2055,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}... Nous avons un vainqueur！!!{PAGE}"
+SAY "{VOICE=07}... Nous avons un vainqueur！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -2116,7 +2116,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42700000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Bon, tu m'as battue！ La belle affaire！ Inutile d'avoir l'air aussi satisfait！{PAGE}{WAIT}{CLEAR}C'est juste que je n'ai pas encore atteint mon top niveau...{PAGE}"
+SAY "{VOICE=08}Bon, tu m'as battue！ La belle affaire！ Inutile d'avoir l'air aussi satisfait！{WAIT}{CLEAR}C'est juste que je n'ai pas encore atteint mon top niveau..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -2144,15 +2144,15 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42700000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Regarde mes mains！ Je tremble d'impatience... et de détermination！{PAGE}"
+SAY "{VOICE=08}Regarde mes mains！ Je tremble d'impatience... et de détermination！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Quand tu m'as battue, j'ai pensé à tous les monstres que je pourrais synthétiser.{PAGE}"
+SAY "{VOICE=08}Quand tu m'as battue, j'ai pensé à tous les monstres que je pourrais synthétiser."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Patience n'est pas encore hors-jeu！ J'ai plus d'un tour dans mon sac！{PAGE}"
+SAY "{VOICE=08}Patience n'est pas encore hors-jeu！ J'ai plus d'un tour dans mon sac！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -2175,11 +2175,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42700000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}La prochaine fois, c'est toi qui perdras, gamin. Je te le promets！{PAGE}"
+SAY "{VOICE=08}La prochaine fois, c'est toi qui perdras, gamin. Je te le promets！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}En attendant, trouvons-nous des monstres à la hauteur.{PAGE}"
+SAY "{VOICE=08}En attendant, trouvons-nous des monstres à la hauteur."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
@@ -2228,7 +2228,7 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}........................{PAGE}"
+SAY "{VOICE=07}........................"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x428e0000
@@ -2255,19 +2255,19 @@ STORE 0x18 0x1 0x0 0x2 0x428c0000
 STORE 0x18 0x1 0x3f800000 0x2 0x41200000
 SYS_17 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Pour la toute première fois, Mister Taupe est sans voix.{PAGE}"
+SAY "{VOICE=07}Pour la toute première fois, Mister Taupe est sans voix."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}{E321}{NAME}, je suis si fier de vous！{PAGE}{WAIT}{CLEAR}Vous avez remporté le Vrai Championnat des Dresseurs！{PAGE}"
+SAY "{VOICE=07}{E321}{NAME}, je suis si fier de vous！{WAIT}{CLEAR}Vous avez remporté le Vrai Championnat des Dresseurs！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Votre incroyable groove au combat... La résurrection du Divin Guerrier...{PAGE}{WAIT}{CLEAR}On peut dire que la route vers la victoire a été riche en événements.{PAGE}"
+SAY "{VOICE=07}Votre incroyable groove au combat... La résurrection du Divin Guerrier...{WAIT}{CLEAR}On peut dire que la route vers la victoire a été riche en événements."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Je vous suis profondément reconnaissant.{BREAK}Vous méritez le titre de Vrai Champion.{PAGE}"
+SAY "{VOICE=07}Je vous suis profondément reconnaissant.{BREAK}Vous méritez le titre de Vrai Champion."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
@@ -2285,13 +2285,13 @@ SYS_55 0x8
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x41200000
 SYS_A8 0x8 
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}{E321}{NAME} obtient dix sacs d'Accroquettes！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Et c'est ainsi que se termine le Vrai Championnat des Dresseurs...{PAGE}"
+SAY "{VOICE=07}Et c'est ainsi que se termine le Vrai Championnat des Dresseurs..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -2337,14 +2337,14 @@ JMP_ABS 0xc L_a1f8
 L_a2b4:
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Hein！?{PAGE}"
+SAY "{VOICE=07}Hein！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Des ondes étrangement familières émanent du Centre de recherche sur la synthèse.{PAGE}"
+SAY "{VOICE=07}Des ondes étrangement familières émanent du Centre de recherche sur la synthèse."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x0 0x41600000 0x2 0x0
@@ -2419,11 +2419,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}C'est difficile à croire, mais notre champion {NAME} a été battu！{PAGE}"
+SAY "{VOICE=07}C'est difficile à croire, mais notre champion {NAME} a été battu！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Mais rien n'est encore perdu！{PAGE}{WAIT}{CLEAR}Si aucun concurrent ne remporte plusieurs victoires d'affilée, il y aura revanche！"
+SAY "{VOICE=07}Mais rien n'est encore perdu！{WAIT}{CLEAR}Si aucun concurrent ne remporte plusieurs victoires d'affilée, il y aura revanche！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -2467,11 +2467,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}C'est difficile à croire, mais notre champion {NAME} a été battu！{PAGE}"
+SAY "{VOICE=07}C'est difficile à croire, mais notre champion {NAME} a été battu！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Mais rien n'est encore perdu！{PAGE}{WAIT}{CLEAR}Si Patience ne remporte pas le prochain combat, il y aura une revanche！"
+SAY "{VOICE=07}Mais rien n'est encore perdu！{WAIT}{CLEAR}Si Patience ne remporte pas le prochain combat, il y aura une revanche！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -2486,11 +2486,11 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Hé hé！ On dirait que tu n'as pas été à la hauteur, gamin！{PAGE}"
+SAY "{VOICE=08}Hé hé！ On dirait que tu n'as pas été à la hauteur, gamin！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Maintenant, il ne me reste plus qu'à écrabouiller mon prochain adversaire...{PAGE}{WAIT}{CLEAR}... et je serai championne！"
+SAY "{VOICE=08}Maintenant, il ne me reste plus qu'à écrabouiller mon prochain adversaire...{WAIT}{CLEAR}... et je serai championne！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

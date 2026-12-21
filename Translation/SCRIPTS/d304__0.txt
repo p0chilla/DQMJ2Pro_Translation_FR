@@ -193,7 +193,7 @@ STORE 0x18 0x1 0x0 0x2 0x41a00000
 SYS_14 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{VOICE=08}Attends！ Celui que Tiko a ramené,{BREAK}c'est ce petit microbe！？{PAGE}"
+SAY "{VOICE=08}Attends！ Celui que Tiko a ramené,{BREAK}c'est ce petit microbe！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SPAWN 0x10 L_3fa8
@@ -205,7 +205,7 @@ WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Allons, allons, Kukri.{BREAK}Ne va pas si vite en besogne.{PAGE}"
+SAY "{VOICE=03}Allons, allons, Kukri.{BREAK}Ne va pas si vite en besogne."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41a80000
@@ -216,11 +216,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x42700000
 SETNAME "Ancien"
-SAY "{VOICE=03}Vous êtes {NAME}, n'est-ce pas？{BREAK}Tiko m'a tout raconté.{PAGE}"
+SAY "{VOICE=03}Vous êtes {NAME}, n'est-ce pas？{BREAK}Tiko m'a tout raconté."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Je vous remercie d'avoir répondu{BREAK}à l'appel de notre peuple Pipit.{PAGE}"
+SAY "{VOICE=03}Je vous remercie d'avoir répondu{BREAK}à l'appel de notre peuple Pipit."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41b00000
@@ -230,7 +230,7 @@ STORE 0x18 0x1 0x0 0x2 0x41b00000
 STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_17 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Je vais vous expliquer ce qui s'est passé{BREAK}ici, et pourquoi vous avez été appelé.{PAGE}"
+SAY "{VOICE=03}Je vais vous expliquer ce qui s'est passé{BREAK}ici, et pourquoi vous avez été appelé."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x41500000
@@ -248,23 +248,23 @@ STORE 0x18 0x1 0x3f800000 0x2 0x446d8000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Il y a peu de temps, un singe{BREAK}monstrueux a surgi sur cette île.{PAGE}"
+SAY "{VOICE=03}Il y a peu de temps, un singe{BREAK}monstrueux a surgi sur cette île."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Ce monstre qui menace notre île,{BREAK}nous l'appelons l'hôte indésirable...{PAGE}"
+SAY "{VOICE=03}Ce monstre qui menace notre île,{BREAK}nous l'appelons l'hôte indésirable..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}À peine posé ici, l'hôte indésirable{BREAK}a traîné sa masse vers le centre de l'île.{PAGE}"
+SAY "{VOICE=03}À peine posé ici, l'hôte indésirable{BREAK}a traîné sa masse vers le centre de l'île."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Au centre de l'île se dresse le sanctuaire{BREAK}où réside notre roi： le palais Blanc.{PAGE}"
+SAY "{VOICE=03}Au centre de l'île se dresse le sanctuaire{BREAK}où réside notre roi： le Palais Blanc."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Si notre pouvoir est en train de s'éteindre,{BREAK}c'est sans doute...{PAGE}"
+SAY "{VOICE=03}Si notre pouvoir est en train de s'éteindre,{BREAK}c'est sans doute..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
@@ -289,7 +289,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43410000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Kukri"
-SAY "{VOICE=08}Si le sanctuaire continue d'être souillé,{BREAK}le pouvoir des Pipit disparaîtra...{PAGE}"
+SAY "{VOICE=08}Si le sanctuaire continue d'être souillé,{BREAK}le pouvoir des Pipit disparaîtra..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Kukri"
@@ -317,11 +317,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x434a0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}C'est pourquoi, avant que ce pouvoir de{BREAK}relier les mondes ne se perde à jamais...{PAGE}"
+SAY "{VOICE=03}C'est pourquoi, avant que ce pouvoir de{BREAK}relier les mondes ne se perde à jamais..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}...nous avons décidé de recruter, dans tous{BREAK}les mondes, des guerriers pour nous aider！{PAGE}"
+SAY "{VOICE=03}...nous avons décidé de recruter,{WAIT}{CLEAR}dans tous les mondes, des guerriers pour nous aider！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x41500000
@@ -342,7 +342,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40e00000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Voilà！ Et c'est à ce titre que vous avez{BREAK}été recruté comme l'un de ces guerriers！{PAGE}"
+SAY "{VOICE=03}Voilà！ Et c'est à ce titre que vous avez{BREAK}été recruté comme l'un de ces guerriers！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x41600000
@@ -360,15 +360,15 @@ STORE 0x18 0x1 0x0 0x2 0x42200000
 SYS_14 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}...Les recruteuses désignées sont{BREAK}Tiko et Kukri, ici présentes.{PAGE}"
+SAY "{VOICE=03}...Les recruteuses désignées sont{BREAK}Tiko et Kukri, ici présentes."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Et je les ai lancées toutes deux{BREAK}dans une petite compétition...{PAGE}"
+SAY "{VOICE=03}Et je les ai lancées toutes deux{BREAK}dans une petite compétition..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Si le guerrier que l'une a amené parvient{BREAK}à terrasser l'hôte indésirable...{PAGE}"
+SAY "{VOICE=03}Si le guerrier que l'une a amené parvient{BREAK}à terrasser l'hôte indésirable..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x41600000
@@ -386,7 +386,7 @@ STORE 0x18 0x1 0x0 0x0 0x41600000
 STORE 0x18 0x1 0x3f800000 0x2 0x434a0000
 SYS_18 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}...alors j'ai promis de lui confier{BREAK}la charge du prochain Ancien！{PAGE}"
+SAY "{VOICE=03}...alors j'ai promis de lui confier{BREAK}la charge du prochain Ancien！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -429,7 +429,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Kukri"
-SAY "{VOICE=08}Hihihi. Volontiers, mais...{BREAK}Tiko, ne va pas déprimer, hein.{PAGE}"
+SAY "{VOICE=08}Hihihi. Volontiers, mais...{BREAK}Tiko, ne va pas déprimer, hein."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SPAWN 0x10 L_3ccc
@@ -615,7 +615,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Lionyxeau"
-SAY "{VOICE=07}Hmm. C'est toi, l'autre guerrier.{BREAK}T'as l'air d'avoir un truc à me dire, non？"
+SAY "{VOICE=07}Hmm. C'est toi, l'autre guerrier. T'as l'air d'avoir un truc à me dire, non？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -659,15 +659,15 @@ STORE 0x18 0x1 0x3f800000 0x2 0x437a0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Lionyxeau"
-SAY "{VOICE=07}...Quoi？ Un type qui me ressemble？{BREAK}Et en plus, ce serait moi adulte！？{PAGE}"
+SAY "{VOICE=07}...Quoi？ Tu as rencontré quelqu'un qui me ressemble？{WAIT}{CLEAR}Et en plus, ce serait moi adulte！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyxeau"
-SAY "{VOICE=07}Ahahaha！ Qu'est-ce que tu racontes！{BREAK}J'suis pas venu écouter des sornettes！{PAGE}"
+SAY "{VOICE=07}Ahahaha！ Qu'est-ce que tu racontes！{BREAK}J'suis pas venu écouter des sornettes！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyxeau"
-SAY "{VOICE=07}On m'a parlé d'un type balèze par ici,{BREAK}alors je suis venu me faire la main.{PAGE}"
+SAY "{VOICE=07}On m'a parlé d'un type balèze par ici,{BREAK}alors je suis venu me faire la main."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x41500000
@@ -798,11 +798,11 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Quoi！ Même l'Ancien se moque de moi！{BREAK}{NAME} aussi y arrivera, vous verrez！{PAGE}"
+SAY "{VOICE=08}Quoi！ Même l'Ancien se moque de moi！{BREAK}{NAME} aussi y arrivera, vous verrez！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"
-SAY "{VOICE=08}En route, {NAME}！{BREAK}Cap sur le sanctuaire de l'hôte indésirable！{PAGE}"
+SAY "{VOICE=08}En route, {NAME}！{WAIT}{CLEAR}Cap sur le sanctuaire de l'hôte indésirable！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"

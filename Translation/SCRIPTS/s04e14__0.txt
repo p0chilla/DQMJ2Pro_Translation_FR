@@ -737,19 +737,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_26d8
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2770
 L_26d8:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2730
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2770
 L_2730:
 JMP_REL L_2738
 L_2738:
 JMP_ABS 0xc L_2744
 L_2744:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2770
 L_2770:
 WAIT 0x10 0x2 0x42340000
@@ -761,7 +761,7 @@ JMP_IFNOT 0xc L_2c5c
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40400000
 JMP_IFNOT 0xc L_293c
-SAY "{COLOR=2}Le minerai mystère est en fait un monstre qui en avait pris l'apparence！"
+SAY "{COLOR=2}Surprise！{BREAK}Le minerai mystère est en fait un monstre！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x3f800000
@@ -780,7 +780,7 @@ JMP_ABS 0xc L_2c50
 L_293c:
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40800000
 JMP_IFNOT 0xc L_2c50
-SAY "{COLOR=2}Le sac est en fait un monstre déguisé！"
+SAY "{COLOR=2}Surprise！{BREAK}Le sac est en fait un monstre déguisé！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x42c80000
@@ -836,19 +836,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_2d58
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2df0
 L_2d58:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2db0
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2df0
 L_2db0:
 JMP_REL L_2db8
 L_2db8:
 JMP_ABS 0xc L_2dc4
 L_2dc4:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2df0
 L_2df0:
 WAIT 0x10 0x2 0x42340000
@@ -1220,7 +1220,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f19999a
 SYS_54 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} et son équipe{BREAK}récupèrent toute leur vitalité."
+SAY "{COLOR=2}Toute l'équipe est guérie."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1231,7 +1231,7 @@ L_44b0:
 JMP_ABS 0xc L_44bc
 L_44bc:
 SYS_42 0x8 
-SAY "{COLOR=2}Pas de réaction.{PAGE}{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
+SAY "{COLOR=2}Pas de réaction.{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1342,7 +1342,7 @@ STORE 0x18 0x0 0x426c0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x426c0000 0x2 0x0
 JMP_IFNOT 0xc L_4c7c
 SYS_42 0x8 
-SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{PAGE}{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses.{PAGE}"
+SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
@@ -1375,13 +1375,13 @@ SYS_A4 0x8
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41400000
 JMP_IFNOT 0xc L_4fb4
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportation！"
+SAY "{COLOR=2}{NAME} apprend le sort Téléportation！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de rejoindre en un instant une zone déjà visitée.{PAGE}"
+SAY "{COLOR=2}Ce sort permet à {NAME} de se téléporter dans les régions déjà visitées！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Sauf en de rares endroits, elle s'utilise partout, grottes comprises."
+SAY "{COLOR=2}{NAME} peut l'utiliser presque partout, même dans les cavernes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1418,7 +1418,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} peut désormais utiliser le sort Soigner tous！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Ce sort de guérison lui permet de restaurer tous les PV de son équipe！"
+SAY "{COLOR=2}Cette aptitude lui permet de restaurer tous les PV de son équipe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1441,7 +1441,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Détectrésor！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés alentour."
+SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés aux alentours."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1458,10 +1458,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportaïaut！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！{PAGE}"
+SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne.{PAGE}"
+SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Si vous apercevez un téléportail,{BREAK}examinez-le donc sans attendre."
@@ -1485,10 +1485,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} obtient le Monstrequinque！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe.{PAGE}"
+SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Contient trois doses.{PAGE}{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
+SAY "{COLOR=2}Contient trois doses.{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5012,7 +5012,7 @@ SYS_49 0x8
 STORE 0x18 0x1 0x0 0x2 0x40000000
 SYS_AD 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Les flammes dansent dans l'air froid.{PAGE}"
+SAY "{COLOR=2}Les flammes dansent dans l'air froid."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Prendre une torche dans le feu crépitant？{VOICE=09}"
@@ -5116,7 +5116,7 @@ L_15530:
 STORE 0x18 0x1 0x0 0x2 0x40000000
 SYS_AD 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Du bois est empilé là...{PAGE}"
+SAY "{COLOR=2}Du bois est empilé là..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Allumer un feu？{VOICE=09}"
@@ -5203,7 +5203,7 @@ SYS_49 0x8
 STORE 0x18 0x1 0x0 0x2 0x40000000
 SYS_AD 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Du bois est empilé là.{PAGE}"
+SAY "{COLOR=2}Du bois est empilé là."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Il y a d'énormes empreintes de pas{BREAK}un peu partout..."
@@ -5448,7 +5448,7 @@ L_1683c:
 STORE 0x18 0x1 0x0 0x2 0x40a00000
 SYS_49 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Vous portez une torche pour le moment."
+SAY "{COLOR=2}{NAME} ne peut pas le faire car il porte actuellement une torche."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -6561,13 +6561,13 @@ L_1a190:
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1a5ec
 SYS_42 0x8 
-SAY "{COLOR=2}Pierre du dresseur au motif de jungle.{BREAK}Son socle porte une cavité à remplir.{PAGE}"
+SAY "{COLOR=2}Pierre du dresseur au motif de jungle.{BREAK}Son socle porte une cavité à remplir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}La plaque trouvée dans la jungle{BREAK}semble pouvoir s'y loger.{PAGE}"
+SAY "{COLOR=2}La médaille trouvée dans l'Arbyrinthe{BREAK}semble pouvoir s'y loger."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Insérer la Plaque de la jungle？{VOICE=09}"
+SAY "{COLOR=2}Insérer la médaille mystérieuse？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -6664,13 +6664,13 @@ L_1a828:
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1ac84
 SYS_42 0x8 
-SAY "{COLOR=2}Pierre du dresseur au motif de plaines.{BREAK}Son socle porte une cavité à remplir.{PAGE}"
+SAY "{COLOR=2}Pierre du dresseur au motif de plaines.{BREAK}Son socle porte une cavité à remplir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}La plaque trouvée dans les plaines{BREAK}semble pouvoir s'y loger.{PAGE}"
+SAY "{COLOR=2}La plaque trouvée dans les plaines{BREAK}semble pouvoir s'y loger."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Insérer la Plaque des plaines？{VOICE=09}"
+SAY "{COLOR=2}Insérer la Plaque des Plaines？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -6767,13 +6767,13 @@ L_1aec0:
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1b31c
 SYS_42 0x8 
-SAY "{COLOR=2}Pierre du dresseur au motif de neige.{BREAK}Son socle porte une cavité à remplir.{PAGE}"
+SAY "{COLOR=2}Pierre du dresseur au motif de neige.{BREAK}Son socle porte une cavité à remplir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}La plaque trouvée dans les cimes{BREAK}enneigées{BREAK}semble pouvoir s'y loger.{PAGE}"
+SAY "{COLOR=2}La plaque trouvée dans les cimes enneigées semble pouvoir s'y loger."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Insérer la Plaque des cimes enneigées？{VOICE=09}"
+SAY "{COLOR=2}Insérer la Plaque des Cimes enneigées？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -6870,13 +6870,13 @@ L_1b558:
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1b9b4
 SYS_42 0x8 
-SAY "{COLOR=2}Pierre du dresseur au motif de falaises.{BREAK}Son socle porte une cavité à remplir.{PAGE}"
+SAY "{COLOR=2}Pierre du dresseur au motif de falaises.{BREAK}Son socle porte une cavité à remplir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}La plaque trouvée dans les falaises{BREAK}semble pouvoir s'y loger.{PAGE}"
+SAY "{COLOR=2}La plaque trouvée dans les falaises{BREAK}semble pouvoir s'y loger."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Insérer la Plaque des falaises？{VOICE=09}"
+SAY "{COLOR=2}Insérer la Plaque des Falaises？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -6973,13 +6973,13 @@ L_1bbf0:
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1c04c
 SYS_42 0x8 
-SAY "{COLOR=2}Pierre du dresseur au motif de côte.{BREAK}Son socle porte une cavité à remplir.{PAGE}"
+SAY "{COLOR=2}Pierre du dresseur au motif de côte.{BREAK}Son socle porte une cavité à remplir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}La plaque trouvée sur la côte{BREAK}semble pouvoir s'y loger.{PAGE}"
+SAY "{COLOR=2}La plaque trouvée sur la côte{BREAK}semble pouvoir s'y loger."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Insérer la Plaque de la côte？{VOICE=09}"
+SAY "{COLOR=2}Insérer la Plaque de la Côte？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -7076,10 +7076,10 @@ L_1c290:
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1cb6c
 SYS_42 0x8 
-SAY "{COLOR=2}Pierre du dresseur au motif de lion géant.{BREAK}Son socle porte une cavité à remplir.{PAGE}"
+SAY "{COLOR=2}Pierre du dresseur au motif de lion géant.{BREAK}Son socle porte une cavité à remplir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}La plaque trouvée sous les ruines{BREAK}semble pouvoir s'y loger.{PAGE}"
+SAY "{COLOR=2}La plaque trouvée sous les ruines{BREAK}semble pouvoir s'y loger."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Insérer la Plaque du Dieu guerrier？{VOICE=09}"
@@ -7523,7 +7523,7 @@ SYS_B0 0x8
 STORE 0x18 0x1 0x0 0x2 0x40a00000
 SYS_49 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Vous portez une torche pour le moment."
+SAY "{COLOR=2}{NAME} ne peut pas le faire car il porte actuellement une torche."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 

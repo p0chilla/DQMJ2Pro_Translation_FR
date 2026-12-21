@@ -86,7 +86,7 @@ Quittez le combat en duel.
 
 
 
-Permet d'effectuer un seul remplacement{315}pendant toute la durée du combat.Empêche les joueurs d'utiliser des remplaçants durant le combat.
+Permet d'effectuer un seul remplacement{315}pendant toute la durée du combat. Empêche les joueurs d'utiliser des remplaçants durant le combat.
 
 
 
@@ -122,14 +122,14 @@ Lancer la communication sans fil DS？
 En attente de réponse de l'autre joueur...{315}Appuyez sur le bouton B pour annuler.
 
 Échange des données en cours...{315}Veuillez patienter.
-Impossible de recevoir les données car votre liste d'amis est pleine.{315}Veuillez réduire votre liste d'amis.{30c}
+Impossible de recevoir les données car votre liste d'amis est pleine.{315}Veuillez réduire votre liste d'amis.
 
 Sauvegarde en cours...{315}N'éteignez pas la console.
 Sauvegarde terminée！
 Sauvegarde terminée！Veuillez patienter.
 Erreur de communication.{315}Veuillez réessayer ultérieurement.
 Invitation d'adversaires via {322} en cours...{315}Appuyez sur le bouton B pour annuler.
-{321}{322} veut vous affronter.{315}Accepter le défi？
+{322} veut vous affronter.{315}Accepter le défi？
 Envoi du défi à l'adversaire...{315}Veuillez patienter.
 Vous déclinez le défi.
 L'adversaire a décliné votre défi.
@@ -141,12 +141,12 @@ Impossible d'accéder aux données.{315}Éteignez la console et réinsérez la c
 Les règles s'affichent sur l'écran supérieur.
 En attente de l'adversaire...
 Déconnexion de la communication{315}sans fil DS.
-Vous avez battu {322}！{30c}
+Vous avez battu {322}！
 Vous avez été battu par {322}.
 Vous avez fait match nul avec {322}.
-Votre équipe contient des monstres qui n'appartiennent pas{315}aux rangs F à D.{315}Veuillez modifier vos monstres via " Organiser l'équipe ".
-Votre équipe contient des monstres qui n'appartiennent pas{315}aux rangs C à A.{315}Veuillez modifier vos monstres via " Organiser l'équipe ".
-Votre équipe contient des monstres qui n'appartiennent pas{315}aux rangs S et X.{315}Veuillez modifier vos monstres via " Organiser l'équipe ".
+Votre équipe contient des monstres qui n'appartiennent pas{315}aux rangs F à D.{315}Veuillez modifier vos monstres via "Organiser l'équipe".
+Votre équipe contient des monstres qui n'appartiennent pas{315}aux rangs C à A.{315}Veuillez modifier vos monstres via "Organiser l'équipe".
+Votre équipe contient des monstres qui n'appartiennent pas{315}aux rangs S et X.{315}Veuillez modifier vos monstres via "Organiser l'équipe".
 Votre équipe contient au moins deux monstres de la même famille.{315}Veuillez choisir d'autres monstres.
 Votre équipe contient au moins deux monstres de la même espèce.{315}Veuillez choisir d'autres monstres.
 Rechercher un partenaire d'échange
@@ -175,7 +175,7 @@ Annuler la demande{315}d'échange de monstres.
 Échanger avec DQM Joker 2 Professional
 Échanger avec DQM Joker 2
 Invitation envoyée au joueur pour échanger des monstres...{315}Veuillez patienter.
-{321}{322} souhaite échanger des monstres.{315}Accepter l'invitation？
+{322} souhaite échanger des monstres.{315}Accepter l'invitation？
 Invitation envoyée au joueur pour échanger des monstres...{315}Veuillez patienter.
 Vous déclinez l'invitation.
 Votre invitation a été déclinée.
@@ -187,9 +187,9 @@ Préparation de l'échange.
 Personne n'a sélectionné de monstre à échanger.
 Nouveau choix des monstres à échanger.{315}En attente de la confirmation du partenaire.{315}Veuillez patienter.
 Votre partenaire choisit à nouveau{315}les monstres à échanger.{315}Veuillez patienter.
-L'échange de monstres commence.{315}{315}Attention : si la console s'éteint en cours de route,{315}vous risquez de perdre vos monstres！{315}Veuillez faire attention.
-Vous donnez {322} {315}au partenaire.
-{322} vous donne{315}{324}{315}qui rejoint vos rangs！
+L'échange de monstres commence.{315}{315}Attention： si la console s'éteint en cours de route,{315}vous risquez de perdre vos monstres！{315}Veuillez faire attention.
+Vous donnez {322}{315}au partenaire.
+{324} rejoint vos rangs！
 Vos nouveaux monstres seront envoyés dans l'enclos des monstres.{30c}
 En attente de la confirmation du partenaire.{315}Veuillez patienter.
 Vous n'avez pas assez de place dans votre enclos des monstres.{315}Réduisez le nombre de monstres que vous allez recevoir au cours de cet échange ou réorganisez votre enclos des monstres.
@@ -202,8 +202,8 @@ Votre partenaire a refusé l'échange de monstres...{315}Veuillez patienter.
 Le signal sans fil est faible ou bloqué. Impossible de trouver un partenaire d'échange.{315}Veuillez réessayer.
 L'échange de monstres en cours a pris fin.
 L'échange de monstres commence.{315}Veuillez choisir le monstre à échanger.{315}{315}！
-Attention！{315}Il s'agit d'un échange avec Dragon Quest Monsters : Joker 2.{315}Le niveau de tous les monstres échangés{315}retombera à 1, et leurs compétences et attributs{315}seront également convertis.
-L'échange est impossible : l'un des monstres{315}proposés par votre partenaire est d'un RANG{315}trop élevé.{315}Demandez-lui de changer de monstre.
+Attention！{315}Il s'agit d'un échange avec Dragon Quest Monsters： Joker 2.{315}Le niveau de tous les monstres échangés{315}retombera à 1, et leurs compétences et attributs{315}seront également convertis.
+L'échange est impossible： l'un des monstres{315}proposés par votre partenaire est d'un RANG{315}trop élevé.{315}Demandez-lui de changer de monstre.
 
 
 
@@ -354,19 +354,19 @@ Même si ce combat ne réunit que des perdants, il peut quand même vous permett
 Le match pour la 5e place va commencer！{315}Ne perdez pas espoir et donnez tout ce que vous avez！{315}Vous allez affronter l'équipe {322}！
 Le vainqueur de ce combat viendra se{315}classer 7e. Ne perdez jamais espoir et{315}n'abandonnez pas！{315}Vous allez combattre l'équipe{315}{322}.
 Les autres participants sont encore en train de combattre.{315}Veuillez patienter.
-Tous les participants ont terminé leurs combats.{315}Une fois que vous aurez pris connaissance des résultats, appuyez sur le bouton A.{30c}
+Tous les participants ont terminé leurs combats.{315}Une fois que vous aurez pris connaissance des résultats, appuyez sur le bouton A.
 Les autres participants sont encore en train de regarder les résultats.{315}Veuillez patienter.
-Tous les participants ont terminé leurs combats.{315}Le tournoi touche à sa fin, et voici les résultats définitifs！{30c}
-Vous avez remporté le tournoi, bravo！{315}Vous êtes un exemple pour les dresseurs de tous âges.{315}Continuez à entraîner vos monstres et à perfectionner vos compétences pour faire honneur à votre titre de champion du tournoi！{30c}
-Félicitations pour votre 2e place！{315}Votre persévérance n'a d'égale que votre transpiration！{315}La prochaine fois, visez la plus haute marche du podium！{30c}
-Félicitations pour votre 3e place！{315}Vous n'êtes peut-être pas LE meilleur, mais vous faites partie du peloton de tête！{315}La prochaine fois, visez la plus haute marche du podium！{30c}
-Vous êtes arrivé {322}e du tournoi, mais ne perdez pas espoir！{315}Entraînez vos monstres, renforcez votre mental, puis retentez votre chance！{30c}
+Tous les participants ont terminé leurs combats.{315}Le tournoi touche à sa fin, et voici les résultats définitifs！
+Vous avez remporté le tournoi, bravo！{315}Vous êtes un exemple pour les dresseurs de tous âges.{315}Continuez à entraîner vos monstres et à perfectionner vos compétences pour faire honneur à votre titre de champion du tournoi！
+Félicitations pour votre 2e place！{315}Votre persévérance n'a d'égale que votre transpiration！{315}La prochaine fois, visez la plus haute marche du podium！
+Félicitations pour votre 3e place！{315}Vous n'êtes peut-être pas LE meilleur, mais vous faites partie du peloton de tête！{315}La prochaine fois, visez la plus haute marche du podium！
+Vous êtes arrivé {322}e du tournoi, mais ne perdez pas espoir！{315}Entraînez vos monstres, renforcez votre mental, puis retentez votre chance！
 Préparation du tournoi en cours.{315}Veuillez patienter.
-Vous avez sélectionné deux monstres ou plus de la même famille.{315}Veuillez sélectionner des monstres différents.
 contre l'équipe {322}
-Nombres de combats：
+Nombre de combats：
 Victoires：
 Défaites：
+Matchs nuls：
 
 
 
@@ -380,7 +380,7 @@ Malheureusement,{315}le combat n'a pas pu être validé.
 
 Équipiers
 Remplaçants
-Rang de l'équipe : {322}
+Rang de l'équipe： {322}
 ☆1
 ☆2
 ☆3

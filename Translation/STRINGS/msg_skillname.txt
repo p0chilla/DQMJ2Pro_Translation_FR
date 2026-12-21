@@ -24,7 +24,7 @@ Bang et Élec
 Anti-lame Ⅱ
 Bang et Élec Ⅱ
 Tornade et Glace
-Roi sanguini
+Roi Sanguini
 Tornade et Glace Ⅱ
 Tornade et Foudre
 Poupouille
@@ -240,7 +240,7 @@ Flûte du guerrier
 Joker
 Enchantier
 Morryvari
-Expert Battle Road
+Maître de l'arène
 Stella
 Héros des cieux
 Vil vide

@@ -1,229 +1,229 @@
-Flamme : faible
+Flamme： faible
 
 Flamme ↓25％
 Flamme ↓50％
 Flamme ↓75％
-Flamme : immunisé
-Flamme : renvoie
-Flamme : soigné
-Bang : faible
+Flamme： immunisé
+Flamme： renvoie
+Flamme： soigné
+Bang： faible
 
 Bang ↓25％
 Bang ↓50％
 Bang ↓75％
-Bang : immunisé
-Bang : renvoie
-Bang : soigné
-Tornade : faible
+Bang： immunisé
+Bang： renvoie
+Bang： soigné
+Tornade： faible
 
 Tornade ↓25％
 Tornade ↓50％
 Tornade ↓75％
-Tornade : immunisé
-Tornade : renvoie
-Tornade : soigné
-Glace : faible
+Tornade： immunisé
+Tornade： renvoie
+Tornade： soigné
+Glace： faible
 
 Glace ↓25％
 Glace ↓50％
 Glace ↓75％
-Glace : immunisé
-Glace : renvoie
-Glace : soigné
-Foudre : faible
+Glace： immunisé
+Glace： renvoie
+Glace： soigné
+Foudre： faible
 
 Foudre ↓25％
 Foudre ↓50％
 Foudre ↓75％
-Foudre : immunisé
-Foudre : renvoie
-Foudre : soigné
-Élec : faible
+Foudre： immunisé
+Foudre： renvoie
+Foudre： soigné
+Élec： faible
 
 Élec ↓25％
 Élec ↓50％
 Élec ↓75％
-Élec : immunisé
-Élec : renvoie
-Élec : soigné
-Souffle de feu : faible
+Élec： immunisé
+Élec： renvoie
+Élec： soigné
+Souffle de feu： faible
 
 Souffle de feu ↓25％
 Souffle de feu ↓50％
 Souffle de feu ↓75％
-Souffle de feu : immunisé
-Souffle de feu : renvoie
-Souffle de feu : soigné
-Souffle glacial : faible
+Souffle de feu： immunisé
+Souffle de feu： renvoie
+Souffle de feu： soigné
+Souffle glacial： faible
 
 Souffle glacial ↓25％
 Souffle glacial ↓50％
 Souffle glacial ↓75％
-Souffle glacial : immunisé
-Souffle glacial : renvoie
-Souffle glacial : soigné
-Kill : faible
+Souffle glacial： immunisé
+Souffle glacial： renvoie
+Souffle glacial： soigné
+Kill： faible
 
 Kill ↑25％
 Kill ↑50％
 Kill ↑75％
-Kill : immunisé
-Kill : renvoie
-Kill : immunisé
-Illusion : faible
+Kill： immunisé
+Kill： renvoie
+Kill： immunisé
+Illusion： faible
 
 Illusion ↑25％
 Illusion ↑50％
 Illusion ↑75％
-Illusion : immunisé
-Illusion : renvoie
-Illusion : immunisé
-Poison : faible
+Illusion： immunisé
+Illusion： renvoie
+Illusion： immunisé
+Poison： faible
 
 Poison ↑25％
 Poison ↑50％
 Poison ↑75％
-Poison : immunisé
-Poison : renvoie
-Poison : immunisé
-Aspirmagie : faible
+Poison： immunisé
+Poison： renvoie
+Poison： immunisé
+Aspirmagie： faible
 
 Aspirmagie ↑25％
 Aspirmagie ↑50％
 Aspirmagie ↑75％
-Aspirmagie : immunisé
-Aspirmagie : renvoie
-Aspirmagie : immunisé
-Antimagie : faible
+Aspirmagie： immunisé
+Aspirmagie： renvoie
+Aspirmagie： immunisé
+Antimagie： faible
 
 Antimagie ↑25％
 Antimagie ↑50％
 Antimagie ↑75％
-Antimagie : immunisé
-Antimagie : renvoie
-Antimagie : immunisé
-Hygiaphone : faible
+Antimagie： immunisé
+Antimagie： renvoie
+Antimagie： immunisé
+Hygiaphone： faible
 
 Hygiaphone ↑25％
 Hygiaphone ↑50％
 Hygiaphone ↑75％
-Hygiaphone : immunisé
-Hygiaphone : renvoie
-Hygiaphone : immunisé
-Antidanse : faible
+Hygiaphone： immunisé
+Hygiaphone： renvoie
+Hygiaphone： immunisé
+Antidanse： faible
 
 Antidanse ↑25％
 Antidanse ↑50％
 Antidanse ↑75％
-Antidanse : immunisé
-Antidanse : renvoie
-Antidanse : immunisé
-Confusion : faible
+Antidanse： immunisé
+Antidanse： renvoie
+Antidanse： immunisé
+Confusion： faible
 
 Confusion ↑25％
 Confusion ↑50％
 Confusion ↑75％
-Confusion : immunisé
-Confusion : renvoie
-Confusion : immunisé
-Inaction : faible
+Confusion： immunisé
+Confusion： renvoie
+Confusion： immunisé
+Inaction： faible
 
 Inaction ↑25％
 Inaction ↑50％
 Inaction ↑75％
-Inaction : immunisé
-Inaction : renvoie
-Inaction : immunisé
-Paralysie : faible
+Inaction： immunisé
+Inaction： renvoie
+Inaction： immunisé
+Paralysie： faible
 
 Paralysie ↑25％
 Paralysie ↑50％
 Paralysie ↑75％
-Paralysie : immunisé
-Paralysie : renvoie
-Paralysie : immunisé
-Sommeil : faible
+Paralysie： immunisé
+Paralysie： renvoie
+Paralysie： immunisé
+Sommeil： faible
 
 Sommeil ↑25％
 Sommeil ↑50％
 Sommeil ↑75％
-Sommeil : immunisé
-Sommeil : renvoie
-Sommeil : immunisé
-Affaiblo : faible
+Sommeil： immunisé
+Sommeil： renvoie
+Sommeil： immunisé
+Affaiblo： faible
 
 Affaiblo ↑25％
 Affaiblo ↑50％
 Affaiblo ↑75％
-Affaiblo : immunisé
-Affaiblo : renvoie
-Affaiblo : immunisé
-Altération : faible
+Affaiblo： immunisé
+Affaiblo： renvoie
+Affaiblo： immunisé
+Altération： faible
 
 Altération ↑25％
 Altération ↑50％
 Altération ↑75％
-Altération : immunisé
-Altération : renvoie
-Altération : immunisé
-Décéléro : faible
+Altération： immunisé
+Altération： renvoie
+Altération： immunisé
+Décéléro： faible
 
 Décéléro ↑25％
 Décéléro ↑50％
 Décéléro ↑75％
-Décéléro : immunisé
-Décéléro : renvoie
-Décéléro : immunisé
-Simplet : faible
+Décéléro： immunisé
+Décéléro： renvoie
+Décéléro： immunisé
+Simplet： faible
 
 Simplet ↑25％
 Simplet ↑50％
 Simplet ↑75％
-Simplet : immunisé
-Simplet : renvoie
-Simplet : immunisé
-Crame : faible
+Simplet： immunisé
+Simplet： renvoie
+Simplet： immunisé
+Crame： faible
 
 Crame ↓25％
 Crame ↓50％
 Crame ↓75％
-Crame : immunisé
-Crame : renvoie
-Crame : soigné
-Sabotemage : faible
+Crame： immunisé
+Crame： renvoie
+Crame： soigné
+Sabotemage： faible
 
 Sabotemage ↑25％
 Sabotemage ↑50％
 Sabotemage ↑75％
-Sabotemage : immunisé
-Sabotemage : renvoie
-Sabotemage : immunisé
-Raptitude : faible
+Sabotemage： immunisé
+Sabotemage： renvoie
+Sabotemage： immunisé
+Raptitude： faible
 
 Raptitude ↑25％
 Raptitude ↑50％
 Raptitude ↑75％
-Raptitude : immunisé
-Raptitude : renvoie
-Raptitude : immunisé
-Lame-en-peine : faible
+Raptitude： immunisé
+Raptitude： renvoie
+Raptitude： immunisé
+Lame-en-peine： faible
 
 Lame-en-peine ↑25％
 Lame-en-peine ↑50％
 Lame-en-peine ↑75％
-Lame-en-peine : immunisé
-Lame-en-peine : renvoie
-Lame-en-peine : immunisé
-Lest : faible
+Lame-en-peine： immunisé
+Lame-en-peine： renvoie
+Lame-en-peine： immunisé
+Lest： faible
 
 Lest ↓25％
 Lest ↓50％
 Lest ↓75％
-Lest : immunisé
-Lest : renvoie
-Lest : immunisé
+Lest： immunisé
+Lest： renvoie
+Lest： immunisé
 Presque invincible
-attaques magiques : immunisé
+attaques magiques： immunisé
 
 
 

@@ -1,60 +1,60 @@
 
 
 {30f} prend la fuite！
-{30f} est vaincu！
+Vous avez été vaincu...
 
 L'ennemi vous encercle！
 Vous surprenez l'ennemi！
 Attaque surprise！
-Bon moment pour dresser！{306}
-{321}{328}{306}
-Résultat{311}Ht.{311}Ht.{311}Ht.{306}
-{30f} l'emporte！{306}
-{30f} a perdu！{306}
-Match nul！{306}
-L'adversaire abandonne！{306}
-{321}{30f} abandonne！{306}
-Double forfait ! Nul！{306}
-Mais les renforts arrivent！{306}
-L'ailéopard s'en va.{306}
-Mais les sorts sont scellés！{306}
-Géant tout proche{311}Ht.{311}Ht.{311}Ht.{306}
-L'ennemi fuit！{306}
-{322} po tombent au sol！{306}
-Un géant attaque！{306}
-L'énorme monstre s'en va.{306}
-L'ennemi vacille！{306}
-Tous se concentrent！{306}
-L'ennemi est terrassé！{306}
-L'énorme monstre attaque！{306}
-Tous tremblent de peur！{306}
-Tous sont confus！{306}
-{30f} prie...{306}
-Un ennemi rejoint l'équipe！{306}
-L'énorme monstre s'en va.{306}
-{321}{30b} a disparu.{306}
-Le géant approche！{306}
+Bon moment pour dresser！
+{321}{328}
+Résultat...
+{321}{30f} l'emporte！
+{321}{30f} a perdu！
+Match nul！
+L'adversaire abandonne！
+{321}{30f} abandonne！
+Double forfait！ Nul！
+Mais les renforts arrivent！
+L'ailéopard s'en va.
+Mais les sorts sont scellés！
+Géant tout proche...
+L'ennemi fuit！
+{30f} fait tomber {30b}{00} po！
+Un géant attaque！
+L'énorme monstre s'en va.
+L'ennemi vacille！
+Tous se concentrent！
+L'ennemi est terrassé！
+L'énorme monstre attaque！
+Tous tremblent de peur！
+Tous sont confus！
+{321}{30f} prie...
+Un ennemi rejoint l'équipe！
+L'énorme monstre s'en va.
+{321}{30b}{00} a disparu.
+Le géant approche！
 PM insuffisants！
-Danse impossible.{306}
-Bouche cousue.{306}
-Aptitudes scellées.{306}
-Lame émoussée！{306}
+Danse impossible.
+Bouche cousue.
+Aptitudes scellées.
+Lame émoussée！
 Vole {328}！
-Vole {322} po.
-Rien ne se passe！{306}
-Attaque{306}
-Défense{306}
-Agilité{306}
-Sagesse{306}
-{322}Aura Gluante{306}
-{322}Aura Draconique{306}
-{322}Aura Naturelle{306}
-{322}Aura Bestiale{306}
-{322}Aura Matérielle{306}
-{322}Aura Démoniaque{306}
-{322}Aura Zombie{306}
-{322}Aura Prodigieuse{306}
-Inaction.{306}
+Vole {30b}{00} po.
+Rien ne se passe！
+Attaque
+Défense
+Agilité
+Sagesse
+{322} déclenche Aura Gluante！
+{322} déclenche Aura Draconique！
+{322} déclenche Aura Naturelle！
+{322} déclenche Aura Bestiale！
+{322} déclenche Aura Matérielle！
+{322} déclenche Aura Démoniaque！
+{322} déclenche Aura Zombie！
+{322} déclenche Aura Prodigieuse！
+Inaction.
 Combattre
 Ordres
 Tactique
@@ -62,7 +62,7 @@ Dresser
 Objets
 Fuir
 
-Enclos plein : dressage impossible.
+Enclos plein： dressage impossible.
 Changer
 Forfait
 Tours restants： {322}
@@ -71,18 +71,18 @@ Attente de l'adversaire...
 Sorts scellés！
 Tour {322}
 Combat {324}
-{321}{30f} va dresser！{306}
-Quel talent！{306}
+{321}{30f} va dresser！
+Quel talent！
 
-Dressage réussi！{306}
-Dressage raté！{306}
+Dressage réussi！
+Dressage raté！
 
-Le monstre évalue.{306}
-{321} se vexe！{306}
+Le monstre évalue.
+Le monstre se vexe！
 
 
-{321} gagne {322} PC！
-{321}{322} au niveau max.
+{322} PC obtenus！
+{322} a atteint le niveau max！
 Obtient {328}！
 Abandonner ce combat.
 Reprenez le combat en cours.

@@ -80,11 +80,11 @@ WAIT 0x10 0x2 0x42c80000
 CMP_EQ 0x18 0x0 0x40800000 0x2 0x0
 JMP_IFNOT 0xc L_890
 SYS_42 0x8 
-SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien ce nom！{PAGE}"
+SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien ce nom！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je ne viens que rarement dans ces eaux, car les bonnes prises y sont rares！{PAGE}{WAIT}{CLEAR}Imagine un peu ma surprise d'être tombé sur une prise comme toi！{PAGE}"
+SAY "{VOICE=07}Je ne viens que rarement dans ces eaux, car les bonnes prises y sont rares！{WAIT}{CLEAR}Imagine un peu ma surprise d'être tombé sur une prise comme toi！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
@@ -130,19 +130,19 @@ CMP_EQ 0x18 0x0 0x40800000 0x2 0x3f800000
 JMP_IFNOT 0xc L_c9c
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien ce nom！{PAGE}"
+SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien ce nom！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Quoi？ Encore toi？ Tu n'as pas eu ton compte？{PAGE}"
+SAY "{VOICE=07}Quoi？ Encore toi？ Tu n'as pas eu ton compte？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Tu as eu beaucoup de chance. Mais elle ne te sourira pas deux fois！{PAGE}"
+SAY "{VOICE=07}Tu as eu beaucoup de chance. Mais elle ne te sourira pas deux fois！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}J'ai promis de me débarrasser de toi définitivement et je vais tenir parole！{PAGE}"
+SAY "{VOICE=07}J'ai promis de me débarrasser de toi définitivement et je vais tenir parole！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -184,15 +184,15 @@ CMP_EQ 0x18 0x0 0x40800000 0x2 0x40000000
 JMP_IFNOT 0xc L_103c
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Ainsi, tu es venu... {NAME}.{PAGE}"
+SAY "{VOICE=07}Holà, moussaillon！ Te revoilà？ On dirait que tu ne peux plus te passer de moi！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Holà, moussaillon！ Te revoilà？ On dirait que tu ne peux plus te passer de moi！{PAGE}"
+SAY "{VOICE=07}Raaaah！！！ Mettons fin à cette comédie. Dis adieu à la vie！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je suis le capitaine Crow,{BREAK}seigneur des sept mers！ Retiens bien ce nom！"
+SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien ce nom！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -234,11 +234,7 @@ CMP_EQ 0x18 0x0 0x40800000 0x2 0x40400000
 JMP_IFNOT 0xc L_143c
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Raaah！！！{BREAK}Comme on se retrouve, {NAME}！{PAGE}"
-SYS_44 0x8 
-WAIT 0x10 0x2 0x41200000
-SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Raaaah！!! Mettons fin à cette comédie. Dis adieu à la vie！{PAGE}"
+SAY "{VOICE=07}Raaah！！！{BREAK}Comme on se retrouve, {NAME}！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
@@ -246,7 +242,11 @@ SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Raaah！!! Comme on se retrouve, moussaillon！{PAGE}"
+SAY "{VOICE=07}Je suis venu avec un redoutable allié pour te faire boire la tasse！ Raaah！"
+SYS_44 0x8 
+WAIT 0x10 0x2 0x41200000
+SETNAME "Capitaine Crow"
+SAY "{VOICE=07}Voici le redoutable, le féroce roi de la jungle... j'ai nommé： Lord Lionel！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -288,15 +288,15 @@ CMP_EQ 0x18 0x0 0x40800000 0x2 0x40800000
 JMP_IFNOT 0xc L_19c8
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien ce nom！{PAGE}"
+SAY "{VOICE=07}Je suis le capitaine Crow, seigneur des sept mers！ Retiens bien ce nom！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je suis venu avec un redoutable allié pour te faire boire la tasse！ Raaah！{PAGE}"
+SAY "{VOICE=07}Depuis ma défaite, ces froussards qui me servaient d'équipage ont déserté."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Voici le redoutable, le féroce roi de la jungle... j'ai nommé： Lord Lionel！"
+SAY "{VOICE=07}Un capitaine sans équipage, c'est bien triste à voir.{WAIT}{CLEAR}Mon orgueil de pirate ne le supporte pas...{WAIT}{CLEAR}C'est pourquoi j'ai décidé de raccrocher mon chapeau de pirate{WAIT}{CLEAR}et de commencer une nouvelle vie！ Yarrr！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x42480000
@@ -307,11 +307,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41000000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x41000000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Mais toi, {NAME}！{BREAK}Tant que tu vis, je n'ai aucun lendemain！{PAGE}"
+SAY "{VOICE=07}Mais toi, {NAME}！{BREAK}Tant que tu vis, je n'ai aucun lendemain！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Depuis ma défaite, ces froussards qui me servaient d'équipage ont déserté.{PAGE}"
+SAY "{VOICE=07}C'est mon dernier combat！{WAIT}{CLEAR}Je vais t'envoyer par le fond et renaître de mes cendres！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

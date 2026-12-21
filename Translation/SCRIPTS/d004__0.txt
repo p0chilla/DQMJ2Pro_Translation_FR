@@ -74,7 +74,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Il est temps de bouger son popotin, papy！ La fête va bientôt commencer！{PAGE}"
+SAY "{VOICE=07}Il est temps de bouger son popotin, papy！ La fête va bientôt commencer！"
 STORE 0x18 0x1 0x0 0x2 0x43530000
 SYS_41 0x8 
 SYS_44 0x8 
@@ -103,23 +103,23 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Je n'expliquerai les règles qu'une seule fois！{PAGE}{WAIT}{CLEAR}Alors vous êtes avec moi？ J'ai dit： VOUS ÊTES AVEC MOI！?{PAGE}"
+SAY "{VOICE=07}Je n'expliquerai les règles qu'une seule fois！{WAIT}{CLEAR}Alors vous êtes avec moi？ J'ai dit： VOUS ÊTES AVEC MOI！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Le Championnat des Dresseurs commence au niveau F et va jusqu'au niveau S！{PAGE}"
+SAY "{VOICE=07}Le Championnat des Dresseurs commence au niveau F et va jusqu'au niveau S！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Chaque niveau comporte trois manches.{PAGE}{WAIT}{CLEAR}Pas une, pas deux, mais bien trois manches！{PAGE}"
+SAY "{VOICE=07}Chaque niveau comporte trois manches.{WAIT}{CLEAR}Pas une, pas deux, mais bien trois manches！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Et sinon, vous ne pouvez pas échanger vos monstres ni utiliser d'objets, vu？{PAGE}"
+SAY "{VOICE=07}Et sinon, vous ne pouvez pas échanger vos monstres ni utiliser d'objets, vu？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Ça vous va？ Je m'en doutais！ Maintenant, que le spectacle commence！{PAGE}"
+SAY "{VOICE=07}Ça vous va？ Je m'en doutais！ Maintenant, que le spectacle commence！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"

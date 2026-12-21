@@ -723,19 +723,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_26d8
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2770
 L_26d8:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2730
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2770
 L_2730:
 JMP_REL L_2738
 L_2738:
 JMP_ABS 0xc L_2744
 L_2744:
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2770
 L_2770:
 WAIT 0x10 0x2 0x42340000
@@ -822,19 +822,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_2d58
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2df0
 L_2d58:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2db0
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2df0
 L_2db0:
 JMP_REL L_2db8
 L_2db8:
 JMP_ABS 0xc L_2dc4
 L_2dc4:
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2df0
 L_2df0:
 WAIT 0x10 0x2 0x42340000
@@ -1206,7 +1206,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f19999a
 SYS_54 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}Toute l'équipe est guérie."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1217,7 +1217,7 @@ L_44b0:
 JMP_ABS 0xc L_44bc
 L_44bc:
 SYS_42 0x8 
-SAY "{COLOR=2}Le minerai mystère est en fait un monstre qui en avait pris l'apparence！"
+SAY "{COLOR=2}Pas de réaction.{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1328,10 +1328,10 @@ STORE 0x18 0x0 0x426c0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x426c0000 0x2 0x0
 JMP_IFNOT 0xc L_4c7c
 SYS_42 0x8 
-SAY "{COLOR=2}Le sac est en fait un monstre déguisé！"
+SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Toute l'équipe est guérie."
+SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1361,13 +1361,13 @@ SYS_A4 0x8
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41400000
 JMP_IFNOT 0xc L_4fb4
 SYS_42 0x8 
-SAY "{COLOR=2}Pas de réaction.{PAGE}{WAIT}{CLEAR}{E321}{NAME} ne peut pas utiliser ceci... pour l'instant."
+SAY "{COLOR=2}{NAME} apprend le sort Téléportation！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{PAGE}{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses.{PAGE}"
+SAY "{COLOR=2}Ce sort permet à {NAME} de se téléporter dans les régions déjà visitées！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
+SAY "{COLOR=2}{NAME} peut l'utiliser presque partout, même dans les cavernes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1384,7 +1384,7 @@ L_4fb4:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41700000
 JMP_IFNOT 0xc L_50ec
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} apprend l'aptitude Invisibilité！"
+SAY "{COLOR=2}{NAME} apprend l'aptitude Invisibilité！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
 SAY "{COLOR=2}Cette aptitude permet de passer près des ennemis sans se faire repérer."
@@ -1401,10 +1401,10 @@ L_50ec:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x40c00000
 JMP_IFNOT 0xc L_52a0
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} peut désormais utiliser le sort Soigner tous！"
+SAY "{COLOR=2}{NAME} peut désormais utiliser le sort Soigner tous！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Ce sort de guérison lui permet de restaurer tous les PV de son équipe！"
+SAY "{COLOR=2}Cette aptitude lui permet de restaurer tous les PV de son équipe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1424,10 +1424,10 @@ L_52a0:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41600000
 JMP_IFNOT 0xc L_53dc
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} apprend l'aptitude Détectrésor！"
+SAY "{COLOR=2}{NAME} apprend l'aptitude Détectrésor！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés alentour."
+SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés aux alentours."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1441,13 +1441,13 @@ L_53dc:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41500000
 JMP_IFNOT 0xc L_5618
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} apprend l'aptitude Téléportaïaut！"
+SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportaïaut！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！{PAGE}"
+SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne.{PAGE}"
+SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Si vous apercevez un téléportail,{BREAK}examinez-le donc sans attendre."
@@ -1471,10 +1471,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} obtient le Monstrequinque！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe.{PAGE}"
+SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Contient trois doses.{PAGE}{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
+SAY "{COLOR=2}Contient trois doses.{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1502,7 +1502,7 @@ L_58a4:
 JMP_ABS 0xc L_58b0
 L_58b0:
 SYS_42 0x8 
-SAY "debug message MENU ERRORE{PAGE}6"
+SAY "debug message MENU ERRORE"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3772,13 +3772,13 @@ CMP_LT 0x18 0x0 0x42ca0000 0x2 0x40000000
 JMP_IFNOT 0xc L_e628
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Oh là, {NAME}！ Vous avez découvert{BREAK}un endroit extraordinaire！{PAGE}"
+SAY "{VOICE=07}Regardez ce que vous avez découvert！ Des tas de livres..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Regardez ces piles de vieux livres！{BREAK}Toute l'histoire de l'île y est consignée！{PAGE}"
+SAY "{VOICE=07}C'est une vraie mine d'or pour un chercheur.{WAIT}{CLEAR}Je parie que toute l'histoire de l'île est consignée dans ces ouvrages！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Je vais étudier cette île, et en tant que{BREAK}chercheur, je vous serai utile à tous！"
+SAY "{VOICE=07}Je vais tous les lire du début à la fin et je deviendrai l'expert de cette île.{WAIT}{CLEAR}Vous verrez... Marc Héaut va devenir un membre indispensable de l'équipe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3788,13 +3788,13 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x40000000
 JMP_IFNOT 0xc L_e7a0
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Regardez ce que vous avez découvert！ Des tas de livres...{PAGE}"
+SAY "{VOICE=07}Mister Taupe va vous parler d'un endroit spécial si vous remportez le niveau D？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}C'est une vraie mine d'or pour un chercheur.{PAGE}{WAIT}{CLEAR}Je parie que toute l'histoire de l'île est consignée dans ces ouvrages！{PAGE}"
+SAY "{VOICE=07}Je parie que cet endroit renferme les clefs d'un tas de secrets de cette île！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Je vais tous les lire du début à la fin et je deviendrai l'expert de cette île.{PAGE}{WAIT}{CLEAR}Vous verrez... Marc Héaut va devenir un membre indispensable de l'équipe！"
+SAY "{VOICE=07}Écoutez, {NAME}, vous DEVEZ remporter le combat du niveau D！{WAIT}{CLEAR}Pas pour moi... pour l'archéologie！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3806,10 +3806,10 @@ CMP_EQ 0x18 0x0 0x42a40000 0x2 0x40a00000
 JMP_IFNOT 0xc L_e920
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Mister Taupe va vous parler d'un endroit spécial si vous remportez le niveau D？{PAGE}"
+SAY "{VOICE=07}Jadis, les autochtones auraient fui cette île.{WAIT}{CLEAR}Ils seraient partis sur le dos d'un oiseau géant！ Vous imaginez！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Je parie que cet endroit renferme les clefs d'un tas de secrets de cette île！{PAGE}"
+SAY "{VOICE=07}Peut-être pourrions-nous quitter l'île de la même façon！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Mais d'abord, vous devez vous rendre à Escarpic et trouver ce puissant volatile！"
@@ -3823,10 +3823,10 @@ L_e92c:
 CMP_EQ 0x18 0x0 0x42c60000 0x0 0x42ba0000
 JMP_IFNOT 0xc L_ea24
 SYS_42 0x8 
-SAY "{VOICE=08}J'ai appris la nouvelle et il FALLAIT que je vienne voir cette île.{PAGE}"
+SAY "{VOICE=08}J'ai appris la nouvelle et il FALLAIT que je vienne voir cette île."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Alors c'est ici qu'ont été menées toutes ces recherches sur la synthèse？{PAGE}{WAIT}{CLEAR}... Ce n'est pas aussi grandiose que je l'imaginais."
+SAY "{VOICE=08}Alors c'est ici qu'ont été menées toutes ces recherches sur la synthèse？{WAIT}{CLEAR}... Ce n'est pas aussi grandiose que je l'imaginais."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3842,11 +3842,11 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_LT 0x18 0x0 0x42d20000 0x2 0x41e00000
 JMP_IFNOT 0xc L_ef24
 SYS_42 0x8 
-SETNAME "Eugène Étik"
-SAY "{VOICE=03}Ah, {NAME}.{BREAK}Vous revoilà.{PAGE}"
+SETNAME "Mynos l'Ancien"
+SAY "{VOICE=03}Ah, {NAME}.{BREAK}Vous revoilà."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}En vous voyant combattre au Vrai{BREAK}Championnat, j'ai accouru de l'au-delà.{PAGE}"
+SAY "{VOICE=03}Je vous observais depuis l'au-delà et je ne pouvais rester là sans rien faire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}... Au fait, connaissez-vous le monument{BREAK}de pierre au pied d'Avablanche？{VOICE=09}"
@@ -3856,13 +3856,13 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x42ce0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x0
 JMP_IFNOT 0xc L_ed84
-SAY "{VOICE=03}Je vous observais depuis l'au-delà et je ne pouvais rester là sans rien faire.{PAGE}"
+SAY "{VOICE=03}Selon la légende, ce monument mène à un autre monde..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Je veux vous défier par l'intermédiaire de mon descendant... Eugène Étik.{PAGE}"
+SAY "{VOICE=03}On dit que seuls ceux qui ont vaincu les monstres géants peuvent le franchir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Il est quelque part sur l'île en train de dresser ces monstres qu'il aime tant.{PAGE}"
+SAY "{VOICE=03}Hou hou hou, aurais-je éveillé votre curiosité？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3872,13 +3872,13 @@ JMP_REL L_ed8c
 L_ed8c:
 JMP_ABS 0xc L_ed98
 L_ed98:
-SAY "{VOICE=03}Si vous le croisez, saluez-le et défiez-le dans un combat de dressage.{PAGE}"
+SAY "{VOICE=03}Selon la légende, ce monument mène à un autre monde..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais n'oubliez pas que mon sang coule dans ses veines.{PAGE}{WAIT}{CLEAR}Un dresseur issu d'une telle lignée représente un formidable défi.{PAGE}"
+SAY "{VOICE=03}On dit que seuls ceux qui ont vaincu les monstres géants peuvent le franchir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Méfiez-vous, jeune homme, restez sur vos gardes！"
+SAY "{VOICE=03}Hou hou hou, aurais-je éveillé votre curiosité？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3895,10 +3895,10 @@ JMP_ABS 0xc L_ef38
 L_ef38:
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Hou hou hou... Cela faisait longtemps,{BREAK}{NAME}.{PAGE}"
+SAY "{VOICE=03}Ah, {NAME}.{BREAK}Vous revoilà."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}En vous voyant combattre au Vrai{BREAK}Championnat, j'ai accouru de l'au-delà.{PAGE}"
+SAY "{VOICE=03}Je vous observais depuis l'au-delà et je ne pouvais rester là sans rien faire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}... Au fait, connaissez-vous le monument{BREAK}de pierre au pied d'Avablanche？{VOICE=09}"
@@ -3908,13 +3908,13 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x42ce0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x0
 JMP_IFNOT 0xc L_f1f0
-SAY "{VOICE=03}L'île que nous nommons le monde des dieux{BREAK}abriterait maints monstres de légende.{PAGE}"
+SAY "{VOICE=03}L'île que nous nommons le monde des dieux{BREAK}abriterait maints monstres de légende."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}La rumeur la plus folle évoque un colossal{BREAK}monstre de métal dérivant dans le ciel.{PAGE}"
+SAY "{VOICE=03}La rumeur la plus folle évoque un colossal{BREAK}monstre de métal dérivant dans le ciel."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mon descendant, Eugène Étik, dresse des monstres quelque part.{PAGE}"
+SAY "{VOICE=03}Ah, comme j'aimerais voir une telle chose de mes propres yeux."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3924,13 +3924,13 @@ JMP_REL L_f1f8
 L_f1f8:
 JMP_ABS 0xc L_f204
 L_f204:
-SAY "{VOICE=03}Si vous le croisez, saluez-le et défiez-le dans un combat de dressage.{PAGE}"
+SAY "{VOICE=03}Selon la légende, ce monument mène à un autre monde..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais n'oubliez pas que mon sang coule dans ses veines.{PAGE}{WAIT}{CLEAR}Un dresseur issu d'une telle lignée représente un formidable défi.{PAGE}"
+SAY "{VOICE=03}On dit que seuls ceux qui ont vaincu les monstres géants peuvent le franchir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Méfiez-vous, jeune homme, restez sur vos gardes！"
+SAY "{VOICE=03}Hou hou hou, aurais-je éveillé votre curiosité？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3952,7 +3952,7 @@ JMP_IFNOT 0xc L_f4f0
 CMP_EQ 0x18 0x0 0x42a60000 0x2 0x41100000
 JMP_IFNOT 0xc L_f4e4
 SYS_42 0x8 
-SAY "{VOICE=07}Vous êtes un humain, non？ Alors vous comprendrez peut-être ces livres.{PAGE}"
+SAY "{VOICE=07}Vous êtes un humain, non？ Alors vous comprendrez peut-être ces livres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Ils ont été écrits il y a des lustres par des humains comme vous."
@@ -3966,7 +3966,7 @@ L_f4f0:
 CMP_EQ 0x18 0x0 0x42a40000 0x2 0x40800000
 JMP_IFNOT 0xc L_f5e4
 SYS_42 0x8 
-SAY "{VOICE=07}Vous êtes un humain, non？ Alors vous comprendrez peut-être ces livres.{PAGE}"
+SAY "{VOICE=07}Vous êtes un humain, non？ Alors vous comprendrez peut-être ces livres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Ils ont été écrits il y a des lustres par des humains comme vous."
@@ -3996,7 +3996,7 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x0
 JMP_IFNOT 0xc L_f7b0
 L_f6e0:
 SYS_42 0x8 
-SAY "{VOICE=07}Vous êtes un humain, non？ Alors vous comprendrez peut-être ces livres.{PAGE}"
+SAY "{VOICE=07}Vous êtes un humain, non？ Alors vous comprendrez peut-être ces livres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Ils ont été écrits il y a des lustres par des humains comme vous."
@@ -4021,7 +4021,7 @@ CMP_EQ 0x18 0x0 0x42a40000 0x2 0x41200000
 JMP_IFNOT 0xc L_f920
 L_f858:
 SYS_42 0x8 
-SAY "{VOICE=07}Le programme de synthèse du Dr Flappy a contribué à ressusciter le Divin Guerrier.{PAGE}"
+SAY "{VOICE=07}Le programme de synthèse du Dr Flappy a contribué à ressusciter le Divin Guerrier."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Je vais devoir me creuser encore plus la cervelle si je veux être aussi doué que lui."
@@ -4033,7 +4033,7 @@ L_f920:
 CMP_GE 0x18 0x0 0x42a40000 0x2 0x41300000
 JMP_IFNOT 0xc L_fa14
 SYS_42 0x8 
-SAY "{VOICE=07}C'est chouette qu'il y ait de plus en plus d'humains fascinés par la synthèse.{PAGE}"
+SAY "{VOICE=07}C'est chouette qu'il y ait de plus en plus d'humains fascinés par la synthèse."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Leurs progrès vont rendre la synthèse encore plus funky！"
@@ -4106,16 +4106,16 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x42ce0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_ff54
-SAY "{VOICE=07}Ah non？ Vous devriez！ C'est facile et très amusant！{PAGE}"
+SAY "{VOICE=07}Ah non？ Vous devriez！ C'est facile et très amusant！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Pour accéder aux Combats tombola, sélectionnez l'icône Gluant du menu.{PAGE}"
+SAY "{VOICE=07}Pour accéder aux Combats tombola, sélectionnez l'icône Gluant du menu."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Prenez avec vous votre console de la série Nintendo DS pour jouer partout.{PAGE}"
+SAY "{VOICE=07}Prenez avec vous votre console Nintendo DS pour jouer partout."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Comme ça, si vous rencontrez d'autres dresseurs là où vous jouez...{PAGE}{WAIT}{CLEAR}... vous pourrez les affronter！{PAGE}"
+SAY "{VOICE=07}Comme ça, si vous rencontrez d'autres dresseurs là où vous jouez...{WAIT}{CLEAR}... vous pourrez les affronter！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}C'est un slurper moyen de voir qui a l'équipe de monstres la glus forte！"
@@ -4181,10 +4181,10 @@ CMP_EQ 0x18 0x0 0x42d00000 0x2 0x0
 JMP_IFNOT 0xc L_1038c
 SYS_42 0x8 
 SETNAME "Iggytaupe"
-SAY "{VOICE=07}Vous voyez ce pantin de boue près des étagères？ C'est Babou.{PAGE}"
+SAY "{VOICE=07}Vous voyez ce pantin de boue près des étagères？ C'est Babou."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Voyez avec elle si vous voulez passer le Test d'Aptitude au dressage.{PAGE}"
+SAY "{VOICE=07}Voyez avec elle si vous voulez passer le Test d'Aptitude au dressage."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Elle remet des prix non négligeables aux vainqueurs."
@@ -4197,13 +4197,13 @@ CMP_EQ 0x18 0x0 0x42d00000 0x2 0x3f800000
 JMP_IFNOT 0xc L_10508
 SYS_42 0x8 
 SETNAME "Iggytaupe"
-SAY "{VOICE=07}J'ai toujours des tas d'idées groovy à intégrer au Test d'Aptitude de Babou.{PAGE}"
+SAY "{VOICE=07}J'ai toujours des tas d'idées groovy à intégrer au Test d'Aptitude de Babou."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Avec ce test, elle n'a pas une minute à accorder à l'amour...{PAGE}"
+SAY "{VOICE=07}Avec ce test, elle n'a pas une minute à accorder à l'amour..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Mais croyez-moi, quand quelqu'un réussira enfin toutes les épreuves...{PAGE}{WAIT}{CLEAR}... je lui avouerai tout l'amour que j'ai pour elle！"
+SAY "{VOICE=07}Mais croyez-moi, quand quelqu'un réussira enfin toutes les épreuves...{WAIT}{CLEAR}... je lui avouerai tout l'amour que j'ai pour elle！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4232,10 +4232,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x437a0000
 JMP_IFNOT 0xc L_1077c
 SYS_42 0x8 
 SETNAME "Iggytaupe"
-SAY "{VOICE=07}Bravo, mon frère, vous avez passé le Test d'Aptitude au dressage！{PAGE}"
+SAY "{VOICE=07}Bravo, mon frère, vous avez passé le Test d'Aptitude au dressage！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Le test est fini... il va y avoir un grand vide dans la vie de Babou...{PAGE}"
+SAY "{VOICE=07}Le test est fini... il va y avoir un grand vide dans la vie de Babou..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Et je vais être la taupe qui va combler ce grand vide avec des tonnes d'amour！"
@@ -4248,13 +4248,13 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x437b0000
 JMP_IFNOT 0xc L_10e38
 SYS_42 0x8 
 SETNAME "Iggytaupe"
-SAY "{VOICE=07}Elle est à fond dans ce test... elle n'a pas de temps à accorder à l'amour...{PAGE}"
+SAY "{VOICE=07}Je n'arrive pas à croire que Babou soit partie avec vous..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Je passe tout mon temps à l'aider à organiser son Test d'Aptitude."
+SAY "{VOICE=07}Je pensais qu'une fois son test terminé... elle me regarderait enfin."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Hum！ Iggytaupe, pour vous servir！{BREAK}Le plus fort des taupes-tocs, chef！{PAGE}"
+SAY "{VOICE=07}Hum！ Iggytaupe, pour vous servir！{BREAK}Le plus fort des taupes-tocs, chef！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Puisque c'est comme ça, je vous suivrai{BREAK}moi aussi！ D'accord, chef？{VOICE=09}"
@@ -4312,10 +4312,10 @@ JMP_REL L_10cc0
 L_10cc0:
 JMP_ABS 0xc L_10ccc
 L_10ccc:
-SAY "{VOICE=07}Le pantin de boue qui se trouve près de moi est la merveilleuse Babou！{PAGE}"
+SAY "{VOICE=07}Hé, c'est quoi ce cirque！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Voyez avec elle si vous voulez passer le Test d'Aptitude au dressage.{PAGE}"
+SAY "{VOICE=07}Vous avez trop de monstres！ Faites-moi un peu de place！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4327,7 +4327,7 @@ JMP_REL L_10da8
 L_10da8:
 JMP_ABS 0xc L_10db4
 L_10db4:
-SAY "{VOICE=07}Elle remet des prix non négligeables aux vainqueurs."
+SAY "{VOICE=07}Je croyais vraiment en vous, mon frère... Je me suis trompé sur votre compte."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4338,11 +4338,11 @@ L_10e38:
 CMP_LT 0x18 0x0 0x42ca0000 0x2 0x437f0000
 JMP_IFNOT 0xc L_10f48
 SYS_42 0x8 
-SETNAME "Babou"
-SAY "{VOICE=07}Ma petite Babou est encore toute{BREAK}à son Test d'Aptitude, chef！{PAGE}"
+SETNAME "Iggytaupe"
+SAY "{VOICE=07}Elle est à fond dans ce test... elle n'a pas de temps à accorder à l'amour..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Alors tant pis, je consacrerai ma vie{BREAK}au Test d'Aptitude de ma dulcinée, chef！"
+SAY "{VOICE=07}Je passe tout mon temps à l'aider à organiser son Test d'Aptitude."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4354,13 +4354,13 @@ CMP_EQ 0x18 0x0 0x42d00000 0x2 0x0
 JMP_IFNOT 0xc L_110c8
 SYS_42 0x8 
 SETNAME "Iggytaupe"
-SAY "{VOICE=07}La demoiselle à mes côtés est Babou,{BREAK}le pantin de boue, chef！{PAGE}"
+SAY "{VOICE=07}Le pantin de boue qui se trouve près de moi est la merveilleuse Babou！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Parlez-lui pour entreprendre les quêtes{BREAK}du Test d'Aptitude, chef！{PAGE}"
+SAY "{VOICE=07}Voyez avec elle si vous voulez passer le Test d'Aptitude au dressage."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Chaque niveau réussi rapporte un prix,{BREAK}alors tentez votre chance, chef！"
+SAY "{VOICE=07}Elle remet des prix non négligeables aux vainqueurs."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4387,23 +4387,23 @@ L_1116c:
 JMP_ABS 0xc L_11730
 L_11178:
 SYS_42 0x8 
-SAY "{VOICE=08}Bonjour！ Vous êtes le jeune homme charmant qui a récupéré mon cœur de boue.{PAGE}"
+SAY "{VOICE=08}Bonjour！ Vous êtes le jeune homme charmant qui a récupéré mon cœur de boue."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Et c'est merveilleux, car je peux vous rendre la pareille.{PAGE}"
+SAY "{VOICE=08}Et c'est merveilleux, car je peux vous rendre la pareille."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Je m'appelle Babou et c'est moi qui gère le Test d'Aptitude au dressage.{PAGE}"
+SAY "{VOICE=08}Je m'appelle Babou et c'est moi qui gère le Test d'Aptitude au dressage."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SETNAME "Babou"
-SAY "{VOICE=08}En quoi consiste ce test？ Eh bien, en une série de mini-quêtes...{PAGE}{WAIT}{CLEAR}Je vous donne un type de monstre et vous devez me le ramener.{PAGE}"
+SAY "{VOICE=08}En quoi consiste ce test？ Eh bien, en une série de mini-quêtes...{WAIT}{CLEAR}Je vous donne un type de monstre et vous devez me le ramener."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}À chaque fois que vous réussissez, je vous offre une belle récompense！{PAGE}"
+SAY "{VOICE=08}À chaque fois que vous réussissez, je vous offre une belle récompense！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Et si en plus, vous apprenez le b.a.-ba du dressage au passage, eh bien...{PAGE}{WAIT}{CLEAR}... je serai la plus heureuse des pantins de boue de l'île！{PAGE}"
+SAY "{VOICE=08}Et si en plus, vous apprenez le b.a.-ba du dressage au passage, eh bien...{WAIT}{CLEAR}... je serai la plus heureuse des pantins de boue de l'île！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x425c0000
@@ -4421,13 +4421,13 @@ STORE 0x18 0x1 0x0 0x2 0x43520000
 SYS_A5 0x8 
 SYS_42 0x8 
 SETNAME "Babou"
-SAY "{VOICE=08}Pour commencer, dressez un médigluant et venez me le montrer.{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Grincheux\"！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Si c'est déjà fait, intégrez-le dans votre équipe et revenez me voir.{PAGE}"
+SAY "{VOICE=08}Si c'est déjà fait, intégrez-le dans votre équipe et revenez me voir."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Si vous êtes coincé, votre Manuel du dresseur peut vous aider！"
+SAY "{VOICE=08}Je peux vous donner quelques conseils si besoin."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Mais pas d'indice sur l'endroit où trouver{BREAK}le bon monstre！ Vous êtes un pro, non？"
@@ -4452,7 +4452,7 @@ CMP_EQ 0x18 0x0 0x42d60000 0x2 0x437a0000
 JMP_IFNOT 0xc L_11d20
 SYS_42 0x8 
 SETNAME "Babou"
-SAY "{VOICE=08}Ah, {NAME} le pro！{BREAK}Vous voulez bien m'entraîner, dites？{VOICE=09}"
+SAY "{VOICE=08}Ah, {NAME}！{BREAK}Vous êtes ici pour me dresser？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -4474,7 +4474,7 @@ SYS_A5 0x8
 SYS_43 0x8 
 SYS_42 0x8 
 SETNAME "Babou"
-SAY "{VOICE=08}Le Test d'Aptitude est terminé. Merci d'avoir tenté votre chance！{PAGE}"
+SAY "{VOICE=08}Un nom！ Un dresseur m'a donné un nom！ Je suis aux anges！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4508,10 +4508,10 @@ JMP_REL L_11b9c
 L_11b9c:
 JMP_ABS 0xc L_11ba8
 L_11ba8:
-SAY "{VOICE=08}Vos mots me touchent, mais il n'y a plus{BREAK}de place dans l'enclos des monstres.{PAGE}"
+SAY "{VOICE=08}Vos mots me touchent, mais il n'y a plus{BREAK}de place dans l'enclos des monstres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Pouvez-vous faire de la place dans l'enclos？{BREAK}Je vous attends, {NAME} le pro！"
+SAY "{VOICE=08}Vous devrez d'abord faire de la place dans l'enclos."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4523,7 +4523,7 @@ JMP_REL L_11c90
 L_11c90:
 JMP_ABS 0xc L_11c9c
 L_11c9c:
-SAY "{VOICE=08}J'espère que vous ferez bon usage de ce que vous avez appris au cours du test."
+SAY "{VOICE=08}Mine de rien, je suis la plus forte des{BREAK}pantins de boue！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4699,7 +4699,7 @@ SETNAME "Babou"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x0 0x42d60000
 SYS_A8 0x8 
-SAY "{VOICE=08}Pour l'instant, vous essayez de passer le niveau {E322} du test. Voilà le défi...{PAGE}"
+SAY "{VOICE=08}Pour l'instant, vous essayez de passer le niveau {E322} du test. Voilà le défi..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_1290c
@@ -4712,7 +4712,7 @@ JMP_IFNOT 0xc L_129e0
 STORE 0x18 0x1 0x0 0x2 0x42080000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Dressez un médigluant et ramenez-le-moi！{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Grincheux\"！"
 JMP_ABS 0xc L_13668
 L_129e0:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x3f800000
@@ -4720,10 +4720,10 @@ JMP_IFNOT 0xc L_12ae0
 STORE 0x18 0x1 0x0 0x2 0x420c0000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Amenez-moi un monstre synthétisé qui a hérité de la compétence Soigneur！{PAGE}"
+SAY "{VOICE=08}Amenez-moi deux monstres de la famille des Dragons！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Synthétiser un médigluant est sans doute le meilleur moyen de relever ce défi！{PAGE}"
+SAY "{VOICE=08}Placez deux monstres de la famille des Dragons dans votre équipe{WAIT}{CLEAR}et revenez me voir！"
 JMP_ABS 0xc L_13668
 L_12ae0:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40000000
@@ -4731,13 +4731,13 @@ JMP_IFNOT 0xc L_12c44
 STORE 0x18 0x1 0x0 0x2 0x42100000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Synthétisez un saint-berneur et amenez-le-moi！{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre portant la marque \"Invité\"！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}En combinant un fri-fri et un Naturel, vous obtiendrez un saint-berneur！{PAGE}"
+SAY "{VOICE=08}N'importe quel monstre obtenu en Combat tombola ou par distribution fera l'affaire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Amenez-moi un serpolaire！{PAGE}"
+SAY "{VOICE=08}Cette quête est peut-être trop difficile,{WAIT}{CLEAR}alors vous pouvez abandonner si vous le souhaitez."
 JMP_ABS 0xc L_13668
 L_12c44:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40400000
@@ -4745,10 +4745,10 @@ JMP_IFNOT 0xc L_12d5c
 STORE 0x18 0x1 0x0 0x2 0x42140000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}En combinant un saint-berneur et un rapaglace, vous aurez un serpolaire！{PAGE}"
+SAY "{VOICE=08}Amenez-moi des monstres dotés des attributs{WAIT}{CLEAR}\"Pré-Protection\" et \"Protection incertaine\"！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Amenez-moi un condor infernal... qu'il ait été dressé ou synthétisé！{PAGE}"
+SAY "{VOICE=08}Un monstre qui a les deux,{WAIT}{CLEAR}ou deux monstres qui en ont un chacun, feront l'affaire."
 JMP_ABS 0xc L_13668
 L_12d5c:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40800000
@@ -4756,7 +4756,7 @@ JMP_IFNOT 0xc L_12e04
 STORE 0x18 0x1 0x0 0x2 0x42180000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Si vous le synthétisez, transmettez-lui la compétence Guérisseur.{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Lanceur renégat\"！"
 JMP_ABS 0xc L_13668
 L_12e04:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40a00000
@@ -4764,13 +4764,13 @@ JMP_IFNOT 0xc L_12f88
 STORE 0x18 0x1 0x0 0x2 0x421c0000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Synthétisez un démon inférieur avec une Bête pour créer un condor infernal.{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre amélioré, en version \"X\"！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Synthétisez un aggluantin doté de la compétence Guérisseur et amenez-le-moi！{PAGE}"
+SAY "{VOICE=08}Si vous synthétisez deux monstres identiques{WAIT}{CLEAR}de rang F à D au-delà du niveau 20..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}C'est simple... si vous synthétisez un condor infernal et un gluandragon！{PAGE}"
+SAY "{VOICE=08}... vous obtiendrez leur version \"X\"！ Elle est bien plus forte！"
 JMP_ABS 0xc L_13668
 L_12f88:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40c00000
@@ -4778,7 +4778,7 @@ JMP_IFNOT 0xc L_13024
 STORE 0x18 0x1 0x0 0x2 0x42200000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Synthétisez un cavale-démon et amenez-le-moi！{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Chanceux\"！"
 JMP_ABS 0xc L_13668
 L_13024:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40e00000
@@ -4786,10 +4786,10 @@ JMP_IFNOT 0xc L_1313c
 STORE 0x18 0x1 0x0 0x2 0x42240000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Pour en obtenir un, fusionnez un dragos et un monstre de la famille des Démons.{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Défense Sommeil\"！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Synthétisez-moi un cavalier fantôme doté de la compétence Énergisant！{PAGE}"
+SAY "{VOICE=08}Vous pouvez l'obtenir avec{WAIT}{CLEAR}les compétences Cauchemar ou Protection Sommeil！"
 JMP_ABS 0xc L_13668
 L_1313c:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41000000
@@ -4797,7 +4797,7 @@ JMP_IFNOT 0xc L_131dc
 STORE 0x18 0x1 0x0 0x2 0x42280000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Ce sera vite fait... si vous combinez un cavale-démon et un boa constrictos！{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Paralysite\"！"
 JMP_ABS 0xc L_13668
 L_131dc:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41100000
@@ -4808,13 +4808,13 @@ SYS_DC 0x8
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x40c00000
 SYS_A8 0x8 
-SAY "{VOICE=08}Amenez-moi un monstre doté de la compétence Bonus Défense Ⅱ！{PAGE}"
+SAY "{VOICE=08}Amenez-moi une équipe de rang ☆{E322} ou plus！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Allouez 50 points de compétence au Bonus Défense de l'un de vos monstres...{PAGE}"
+SAY "{VOICE=08}Venez me voir dès que votre équipe dépasse le rang ☆{E322}."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}... puis synthétisez-le pour créer un monstre doté de Bonus Défense Ⅱ！{PAGE}"
+SAY "{VOICE=08}Vous pouvez voir votre rang dans le menu. Appuyez simplement sur X pour l'ouvrir."
 JMP_ABS 0xc L_13668
 L_13380:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41200000
@@ -4822,7 +4822,7 @@ JMP_IFNOT 0xc L_13424
 STORE 0x18 0x1 0x0 0x2 0x42300000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}Dressez ou synthétisez un shivattak et amenez-le-moi！{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Petit tueur\"！"
 JMP_ABS 0xc L_13668
 L_13424:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41300000
@@ -4830,7 +4830,7 @@ JMP_IFNOT 0xc L_134c4
 STORE 0x18 0x1 0x0 0x2 0x42340000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_DC 0x8 
-SAY "{VOICE=08}En synthétisant sans arrêt des monstres de la famille des Démons...{PAGE}{WAIT}{CLEAR}... vous finirez bien par créer un shivattak.{PAGE}"
+SAY "{VOICE=08}Amenez-moi un monstre doté de l'attribut \"Laminage\"！"
 JMP_ABS 0xc L_13668
 L_134c4:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41400000
@@ -4841,20 +4841,20 @@ SYS_DC 0x8
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x40e00000
 SYS_A8 0x8 
-SAY "{VOICE=08}Synthétisez ou dressez un monstre géant et amenez-le-moi！{PAGE}"
+SAY "{VOICE=08}Amenez-moi une équipe de rang ☆{E322} ou plus！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Présentez-moi un monstre géant, comme un nhé ou un khalamar！{PAGE}"
+SAY "{VOICE=08}Venez me voir dès que votre équipe dépasse le rang ☆{E322}."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Ramenez-moi le puissant kaos！{PAGE}"
+SAY "{VOICE=08}Vous pouvez voir votre rang dans le menu. Appuyez simplement sur X pour l'ouvrir."
 JMP_ABS 0xc L_13668
 L_13668:
 CMP_EQ 0x18 0x0 0x42d40000 0x2 0x0
 JMP_IFNOT 0xc L_1375c
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Pas d'indice pour celui-ci, désolée...{PAGE}"
+SAY "{VOICE=08}J'ai quelques conseils pour vos voyages. Gardez-les bien en tête！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4883,35 +4883,35 @@ SYS_42 0x8
 SETNAME "Babou"
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x0
 JMP_IFNOT 0xc L_13a38
-SAY "{VOICE=08}Oh, mais oui！ C'est exactement la créature que vous deviez ramener！{PAGE}"
+SAY "{VOICE=08}Oh, mais oui！ C'est exactement la créature que vous deviez ramener！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les médigluants sont très utiles, avec leurs sorts de soins.{PAGE}"
+SAY "{VOICE=08}\"Grincheux\" est un excellent attribut！{WAIT}{CLEAR}Il peut faire baisser la tension élevée des ennemis."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Et ce n'est pas tout！{PAGE}{WAIT}{CLEAR}L'attribut Professionnel de santé réduit le coût en PM de la magie de soins.{PAGE}"
+SAY "{VOICE=08}Mieux encore, il fait baisser leur tension même s'ils n'en ont pas."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Un monstre qui soigne apporte une certaine tranquillité d'esprit dans une équipe.{PAGE}"
+SAY "{VOICE=08}Plus la tension est basse, moins ils infligent de dégâts！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_13a38:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x3f800000
 JMP_IFNOT 0xc L_13cbc
-SAY "{VOICE=08}Les plus rusés transmettent les meilleures compétences à leur création.{PAGE}"
+SAY "{VOICE=08}Oh, mais oui！ C'est exactement ce que je cherchais！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}C'est l'idéal pour créer des monstres puissants aux compétences efficaces.{PAGE}"
+SAY "{VOICE=08}Selon leur famille, les monstres peuvent réagir à certaines situations."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les saints-berneurs sont des Dragons. Ils portent souvent des coups critiques！{PAGE}"
+SAY "{VOICE=08}Par exemple, face à un Dragon adverse qui se renforce lui-même..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les Dragons se développent lentement, mais...{PAGE}{WAIT}{CLEAR}... votre patience sera récompensée, car ils deviennent très puissants！{PAGE}"
+SAY "{VOICE=08}... cela peut galvaniser votre monstre！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les serpolaires sont de gros monstres dont le corps massif s'enroule.{PAGE}"
+SAY "{VOICE=08}J'ai ajouté des détails à ce sujet dans votre Manuel du dresseur."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41c80000
@@ -4924,22 +4924,22 @@ JMP_ABS 0xc L_15548
 L_13cbc:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40000000
 JMP_IFNOT 0xc L_13f88
-SAY "{VOICE=08}Et laissez-moi vous dire qu'ils sont aussi costauds qu'ils en ont l'air！{PAGE}"
+SAY "{VOICE=08}Oh, mais oui！ C'est exactement la créature que vous deviez ramener！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Avec la compétence Guérisseur, les condors infernaux sont experts en soins.{PAGE}"
+SAY "{VOICE=08}Tant qu'il porte la marque \"Invité\", il ne peut pas participer aux combats Wi-Fi."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Avec Multisoin et Guérisseur, ce monstre soignera toute votre équipe！{PAGE}"
+SAY "{VOICE=08}Mais une fois la marque disparue, ce n'est plus un invité！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Guérisseur est l'une des compétences les plus utiles...{PAGE}{WAIT}{CLEAR}... alors ne la perdez pas lorsque vous synthétisez un monstre！{PAGE}"
+SAY "{VOICE=08}Si vous synthétisez ce monstre de nombreuses fois, la marque disparaîtra."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Un aggluantin octroie à toute votre équipe des points d'expérience en plus！{PAGE}"
+SAY "{VOICE=08}Après ça, il sera vraiment à vous."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Plus vite vos monstres progressent, plus vite ils gagnent des points de compétence.{PAGE}"
+SAY "{VOICE=08}J'ai ajouté quelques notes à ce sujet dans votre Manuel du dresseur！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41300000
@@ -4949,48 +4949,48 @@ JMP_ABS 0xc L_15548
 L_13f88:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40400000
 JMP_IFNOT 0xc L_14138
-SAY "{VOICE=08}Ainsi, vous pouvez très rapidement améliorer la compétence Guérisseur！{PAGE}"
+SAY "{VOICE=08}Oh, mais oui！ C'est exactement la créature que vous deviez ramener！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les cavale-démons sont dotés de l'attribut Contre-attaque.{PAGE}{WAIT}{CLEAR}C'est-à-dire qu'ils ripostent à chaque fois qu'ils sont touchés.{PAGE}"
+SAY "{VOICE=08}Il existe plusieurs attributs \"Pré-\" et \"incertains\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Avec ces coups en plus, ils gagnent plus vite des combats difficiles.{PAGE}"
+SAY "{VOICE=08}Les attributs \"Pré-\" prennent effet au début du combat."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Comme les cavale-démons, les cavaliers fantômes ont l'attribut Contre-attaque.{PAGE}"
+SAY "{VOICE=08}Les attributs \"incertains\" peuvent s'activer à tout moment. Retenez bien ça！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_14138:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40800000
 JMP_IFNOT 0xc L_142fc
-SAY "{VOICE=08}Mais ce n'est pas tout！{PAGE}{WAIT}{CLEAR}Grâce à la compétence Énergisant qui accroît la force de toute votre équipe...{PAGE}"
+SAY "{VOICE=08}Oh, mais oui！ C'est exactement la créature que vous deviez ramener！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}... ce monstre prompt à la riposte est un allié très prisé！{PAGE}"
+SAY "{VOICE=08}Parfois, un sort d'attaque peut déchaîner une puissance destructrice."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Mais ça ne s'arrête pas là！ Allouez 75 points au Bonus Défense Ⅱ...{PAGE}"
+SAY "{VOICE=08}C'est un \"sort critique\"！ Un coup critique porté par une attaque magique."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}... et vous pourrez créer un monstre doté de la compétence Bonus Défense Ⅲ！{PAGE}"
+SAY "{VOICE=08}Avec \"Lanceur renégat\", les sorts critiques sont plus fréquents."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_142fc:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40a00000
 JMP_IFNOT 0xc L_144f4
-SAY "{VOICE=08}Vous pouvez procéder ainsi avec les autres compétences numérotées. Essayez！{PAGE}"
+SAY "{VOICE=08}Oh, mais oui！ C'est exactement la créature que vous deviez ramener！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Le shivattak attaque deux fois par tour, sans que vous ayez à le lui dire！{PAGE}"
+SAY "{VOICE=08}Tous les monstres de rang F à D peuvent devenir \"X\" de la même façon."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Oh, et si vous réussissez cette épreuve, votre shivattak sera encore plus fort！{PAGE}"
+SAY "{VOICE=08}Et ce n'est pas tout！ Les monstres de rang C à A peuvent devenir \"XY\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les monstres géants ont un attribut incroyable appelé \"Triplo\".{PAGE}"
+SAY "{VOICE=08}J'ai ajouté quelques notes à ce sujet dans votre Manuel du dresseur！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41f80000
@@ -5000,144 +5000,144 @@ JMP_ABS 0xc L_15548
 L_144f4:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40c00000
 JMP_IFNOT 0xc L_146a0
-SAY "{VOICE=08}Les attaques classiques touchent tous les membres de l'équipe adverse.{PAGE}{WAIT}{CLEAR}Leurs sorts et aptitudes sont plus puissants que ceux des petits monstres.{PAGE}"
+SAY "{VOICE=08}Oh, mais oui！ C'est exactement la créature que vous deviez ramener！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Si vous avez un monstre géant, il prend toute la place dans votre équipe...{PAGE}{WAIT}{CLEAR}Seuls les dresseurs les plus téméraires osent choisir ce genre d'équipe！{PAGE}"
+SAY "{VOICE=08}L'attribut \"Chanceux\" a tout un tas d'effets bien pratiques."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Bien, j'ai ajouté une recette de monstre géant dans votre Manuel du dresseur."
+SAY "{VOICE=08}Utiliser une compétence comporte toujours un risque d'échec. Avec \"Chanceux\"..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}À l'inverse, l'attribut \"Malchanceux\"{BREAK}multiplie les échecs. Prudence！{PAGE}"
+SAY "{VOICE=08}... les réussites sont plus fréquentes！ Mais méfiez-vous aussi de \"Malchanceux\"！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_146a0:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x40e00000
 JMP_IFNOT 0xc L_148b4
-SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！{PAGE}"
+SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Un attribut comme \"Sommeil imparable\"{BREAK}n'est pas à sous-estimer！{PAGE}"
+SAY "{VOICE=08}Un attribut comme \"Défense Sommeil\"{BREAK}n'est pas à sous-estimer！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Donnez-en un à un monstre sensible au{BREAK}sommeil, et sa faiblesse disparaît...{PAGE}"
+SAY "{VOICE=08}Donnez-en un à un monstre sensible au{BREAK}sommeil, et sa faiblesse disparaît..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Et avec deux, surprise！{BREAK}Le sommeil ne fait presque plus effet！{PAGE}"
+SAY "{VOICE=08}Et avec deux, surprise！{BREAK}Le sommeil ne fait presque plus effet！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Tous les attributs en \"imparable\" ont cet{BREAK}effet, alors gardez-le en tête！{PAGE}"
+SAY "{VOICE=08}Pensez aux attributs \"Défense\" quand{BREAK}vous composez vos monstres！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_148b4:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41000000
 JMP_IFNOT 0xc L_14ae4
-SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！{PAGE}"
+SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}\"Paralysite\" paralyse ceux qui vous{BREAK}attaquent quand vous êtes paralysé.{PAGE}"
+SAY "{VOICE=08}\"Paralysite\" paralyse ceux qui vous{BREAK}attaquent quand vous êtes paralysé."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Certains monstres ont ainsi des attributs{BREAK}qui tirent parti des pires situations！{PAGE}"
+SAY "{VOICE=08}Certains monstres ont ainsi des attributs{BREAK}qui tirent parti des pires situations！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}C'est le cas de \"Somnambulle\", \"Frénésie\"{BREAK}ou encore \"Volonté de fer\"！{PAGE}"
+SAY "{VOICE=08}C'est le cas de \"Somnambule\", \"Frénésie\"{WAIT}{CLEAR}ou encore \"Volonté de fer\"！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Bien utilisés, ils peuvent renverser un{BREAK}combat！ N'abandonnez jamais！{PAGE}"
+SAY "{VOICE=08}Bien utilisés, ils peuvent renverser un{BREAK}combat！ N'abandonnez jamais！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_14ae4:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41100000
 JMP_IFNOT 0xc L_14cd4
-SAY "{VOICE=08}Waouh, bravo！ Votre équipe est bel et{BREAK}bien conforme à ma demande！{PAGE}"
+SAY "{VOICE=08}Waouh, bravo！ Votre équipe est bel et{BREAK}bien conforme à ma demande！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x40c00000
 SYS_A8 0x8 
-SAY "{VOICE=08}Dire que vous m'amenez une équipe{BREAK}dépassant le rang ☆{E322}...{PAGE}"
+SAY "{VOICE=08}Dire que vous m'amenez une équipe{BREAK}dépassant le rang ☆{E322}..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Tout bonnement génial！ Vous irez loin au{BREAK}Championnat du Monde des Monstres, c'est sûr！{PAGE}"
+SAY "{VOICE=08}Tout bonnement génial！{WAIT}{CLEAR}Vous irez loin au Championnat du Monde des Monstres, c'est sûr！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Utilisez donc la connexion Wi-Fi Nintendo{BREAK}pour affronter toutes sortes de gens！{PAGE}"
+SAY "{VOICE=08}Utilisez donc la connexion Wi-Fi Nintendo{BREAK}pour affronter toutes sortes de gens！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_14cd4:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41200000
 JMP_IFNOT 0xc L_14ea0
-SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！{PAGE}"
+SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}\"Petit tueur\" inflige de lourds dégâts{BREAK}aux monstres de taille normale.{PAGE}"
+SAY "{VOICE=08}\"Petit tueur\" inflige de lourds dégâts{BREAK}aux monstres de taille normale."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}À l'inverse, l'attribut \"Gigantis\" est{BREAK}efficace contre les monstres géants.{PAGE}"
+SAY "{VOICE=08}À l'inverse, l'attribut \"Gigantis\" est{BREAK}efficace contre les monstres géants."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Choisir la taille de ses monstres...{BREAK}Le duel commence avant même le match！{PAGE}"
+SAY "{VOICE=08}Choisir la taille de ses monstres...{BREAK}Le duel commence avant même le match！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_14ea0:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41300000
 JMP_IFNOT 0xc L_15060
-SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！{PAGE}"
+SAY "{VOICE=08}Waouh, bravo！ Vous m'avez bel et bien{BREAK}amené le bon monstre！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les monstres à \"Corps d'acier\", gluant de{BREAK}métal ou gluant de mercure, sont pénibles！{PAGE}"
+SAY "{VOICE=08}Les monstres au \"Corps d'acier\" sont pénibles！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Mais avec \"Laminage\", vous leur infligez{BREAK}des dégâts normaux！{PAGE}"
+SAY "{VOICE=08}Mais avec \"Laminage\", vous leur infligez{BREAK}des dégâts normaux！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Il paraît qu'un jeu de compétences permet{BREAK}d'apprendre cet attribut... Vrai ou faux？{PAGE}"
+SAY "{VOICE=08}Il paraît qu'un jeu de compétences permet{BREAK}d'apprendre cet attribut... Vrai ou faux？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_15548
 L_15060:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x41400000
 JMP_IFNOT 0xc L_15548
-SAY "{VOICE=08}Waouh, bravo！ Votre équipe est bel et{BREAK}bien conforme à ma demande！{PAGE}"
+SAY "{VOICE=08}Waouh, bravo！ Votre équipe est bel et{BREAK}bien conforme à ma demande！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x40e00000
 SYS_A8 0x8 
-SAY "{VOICE=08}... Ça m'émeut！ Vous m'amenez une équipe{BREAK}dépassant le rang ☆{E322}！{PAGE}"
+SAY "{VOICE=08}... Ça m'émeut！ Vous m'amenez une équipe{BREAK}dépassant le rang ☆{E322}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Plus personne ne vous arrive à la cheville{BREAK}ici！ Le monde entier vous attend！{PAGE}"
+SAY "{VOICE=08}Plus personne ne vous arrive à la cheville{BREAK}ici！ Le monde entier vous attend！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Tentez le Championnat du Monde des Monstres！{BREAK}Le haut du classement est à votre portée！{PAGE}"
+SAY "{VOICE=08}Tentez le Championnat du Monde des Monstres！{WAIT}{CLEAR}Le haut du classement est à votre portée！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Le grand jour est enfin arrivé！{BREAK}Mon Test d'Aptitude est entièrement conquis！{PAGE}"
+SAY "{VOICE=08}Et voilà... c'est fini！{WAIT}{CLEAR}Vous avez réussi le seul et l'unique Test d'Aptitude au dressage！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_33 0x8 
-SAY "{VOICE=08}Vous êtes le pro des pros！{BREAK}Un vrai professionnel du dressage！{PAGE}"
+SAY "{VOICE=08}Vous êtes le pro des pros！{BREAK}Un vrai professionnel du dressage！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Le Test d'Aptitude s'achève ici.{BREAK}Mais j'ai une dernière faveur à demander...{PAGE}"
+SAY "{VOICE=08}Le Test d'Aptitude s'achève ici.{WAIT}{CLEAR}Mais j'ai une dernière faveur à demander..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}{NAME} le pro！{BREAK}Entraînez-moi, je vous en prie！{PAGE}"
+SAY "{VOICE=08}{NAME} le pro！{BREAK}Entraînez-moi, je vous en prie！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Mine de rien, je suis la plus forte des{BREAK}pantins de boue！ Je ne vous ralentirai pas！{PAGE}"
+SAY "{VOICE=08}Mine de rien, je suis la plus forte des{WAIT}{CLEAR}pantins de boue！ Je ne vous ralentirai pas！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Si le cœur vous en dit, revenez me parler！{BREAK}À bientôt, {NAME} le pro！{PAGE}"
+SAY "{VOICE=08}Si le cœur vous en dit, revenez me parler！{BREAK}À bientôt, {NAME} le pro！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5222,7 +5222,7 @@ SYS_73 0x8
 STORE 0x18 0x1 0x0 0x2 0x42b80000
 SYS_33 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} reçoit le sceptre {COLOR=0}{232}{COLOR=2}."
+SAY "{COLOR=2}{E321}{NAME} obtient {E32A}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5277,7 +5277,7 @@ L_15cbc:
 STORE 0x18 0x1 0x0 0x2 0x42b80000
 SYS_33 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} reçoit {E328}."
+SAY "{COLOR=2}{E321}{NAME} obtient {E32A}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5375,36 +5375,36 @@ JMP_IFNOT 0xc L_16214
 JMP_ABS 0xc L_162dc
 JMP_ABS 0xc L_16214
 L_16214:
-SAY "{VOICE=08}Revenez me voir quand vous serez prêt à relever le défi suivant！"
+SAY "{VOICE=08}Ta ta ta ta. Non, non, non.{BREAK}Vous n'avez pas le monstre que je veux！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Le kaos est l'un des monstres les plus puissants qui soient.{PAGE}"
+SAY "{VOICE=08}N'oubliez pas de consulter les conseils que je vous ai donnés！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
 SYS_11B 0x8 
 JMP_ABS 0xc L_16b38
 L_162dc:
-SAY "{VOICE=08}Dire que vous m'avez amené un véritable kaos vivant... c'est terrifiant！{PAGE}"
+SAY "{VOICE=08}Ta ta ta ta. Non, non, non.{WAIT}{CLEAR}Votre équipe ne correspond pas à ma demande！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Vous avez réussi le seul et l'unique Test d'Aptitude au dressage！"
+SAY "{VOICE=08}N'oubliez pas de consulter les conseils que je vous ai donnés！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
 SYS_11B 0x8 
 JMP_ABS 0xc L_16b38
-SAY "{VOICE=08}Il est temps que je vous remette votre ultime récompense...{PAGE}{WAIT}{CLEAR}... une super recette secrète de synthèse！"
+SAY "{VOICE=08}Vous n'avez pas encore obtenu l'œuf！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Mais courage！ Vous pouvez y arriver！{BREAK}Après tout, vous êtes un pro！"
+SAY "{VOICE=08}N'oubliez pas de consulter les conseils que je vous ai donnés！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
 SYS_11B 0x8 
 JMP_ABS 0xc L_16b38
 L_16488:
-SAY "{VOICE=08}Oh là là... Le bon monstre ne semble{BREAK}pas encore être là！{PAGE}"
+SAY "{VOICE=08}Ta ta ta ta. Non, non, non.{BREAK}Vous n'avez pas le monstre que je veux！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Cette quête est plutôt corsée, alors vous{BREAK}pouvez abandonner... Vous abandonnez？{VOICE=09}"
@@ -5416,29 +5416,29 @@ CMP_EQ 0x18 0x0 0x42da0000 0x2 0x0
 JMP_IFNOT 0xc L_16aa8
 STORE 0x18 0x1 0x0 0x2 0x41f80000
 SYS_55 0x8 
-SAY "{VOICE=08}Vous perdrez la récompense, {E328}...{BREAK}Vous abandonnez vraiment？{VOICE=09}"
+SAY "{VOICE=08}Vous ne recevrez pas de récompense！ Vous êtes sûr？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
 STORE 0x18 0x0 0x42da0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42da0000 0x2 0x0
 JMP_IFNOT 0xc L_16a1c
-SAY "{VOICE=08}Eh bien, je crois que le Test d'Aptitude au dressage de Babou est terminé...{PAGE}{WAIT}{CLEAR}Merci d'avoir participé！{PAGE}"
+SAY "{VOICE=08}C'est entendu, mais ne vous inquiétez pas！ Je vais vous expliquer."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}J'espère que ce que vous avez appris vous servira dans vos aventures à venir！"
+SAY "{VOICE=08}Tant qu'il porte la marque \"Invité\", il ne peut pas participer aux combats Wi-Fi."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Puisque vous avez réussi ce niveau, je dois vous remettre votre récompense！"
+SAY "{VOICE=08}Mais une fois la marque \"Invité\" disparue, ce n'est plus un invité！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Bref, synthétisez-le sans relâche avec des{BREAK}monstres dépourvus de marque \"Invité\"...{PAGE}"
+SAY "{VOICE=08}Bref, synthétisez-le avec des monstres dépourvus de marque \"Invité\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}La marque \"Invité\" s'effacera alors, et le{BREAK}Championnat du Monde des Monstres l'attend！{PAGE}"
+SAY "{VOICE=08}La marque \"Invité\" s'effacera alors, et l'aventure l'attend！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}J'ai noté comment effacer la marque \"Invité\"{BREAK}dans votre Manuel du dresseur. Lisez-le！{PAGE}"
+SAY "{VOICE=08}J'ai noté comment effacer la marque \"Invité\" dans votre Manuel. Lisez-le！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41300000
@@ -5477,7 +5477,7 @@ JMP_REL L_16ab0
 L_16ab0:
 JMP_ABS 0xc L_16abc
 L_16abc:
-SAY "{VOICE=08}Revenez me voir quand vous serez prêt à relever le défi suivant！"
+SAY "{VOICE=08}Oui！ Je savais que vous diriez ça！{BREAK}Alors bon courage！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_16b28
@@ -6123,7 +6123,7 @@ STORE 0x18 0x0 0x42f00000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f00000 0x2 0x3f800000
 JMP_IFNOT 0xc L_193f0
 SYS_42 0x8 
-SAY "{COLOR=2}Il s'agit d'un livre racontant l'histoire de l'île.{PAGE}"
+SAY "{COLOR=2}Il s'agit d'un livre racontant l'histoire de l'île."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Mais {NAME} ne sait pas lire cette ancienne écriture."
@@ -6135,16 +6135,16 @@ L_193f0:
 CMP_EQ 0x18 0x0 0x42f00000 0x2 0x40000000
 JMP_IFNOT 0xc L_195c0
 SYS_42 0x8 
-SAY "{COLOR=2}C'est un livre intitulé \"Le Guerrier futé\". {E321}{NAME} le lit...{PAGE}"
+SAY "{COLOR=2}C'est un livre intitulé \"Le Guerrier futé\". {E321}{NAME} le lit..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"C'est prouvé！ Si vous amorcez un combat en arrivant par derrière...{PAGE}{WAIT}{CLEAR}... vous aurez plus de chances de toucher tout le groupe avec une attaque surprise.{PAGE}"
+SAY "{COLOR=2}\"C'est prouvé！ Si vous amorcez un combat en arrivant par derrière...{WAIT}{CLEAR}... vous aurez plus de chances de toucher tout le groupe avec une attaque surprise."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Vous pouvez également faire entrer un remplaçant au milieu d'un combat.{PAGE}"
+SAY "{COLOR=2}Vous pouvez également faire entrer un remplaçant au milieu d'un combat."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Et si vous essayez de dresser un monstre avec une équipe sous Tension...{PAGE}{WAIT}{CLEAR}... vos chances de réussite augmentent FORTEMENT！\""
+SAY "{COLOR=2}Et si vous essayez de dresser un monstre avec une équipe sous Tension...{WAIT}{CLEAR}... vos chances de réussite augmentent FORTEMENT！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -6153,7 +6153,7 @@ L_195c0:
 CMP_EQ 0x18 0x0 0x42f00000 0x2 0x40400000
 JMP_IFNOT 0xc L_196a8
 SYS_42 0x8 
-SAY "{COLOR=2}Il s'agit d'un livre sur les monstres géants.{PAGE}"
+SAY "{COLOR=2}Il s'agit d'un livre sur les monstres géants."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Mais {NAME} ne sait pas lire cette ancienne écriture."
@@ -6165,16 +6165,16 @@ L_196a8:
 CMP_EQ 0x18 0x0 0x42f00000 0x2 0x40800000
 JMP_IFNOT 0xc L_198ac
 SYS_42 0x8 
-SAY "{COLOR=2}Le livre s'appelle \"Synthèse et synthésabilité\". {PAGE}{WAIT}{CLEAR}{E321}{NAME} commence à lire...{PAGE}"
+SAY "{COLOR=2}Le livre s'appelle \"Synthèse et synthésabilité\".{WAIT}{CLEAR}{E321}{NAME} commence à lire..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Lorsque deux monstres sont synthétisés...{PAGE}{WAIT}{CLEAR}... chacun transmet la moitié de ses points de compétence au nouveau monstre.{PAGE}"
+SAY "{COLOR=2}\"Lorsque deux monstres sont synthétisés...{WAIT}{CLEAR}... chacun transmet la moitié de ses points de compétence au nouveau monstre."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Cela concerne aussi bien les points utilisés que les points non utilisés.{PAGE}"
+SAY "{COLOR=2}Cela concerne aussi bien les points utilisés que les points non utilisés."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Alors inutile d'avoir peur de perdre des points de compétence...{PAGE}"
+SAY "{COLOR=2}Alors inutile d'avoir peur de perdre des points de compétence..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}... votre nouveau monstre recevra sa part, d'une manière ou d'une autre！\""
@@ -6191,13 +6191,13 @@ STORE 0x18 0x0 0x42f40000 0x1 0x0
 CMP_LT 0x18 0x0 0x42f40000 0x2 0x41300000
 JMP_IFNOT 0xc L_19ab0
 SYS_42 0x8 
-SAY "{COLOR=2}Sur la couverture, on peut lire： \"Votre ticket pour le succès\".{PAGE}{WAIT}{CLEAR}{E321}{NAME} commence à lire cet ouvrage...{PAGE}"
+SAY "{COLOR=2}Sur la couverture, on peut lire： \"Votre ticket pour le succès\".{WAIT}{CLEAR}{E321}{NAME} commence à lire cet ouvrage..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Vous avez peut-être entendu parler des tickets de métal？{PAGE}"
+SAY "{COLOR=2}\"Vous avez peut-être entendu parler des tickets de métal？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Ils vous transportent en d'étranges endroits où vivent des gluants de métal.{PAGE}"
+SAY "{COLOR=2}Ils vous transportent en d'étranges endroits où vivent des gluants de métal."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}On peut parfois trouver ces tickets dans les coffres bleus.\""
@@ -6211,13 +6211,13 @@ L_19ab8:
 JMP_ABS 0xc L_19ac4
 L_19ac4:
 SYS_42 0x8 
-SAY "{COLOR=2}C'est un livre intitulé \"Portails de taille\". {E321}{NAME} l'ouvre...{PAGE}"
+SAY "{COLOR=2}C'est un livre intitulé \"Portails de taille\". {E321}{NAME} l'ouvre..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Dans certaines régions, vous tomberez sur d'étranges portails...{PAGE}"
+SAY "{COLOR=2}\"Dans certaines régions, vous tomberez sur d'étranges portails..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Ne les évitez pas... allez dessus et voyez où ils conduisent！{PAGE}"
+SAY "{COLOR=2}Ne les évitez pas... allez dessus et voyez où ils conduisent！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Qui sait quelles découvertes vous attendent de l'autre côté？\""
@@ -6241,10 +6241,10 @@ STORE 0x18 0x0 0x42f20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f20000 0x2 0x0
 JMP_IFNOT 0xc L_1a648
 SYS_42 0x8 
-SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\".{PAGE}"
+SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Le texte de présentation prétend que le livre prédira l'avenir du lecteur.{PAGE}"
+SAY "{COLOR=2}Le texte de présentation prétend que le livre prédira l'avenir du lecteur."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Essayer de le lire？{VOICE=09}"
@@ -6264,36 +6264,36 @@ STORE 0x18 0x0 0x42f60000 0x1 0x0
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x0
 JMP_IFNOT 0xc L_1a05c
-SAY "{VOICE=03}\"En ce moment, vous êtes en veine！{PAGE}{WAIT}{CLEAR}Votre objet porte-bonheur： les accroquettes！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous êtes en veine！{WAIT}{CLEAR}Votre objet porte-bonheur： les accroquettes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}C'est le moment idéal pour dresser des monstres super puissants.{PAGE}{WAIT}{CLEAR}Essayez de les amadouer avec des accroquettes！{PAGE}"
+SAY "{VOICE=03}C'est le moment idéal pour dresser des monstres super puissants.{WAIT}{CLEAR}Essayez de les amadouer avec des accroquettes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}ATTENTION： le contenu de ce livre n'est qu'un divertissement.{PAGE}{WAIT}{CLEAR}L'auteur n'est pas responsable des préjudices subis suite à ses conseils.\""
+SAY "{VOICE=03}ATTENTION： le contenu de ce livre n'est qu'un divertissement.{WAIT}{CLEAR}L'auteur n'est pas responsable des préjudices subis suite à ses conseils.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_1a5c8
 L_1a05c:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1a1b8
-SAY "{VOICE=03}\"En ce moment, vous avez de la chance！ Votre nombre porte-bonheur est le 11！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous avez de la chance！ Votre nombre porte-bonheur est le 11！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Quand les monstres atteignent le niveau 11...{PAGE}{WAIT}{CLEAR}... ils reçoivent des points de compétence supplémentaires.{PAGE}"
+SAY "{VOICE=03}Quand les monstres atteignent le niveau 11...{WAIT}{CLEAR}... ils reçoivent des points de compétence supplémentaires."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Bien qu'il soit tentant de lancer la synthèse dès le niveau 10...{PAGE}{WAIT}{CLEAR}... essayez d'attendre un tout petit peu plus.\""
+SAY "{VOICE=03}Bien qu'il soit tentant de lancer la synthèse dès le niveau 10...{WAIT}{CLEAR}... essayez d'attendre un tout petit peu plus.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_1a5c8
 L_1a1b8:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x40000000
 JMP_IFNOT 0xc L_1a310
-SAY "{VOICE=03}\"En ce moment vous êtes plutôt chanceux！ Votre arme est la fourche！{PAGE}"
+SAY "{VOICE=03}\"En ce moment vous êtes plutôt chanceux！ Votre arme est la fourche！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Un monstre armé d'une fourche est plus susceptible de porter des coups critiques.{PAGE}"
+SAY "{VOICE=03}Un monstre armé d'une fourche est plus susceptible de porter des coups critiques."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Les armes n'ont pas toutes la même force. Lisez bien leur description.\""
@@ -6303,10 +6303,10 @@ JMP_ABS 0xc L_1a5c8
 L_1a310:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x40400000
 JMP_IFNOT 0xc L_1a46c
-SAY "{VOICE=03}\"En ce moment, vous avez un peu de chance！ Votre monstre est le dragos！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous avez un peu de chance！ Votre monstre est le dragos！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Pour obtenir un dragos, il vous faut un hachosaure ou un dragon vert...{PAGE}{WAIT}{CLEAR}... que vous pouvez synthétiser avec un monstre de la famille des Morts-vivants.{PAGE}"
+SAY "{VOICE=03}Pour obtenir un dragos, il vous faut un hachosaure ou un dragon vert...{WAIT}{CLEAR}... que vous pouvez synthétiser avec un monstre de la famille des Morts-vivants."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}En synthétisant des monstres rares, vous pouvez influencer Dame Fortune！\""
@@ -6316,13 +6316,13 @@ JMP_ABS 0xc L_1a5c8
 L_1a46c:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x40800000
 JMP_IFNOT 0xc L_1a5c8
-SAY "{VOICE=03}\"En ce moment, vous n'avez pas de chance. Allez là où il pleut.{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous n'avez pas de chance. Allez là où il pleut."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Ainsi, personne ne remarquera vos larmes de dépit...{PAGE}"
+SAY "{VOICE=03}Ainsi, personne ne remarquera vos larmes de dépit..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Et en plus, il se pourrait que vous croisiez un ou deux monstres rares.{PAGE}{WAIT}{CLEAR}N'oubliez pas： les bons dresseurs prennent leur destin en main！\""
+SAY "{VOICE=03}Et en plus, il se pourrait que vous croisiez un ou deux monstres rares.{WAIT}{CLEAR}N'oubliez pas： les bons dresseurs prennent leur destin en main！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_1a5c8
@@ -6347,7 +6347,7 @@ L_1a650:
 JMP_ABS 0xc L_1a65c
 L_1a65c:
 SYS_42 0x8 
-SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\".{PAGE}"
+SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Mais c'est un livre magique et vous devrez attendre un peu avant de le relire."
@@ -6368,10 +6368,10 @@ STORE 0x18 0x0 0x42f20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f20000 0x2 0x0
 JMP_IFNOT 0xc L_1b14c
 SYS_42 0x8 
-SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\".{PAGE}"
+SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Le texte de présentation prétend que le livre prédira l'avenir du lecteur.{PAGE}"
+SAY "{COLOR=2}Le texte de présentation prétend que le livre prédira l'avenir du lecteur."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Essayer de le lire？{VOICE=09}"
@@ -6381,7 +6381,7 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x42f80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x0
 JMP_IFNOT 0xc L_1b118
-SAY "{COLOR=2}C'est avec une certaine inquiétude que {NAME} ouvre le livre...{PAGE}"
+SAY "{COLOR=2}C'est avec une certaine inquiétude que {NAME} ouvre le livre..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -6391,39 +6391,39 @@ STORE 0x18 0x0 0x42f60000 0x1 0x0
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x0
 JMP_IFNOT 0xc L_1ab54
-SAY "{VOICE=03}\"En ce moment, vous avez une chance incroyable！ Utilisez Pari Parade！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous avez une chance incroyable！ Utilisez Pari Parade！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Cet attribut peut réduire les dégâts à zéro... si vous avez de la chance！{PAGE}"
+SAY "{VOICE=03}Cet attribut peut réduire les dégâts à zéro... si vous avez de la chance！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Vos monstres peuvent en bénéficier et absorber les dégâts d'une attaque.{PAGE}"
+SAY "{VOICE=03}Vos monstres peuvent en bénéficier et absorber les dégâts d'une attaque."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais cela reste un pari...{PAGE}{WAIT}{CLEAR}Si l'attaque réussit, elle fera plus mal que d'ordinaire！\""
+SAY "{VOICE=03}Mais cela reste un pari...{WAIT}{CLEAR}Si l'attaque réussit, elle fera plus mal que d'ordinaire！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_1b0cc
 L_1ab54:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1acb4
-SAY "{VOICE=03}\"En ce moment, vous avez de la chance！ Votre nombre porte-bonheur est le 21！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous avez de la chance！ Votre nombre porte-bonheur est le 21！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Après le niveau 11, ce n'est qu'au niveau 21...{PAGE}{WAIT}{CLEAR}... que les monstres reçoivent des points de compétence en bonus.{PAGE}"
+SAY "{VOICE=03}Après le niveau 11, ce n'est qu'au niveau 21...{WAIT}{CLEAR}... que les monstres reçoivent des points de compétence en bonus."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Si vous gardez vos monstres jusqu'au niveau 21...{PAGE}{WAIT}{CLEAR}... vous pourrez synthétiser de nouveaux alliés très puissants！\""
+SAY "{VOICE=03}Si vous gardez vos monstres jusqu'au niveau 21...{WAIT}{CLEAR}... vous pourrez synthétiser de nouveaux alliés très puissants！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_1b0cc
 L_1acb4:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x40000000
 JMP_IFNOT 0xc L_1ae1c
-SAY "{VOICE=03}\"En ce moment, vous êtes plutôt chanceux！{PAGE}{WAIT}{CLEAR}Et les dresseurs chanceux utilisent la{BREAK}connexion Wi-Fi Nintendo！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous êtes plutôt chanceux！{WAIT}{CLEAR}Et les dresseurs chanceux utilisent la{BREAK}connexion Wi-Fi Nintendo！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Vous pourrez prendre part au Championnat du Monde des Monstres！{PAGE}"
+SAY "{VOICE=03}Vous pourrez prendre part au Championnat du Monde des Monstres！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Il y a de belles récompenses à gagner, alors tentez votre chance！\""
@@ -6433,10 +6433,10 @@ JMP_ABS 0xc L_1b0cc
 L_1ae1c:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x40400000
 JMP_IFNOT 0xc L_1af70
-SAY "{VOICE=03}\"En ce moment, vous avez un peu de chance！{PAGE}{WAIT}{CLEAR}Et les dresseurs chanceux affectionnent les Combats tombola！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous avez un peu de chance！{WAIT}{CLEAR}Et les dresseurs chanceux affectionnent les Combats tombola！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mettez vos talents de dresseur à l'épreuve lors de Combats tombola.{PAGE}"
+SAY "{VOICE=03}Mettez vos talents de dresseur à l'épreuve lors de Combats tombola."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Qui sait？ Vous affronterez peut-être des monstres rares et inhabituels！\""
@@ -6446,10 +6446,10 @@ JMP_ABS 0xc L_1b0cc
 L_1af70:
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x40800000
 JMP_IFNOT 0xc L_1b0cc
-SAY "{VOICE=03}\"En ce moment, vous n'avez pas de chance！ Consultez votre liste d'amis！{PAGE}"
+SAY "{VOICE=03}\"En ce moment, vous n'avez pas de chance！ Consultez votre liste d'amis！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Affronter vos amis vous aidera peut-être à oublier cette mauvaise passe！{PAGE}"
+SAY "{VOICE=03}Affronter vos amis vous aidera peut-être à oublier cette mauvaise passe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Ne soyez pas triste si votre liste d'amis est vide... je suis là, moi！\""
@@ -6477,7 +6477,7 @@ L_1b154:
 JMP_ABS 0xc L_1b160
 L_1b160:
 SYS_42 0x8 
-SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\".{PAGE}"
+SAY "{COLOR=2}C'est un livre intitulé \"Prédictions instantanées d'un gourou bouh！\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Mais c'est un livre magique et vous devrez attendre un peu avant de le relire."

@@ -81,7 +81,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41d80000
 SYS_18 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} a vaincu Empyréa, la souveraine des cieux！"
+SAY "{COLOR=2}{E321}{NAME} a vaincu Empyréa, la souveraine des cieux！"
 WAIT 0x10 0x2 0x3f800000
 STORE 0x18 0x1 0x0 0x2 0x42780000
 SYS_A5 0x8 
@@ -95,7 +95,7 @@ STORE 0x18 0x1 0x0 0x2 0x41000000
 SYS_A7 0x8 
 SYS_AC 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} obtient{BREAK}la plaque des falaises！"
+SAY "{COLOR=2}{NAME} obtient{BREAK}la Plaque des Falaises！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -121,11 +121,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance...{PAGE}"
+SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser.{PAGE}"
+SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
@@ -240,7 +240,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41d80000
 SYS_18 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} a vaincu Empyréa, la souveraine des cieux！"
+SAY "{COLOR=2}{E321}{NAME} a vaincu Empyréa, la souveraine des cieux！"
 WAIT 0x10 0x2 0x3f800000
 STORE 0x18 0x1 0x0 0x2 0x42780000
 SYS_A5 0x8 
@@ -254,7 +254,7 @@ STORE 0x18 0x1 0x0 0x2 0x41000000
 SYS_A7 0x8 
 SYS_AC 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} obtient{BREAK}la plaque des falaises！"
+SAY "{COLOR=2}{NAME} obtient{BREAK}la Plaque des Falaises！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -280,11 +280,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance...{PAGE}"
+SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser.{PAGE}"
+SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
@@ -409,7 +409,7 @@ STORE 0x18 0x1 0x0 0x2 0x41000000
 SYS_A7 0x8 
 SYS_AC 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} obtient{BREAK}la plaque des falaises！"
+SAY "{COLOR=2}{NAME} obtient{BREAK}la Plaque des Falaises！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -441,7 +441,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent.{PAGE}"
+SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
@@ -494,7 +494,7 @@ STORE 0x18 0x1 0x0 0x2 0x41000000
 SYS_A7 0x8 
 SYS_AC 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} obtient{BREAK}la plaque des falaises！"
+SAY "{COLOR=2}{NAME} obtient{BREAK}la Plaque des Falaises！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -526,7 +526,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent.{PAGE}"
+SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
@@ -586,7 +586,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41d80000
 SYS_18 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} a vaincu Empyréa, la souveraine des cieux！"
+SAY "{COLOR=2}{NAME} a vaincu Empyréa, la souveraine des cieux！"
 WAIT 0x10 0x2 0x3f800000
 STORE 0x18 0x1 0x0 0x2 0x42780000
 SYS_A5 0x8 
@@ -615,11 +615,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance...{PAGE}"
+SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser.{PAGE}"
+SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
@@ -734,7 +734,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41d80000
 SYS_18 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} a vaincu Empyréa, la souveraine des cieux！"
+SAY "{COLOR=2}{NAME} a vaincu Empyréa, la souveraine des cieux！"
 WAIT 0x10 0x2 0x3f800000
 STORE 0x18 0x1 0x0 0x2 0x42780000
 SYS_A5 0x8 
@@ -763,11 +763,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance...{PAGE}"
+SAY "{VOICE=08}Remarquable. Je vois pourquoi l'Être suprême t'a jugé digne de sa puissance..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser.{PAGE}"
+SAY "{VOICE=08}Cela étant dit, si tu veux que je me joigne à toi, tu dois réussir à me dresser."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
@@ -913,11 +913,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent.{PAGE}"
+SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}{E321}{NAME}, mon maître, je fais le serment de te servir fidèlement."
+SAY "{VOICE=08}{NAME}, mon maître, je fais le serment de te servir fidèlement."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -987,11 +987,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Empyréa"
-SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent.{PAGE}"
+SAY "{VOICE=08}Tu as prouvé que tu étais un dresseur de monstres de talent."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Empyréa"
-SAY "{VOICE=08}{E321}{NAME}, mon maître, je fais le serment de te servir fidèlement."
+SAY "{VOICE=08}{NAME}, mon maître, je fais le serment de te servir fidèlement."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

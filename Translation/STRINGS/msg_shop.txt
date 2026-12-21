@@ -20,7 +20,7 @@ Il faut davantage d'{226} pour la synthèse.
 Restantes：
 OK
 
-Choisissez {30b}{00} compétences{315}dont héritera le monstre à naître.
+Choisissez {30b}{00} compétences dont héritera le monstre à naître.
 Terminer
 Enclos des monstres
 Changer de monstres
@@ -41,7 +41,7 @@ Points restants：
 
 
 Les monstres relâchés sont à jamais perdus.
-{321}{30b} retourne à la nature à contrecœur！
+{30b}{00} retourne à la nature à contrecœur！
 Il doit y avoir au moins un monstre dans l'équipe.
 Renommer
 Monstres
@@ -136,10 +136,10 @@ Habitat：
 Mode de synthèse：
 X
 
-Impossible d'étudier {30b} pour l'instant.
-{30b}{00} va voir comment{315}se porte {30b}T.
-Ce monstre n'est pas dans l'enclos,{315}{30f} ne peut pas voir comment il va.
-{30b}{00} n'est pas dans l'équipe,{315}{30f} ne peut pas voir comment il va.
+Impossible d'étudier {30b}{00} pour l'instant.
+{30b}{00} va voir comment se porte {30b}T.
+Ce monstre n'est pas dans l'enclos, impossible de voir comment il va.
+{30b}{00} n'est pas dans l'équipe, impossible de voir comment il va.
 Classés par identifiant！
 Classés par niveau de compétition！
 Classés par ordre alphabétique！
@@ -190,10 +190,10 @@ Sève
 
 
 Organisez les monstres de votre équipe.
-Enregistrez vos équipes favorites{315}et composez votre groupe.
-Consultez les données des monstres de votre équipe.{315}Vous pouvez aussi changer les noms des monstres et répartir les points de compétence.
+Enregistrez vos équipes favorites et composez votre groupe.
+Consultez les données des monstres de votre équipe. Vous pouvez aussi changer les noms des monstres et répartir les points de compétence.
 Parcourez un grand nombre de données de monstres.
-Affrontez librement vos{315}propres monstres.
+Affrontez librement vos propres monstres.
 Quittez l'enclos des monstres.
 Indisponible tant que vous n'avez pas{315}recruté plus de 20 espèces{315}de monstres.
 Indisponible tant que vous n'avez pas{315}recruté plus de 30 espèces{315}de monstres.
@@ -244,12 +244,12 @@ Impossible d'effectuer le remplacement,{315}car l'équipe adverse se retrouverai
 
 Ici, vous pouvez choisir et enregistrer{315}jusqu'à 3 places de vos monstres favoris.
 Les monstres enregistrés peuvent être directement{315}échangés avec les membres de l'équipe.
-Choisissez d'abord " Vide " pour enregistrer{315}librement le monstre de votre choix.
+Choisissez d'abord "Vide" pour enregistrer{315}librement le monstre de votre choix.
 
 
 
-De retour à la liste, " Vide " a été remplacé{315}par le nom que vous venez de saisir.
+De retour à la liste, "Vide" a été remplacé{315}par le nom que vous venez de saisir.
 Il est très pratique d'enregistrer différentes{315}équipes pour les combats Wi-Fi ou les rencontres.
 
-Les monstres marqués du symbole " Invité "{315}ne peuvent pas participer{315}au Championnat du monde des dresseurs.
+Les monstres marqués du symbole "Invité"{315}ne peuvent pas participer{315}au Championnat du monde des dresseurs.
 

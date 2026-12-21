@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 import contextlib
 import os
 import queue
@@ -46,7 +46,7 @@ def open_url(url):
             env.pop(key, None)
 
         for cmd in (
-            ["xdg-open", url],
+            ['xdg-open', url],
             ["gio", "open", url],
         ):
             try:
@@ -152,8 +152,8 @@ def configure_linux_appimage_scaling(root):
     def detect_font():
         # KDE: "Noto Sans,10,-1,5,50,0,0,0,0,0"
         for cmd in (
-            ["kreadconfig6", "--file", "kdeglobals", "--group", "General", "--key", "font"],
-            ["kreadconfig5", "--file", "kdeglobals", "--group", "General", "--key", "font"],
+            ["kreadconfig6", "--file", "kdeglobals", "--group", 'General', "--key", "font"],
+            ["kreadconfig5", "--file", "kdeglobals", "--group", 'General', "--key", "font"],
         ):
             try:
                 out = subprocess.check_output(cmd, text=True, stderr=subprocess.DEVNULL).strip()
@@ -167,7 +167,7 @@ def configure_linux_appimage_scaling(root):
         # GTK/GNOME: "'Noto Sans 10'"
         try:
             out = subprocess.check_output(
-                ["gsettings", "get", "org.gnome.desktop.interface", "font-name"],
+                ["gsettings", "get", 'org.gnome.desktop.interface', 'font-name'],
                 text=True,
                 stderr=subprocess.DEVNULL,
             ).strip().strip("'")
@@ -236,14 +236,14 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
     def __init__(self):
         super().__init__()
         configure_linux_appimage_scaling(self)
-        self.title(f"DQMJ2P Translation Patcher v{PATCHER_VERSION}")
+        self.title(f"Patcheur de traduction DQMJ2P v{PATCHER_VERSION}")
         self.geometry("760x620")
         self.minsize(720, 560)
 
         self.log_queue = queue.Queue()
 
         self.rom_var = tk.StringVar()
-        self.out_var = tk.StringVar(value=str(Path.home() / f"DQMJ2P_Eng_Patched_v{PATCHER_VERSION}.nds"))
+        self.out_var = tk.StringVar(value=str(Path.home() / f"DQMJ2P_Fr_Patched_v{PATCHER_VERSION}.nds"))
 
         self.new_synths_var = tk.BooleanVar(value=True)
         self.xp_mult_var = tk.BooleanVar(value=False)
@@ -275,7 +275,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         }
         self.randomizer_family_vars = {
             family: tk.BooleanVar(value=True)
-            for family in ("Slime", "Dragon", "Nature", "Beast", "Material", "Demon", "Zombie", "???")
+            for family in ('Slime', 'Dragon', 'Nature', 'Beast', 'Material', 'Demon', 'Zombie', "???")
         }
         self.randomizer_size_vars = {
             size: tk.BooleanVar(value=True)
@@ -295,109 +295,104 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
 
         self.drop_box = ttk.Label(
             frm,
-            text="Drag and drop clean DQMJ2P ROM here",
+            text="Glissez-déposez ici la ROM DQMJ2P d'origine",
             anchor="center",
             relief="ridge",
             padding=18,
         )
         self.drop_box.grid(row=0, column=0, columnspan=3, sticky="ew", padx=10, pady=10)
 
-        ttk.Label(frm, text="Clean DQMJ2P ROM:").grid(row=1, column=0, sticky="w", **pad)
+        ttk.Label(frm, text="ROM DQMJ2P d'origine :").grid(row=1, column=0, sticky="w", **pad)
         self.rom_entry = ttk.Entry(frm, textvariable=self.rom_var)
         self.rom_entry.grid(row=1, column=1, sticky="ew", **pad)
-        ttk.Button(frm, text="Browse", command=self.browse_rom).grid(row=1, column=2, **pad)
+        ttk.Button(frm, text='Parcourir', command=self.browse_rom).grid(row=1, column=2, **pad)
 
         if TKDND_AVAILABLE:
             for widget in (self.drop_box, self.rom_entry):
                 widget.drop_target_register(DND_FILES)
-                widget.dnd_bind("<<Drop>>", self.handle_rom_drop)
+                widget.dnd_bind('<<Drop>>', self.handle_rom_drop)
 
-        ttk.Label(frm, text="Output ROM:").grid(row=2, column=0, sticky="w", **pad)
+        ttk.Label(frm, text='ROM de sortie :').grid(row=2, column=0, sticky="w", **pad)
         ttk.Entry(frm, textvariable=self.out_var).grid(row=2, column=1, sticky="ew", **pad)
-        ttk.Button(frm, text="Browse", command=self.browse_output).grid(row=2, column=2, **pad)
+        ttk.Button(frm, text='Parcourir', command=self.browse_output).grid(row=2, column=2, **pad)
 
         tabs = ttk.Notebook(frm)
         tabs.grid(row=3, column=0, columnspan=3, sticky="nsew", **pad)
 
         patch_tab = ttk.Frame(tabs)
         rand_tab = ttk.Frame(tabs)
-        tabs.add(patch_tab, text="Patch Options")
-        tabs.add(rand_tab, text="Randomiser")
+        tabs.add(patch_tab, text='Options de patch')
+        tabs.add(rand_tab, text='Randomiseur')
 
-        recommended = ttk.LabelFrame(patch_tab, text="Recommended Defaults")
+        recommended = ttk.LabelFrame(patch_tab, text='Réglages recommandés')
         recommended.pack(fill="x", expand=False, padx=8, pady=(8, 4))
 
         add_check_with_info(
             recommended,
-            "Add New Synthesis Recipes",
+            'Nouvelles recettes de synthèse',
             self.new_synths_var,
-            "Vanilla Joker 2 Pro makes some monsters wi-fi exclusive or otherwise unobtainable. This checkbox adds new synthesis recipes for those monsters.",
+            "Dans Joker 2 Pro d'origine, certains monstres sont exclusifs au Wi-Fi ou impossibles à obtenir. Cette case ajoute de nouvelles recettes de synthèse pour ces monstres.",
         )
         add_check_with_info(
             recommended,
-            "Apply X/XY Variant Suffix Fix",
+            'Corriger le suffixe des variantes X/XY',
             self.xvariant_var,
-            "Vanilla Joker 2 Pro has X/XY monster variants in front of their name. This checkbox moves it to the end.",
+            "Dans Joker 2 Pro d'origine, la mention X/XY des variantes précède le nom du monstre. Cette case la déplace à la fin.",
         )
         add_check_with_info(
             recommended,
-            "Replace Gender Icons with Polarity",
+            'Remplacer les icônes de genre par la polarité',
             self.gender_icons_var,
-            "Vanilla Joker 2 Pro uses gender instead of +/- monster polarity for synthesis. This checkbox reverts it to +/-.",
+            "Dans Joker 2 Pro d'origine, la synthèse utilise le genre au lieu de la polarité +/-. Cette case rétablit le système +/-.",
         )
 
-        qol = ttk.LabelFrame(patch_tab, text="Additional Quality of Life")
+        qol = ttk.LabelFrame(patch_tab, text='Confort de jeu supplémentaire')
         qol.pack(fill="x", expand=False, padx=8, pady=(4, 8))
 
         add_check_with_info(
             qol,
-            'Make "Took offense" NOT Disable Scouting',
+            "Vexer un monstre n'empêche plus le dressage",
             self.scout_offense_var,
-            "Vanilla Joker 2 Pro disallows scouting after offending a monster. This checkbox removes that restriction.",
+            "Dans Joker 2 Pro d'origine, il est impossible de dresser un monstre que l'on a vexé. Cette case supprime cette restriction.",
         )
         add_check_with_info(
             qol,
-            "Remove Multiple Species Owned Check from Scouting",
+            "Ignorer les doublons d'espèce au dressage",
             self.scout_penalty_var,
-            "Vanilla Joker 2 Pro reduces scouting odds if you already own one of that monster. This checkbox removes that.",
+            "Dans Joker 2 Pro d'origine, les chances de dressage baissent si vous possédez déjà un monstre de cette espèce. Cette case supprime ce malus.",
         )
         add_check_with_info(
             qol,
-            "Remove Synthesis Polarity Requirement",
+            'Synthèse sans contrainte de polarité',
             self.synth_polarity_var,
-            "Vanilla Joker 2 Pro requires monsters be of opposite polarity/gender to be synthesised. This checkbox removes that restriction.",
+            "Dans Joker 2 Pro d'origine, deux monstres doivent être de polarité (ou de genre) opposée pour être synthétisés. Cette case supprime cette restriction.",
         )
         add_value_option_with_info(
             qol,
-            "Set XP Multiplier:",
+            "Multiplicateur d'expérience :",
             self.xp_mult_var,
             self.xp_mult_value,
             8,
-            "Multiply battle XP rewards for defeating monsters for faster leveling.",
+            "Multiplie l'expérience gagnée en vainquant des monstres, pour monter de niveau plus vite.",
         )
         add_value_option_with_info(
             qol,
-            "Set Minimum Synthesis Level:",
+            'Niveau minimum de synthèse :',
             self.synth_level_var,
             self.synth_level_value,
             5,
-            "Vanilla Joker 2 Pro requires monsters be at least level 10 to be synthesised. This field allows you to set the required level.",
+            "Dans Joker 2 Pro d'origine, les monstres doivent être au moins de niveau 10 pour être synthétisés. Ce champ vous permet de choisir le niveau requis.",
         )
 
         rand = ttk.Frame(rand_tab)
         rand.pack(fill="both", expand=True, padx=8, pady=8)
 
         enable_randomiser_info = (
-            "The randomiser is naturally going to introduce game instability.\n"
-            "E.g. Fighting three slimes for a total of three enemy slots may become three of a 3-slot monster, "
-            "for a total of nine enemy monster slots. This will probably crash the game. For a more stable "
-            "randomiser run, consider filtering out 3-slot monsters when you configure. Or simply flee if it is "
-            "an optional battle."
+            "Le randomiseur rend forcément le jeu instable.\nExemple : un combat contre trois gluants, soit trois emplacements ennemis, peut devenir un combat contre trois monstres à 3 emplacements, soit neuf emplacements ennemis au total. Le jeu plantera probablement. Pour une partie randomisée plus stable, pensez à exclure les monstres à 3 emplacements lors de la configuration. Ou fuyez simplement s'il s'agit d'un combat facultatif."
         )
 
         synth_randomiser_info = (
-            "??? family results are sometimes not able to be synthesised, and will sometimes crash the game when viewed. "
-            "If you see synthesis results with no name displayed, avoid selecting or viewing that option to avoid crashing."
+            "Les résultats de la famille ??? ne sont parfois pas synthétisables et peuvent faire planter le jeu lors de leur affichage. Si un résultat de synthèse s'affiche sans nom, évitez de le sélectionner ou de le consulter pour ne pas provoquer de plantage."
         )
 
         master_row = ttk.Frame(rand)
@@ -405,7 +400,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
 
         master_cb = ttk.Checkbutton(
             master_row,
-            text="Enable Randomiser",
+            text='Activer le randomiseur',
             variable=self.randomizer_enabled_var,
             command=self.toggle_randomizer_controls,
         )
@@ -423,21 +418,21 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         skill_tab = ttk.Frame(rand_tabs)
         filters_tab = ttk.Frame(rand_tabs)
 
-        rand_tabs.add(monsters_tab, text="Monsters")
-        rand_tabs.add(level_tab, text="Level Up XP")
-        rand_tabs.add(skill_tab, text="Skill Points")
-        rand_tabs.add(filters_tab, text="Battle monster replacement filters")
+        rand_tabs.add(monsters_tab, text='Monstres')
+        rand_tabs.add(level_tab, text='Exp. de niveau')
+        rand_tabs.add(skill_tab, text='Points de compétence')
+        rand_tabs.add(filters_tab, text='Filtres de remplacement')
 
         monsters = ttk.Frame(monsters_tab)
         monsters.pack(fill="x", expand=False, padx=8, pady=8)
 
         randomizer_checks = [
-            ("Randomise battle monsters", self.randomizer_monsters_var, None),
-            ("Generate spoiler file", self.randomizer_spoiler_var, None),
-            ("Randomise synthesis recipes", self.randomizer_generic_synthesis_var, synth_randomiser_info),
-            ("Allow Flee/Scout for randomised battles", self.randomizer_allow_flee_var, None),
-            ("No flee challenge", self.randomizer_no_flee_var, None),
-            ("Stronger randomised monsters (150% stats)", self.randomizer_stronger_var, None),
+            ('Randomiser les monstres des combats', self.randomizer_monsters_var, None),
+            ('Générer un fichier spoiler', self.randomizer_spoiler_var, None),
+            ('Randomiser les recettes de synthèse', self.randomizer_generic_synthesis_var, synth_randomiser_info),
+            ('Autoriser fuite/dressage en combat randomisé', self.randomizer_allow_flee_var, None),
+            ('Défi sans fuite', self.randomizer_no_flee_var, None),
+            ('Monstres randomisés renforcés (stats à 150 %)', self.randomizer_stronger_var, None),
         ]
 
         for label, var, info in randomizer_checks:
@@ -452,23 +447,23 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         seed_row.pack(anchor="w", padx=8, pady=4)
         self.randomizer_widgets.append(seed_row)
 
-        ttk.Label(seed_row, text="Seed:").pack(side="left")
+        ttk.Label(seed_row, text='Graine :').pack(side="left")
         seed_entry = ttk.Entry(seed_row, textvariable=self.randomizer_seed_value, width=12)
         seed_entry.pack(side="left", padx=(6, 6))
         self.randomizer_widgets.append(seed_entry)
-        ttk.Label(seed_row, text="0 = random seed").pack(side="left")
+        ttk.Label(seed_row, text='0 = graine aléatoire').pack(side="left")
 
         level = ttk.Frame(level_tab)
         level.pack(fill="x", padx=8, pady=8)
 
-        battle_xp_cb = ttk.Checkbutton(level, text="Randomise battle XP rewards", variable=self.randomizer_xp_var)
+        battle_xp_cb = ttk.Checkbutton(level, text="Randomiser l'exp. gagnée en combat", variable=self.randomizer_xp_var)
         battle_xp_cb.pack(anchor="w", padx=8, pady=(2, 8))
         self.randomizer_widgets.append(battle_xp_cb)
 
         for text, value in [
-            ("Do not randomise level XP", "none"),
-            ("Swap XP curves", "swap"),
-            ("Randomise XP curves", "random"),
+            ("Ne pas randomiser l'exp. de niveau", "none"),
+            ("Échanger les courbes d'exp.", "swap"),
+            ("Randomiser les courbes d'exp.", "random"),
         ]:
             rb = ttk.Radiobutton(level, text=text, variable=self.randomizer_level_up_mode, value=value)
             rb.pack(anchor="w", padx=8, pady=2)
@@ -478,7 +473,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         variance_row.pack(anchor="w", padx=8, pady=4)
         self.randomizer_widgets.append(variance_row)
 
-        ttk.Label(variance_row, text="XP variance %:").pack(side="left")
+        ttk.Label(variance_row, text="Variance d'exp. (%) :").pack(side="left")
         variance_entry = ttk.Entry(variance_row, textvariable=self.randomizer_level_up_variance, width=8)
         variance_entry.pack(side="left", padx=(6, 0))
         self.randomizer_widgets.append(variance_entry)
@@ -487,9 +482,9 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         skill.pack(fill="x", padx=8, pady=8)
 
         for text, value in [
-            ("Do not randomise skill points", "none"),
-            ("Swap skill point levels", "swap"),
-            ("Randomise skill points", "random"),
+            ('Ne pas randomiser les points de compétence', "none"),
+            ('Échanger les paliers de compétence', "swap"),
+            ('Randomiser les points de compétence', "random"),
         ]:
             rb = ttk.Radiobutton(skill, text=text, variable=self.randomizer_skill_points_mode, value=value)
             rb.pack(anchor="w", padx=8, pady=2)
@@ -504,7 +499,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
             cb.pack(anchor="w", padx=8, pady=2)
             self.randomizer_widgets.append(cb)
 
-        ttk.Label(filters, text="Allowed ranks:").pack(anchor="w", padx=8, pady=(8, 2))
+        ttk.Label(filters, text='Rangs autorisés :').pack(anchor="w", padx=8, pady=(8, 2))
         rank_row = ttk.Frame(filters)
         rank_row.pack(anchor="w", padx=18, pady=2)
         self.randomizer_widgets.append(rank_row)
@@ -513,27 +508,27 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
             cb.pack(side="left")
             self.randomizer_widgets.append(cb)
 
-        ttk.Label(filters, text="Allowed families:").pack(anchor="w", padx=8, pady=(8, 2))
+        ttk.Label(filters, text='Familles autorisées :').pack(anchor="w", padx=8, pady=(8, 2))
         family_row = ttk.Frame(filters)
         family_row.pack(anchor="w", padx=18, pady=2)
         self.randomizer_widgets.append(family_row)
-        for family in ("Slime", "Dragon", "Nature", "Beast", "Material", "Demon", "Zombie", "???"):
+        for family in ('Slime', 'Dragon', 'Nature', 'Beast', 'Material', 'Demon', 'Zombie', "???"):
             cb = ttk.Checkbutton(family_row, text=family, variable=self.randomizer_family_vars[family])
             cb.pack(side="left")
             self.randomizer_widgets.append(cb)
 
-        ttk.Label(filters, text="Allowed sizes:").pack(anchor="w", padx=8, pady=(8, 2))
+        ttk.Label(filters, text='Tailles autorisées :').pack(anchor="w", padx=8, pady=(8, 2))
         size_row = ttk.Frame(filters)
         size_row.pack(anchor="w", padx=18, pady=2)
         self.randomizer_widgets.append(size_row)
-        for size, label in [("1", "1-slot"), ("2", "2-slot"), ("3", "3-slot")]:
+        for size, label in [("1", '1 empl.'), ("2", '2 empl.'), ("3", '3 empl.')]:
             cb = ttk.Checkbutton(size_row, text=label, variable=self.randomizer_size_vars[size])
             cb.pack(side="left")
             self.randomizer_widgets.append(cb)
 
         self.toggle_randomizer_controls()
 
-        self.run_btn = ttk.Button(frm, text="Patch ROM", command=self.start_patch)
+        self.run_btn = ttk.Button(frm, text='Patcher la ROM', command=self.start_patch)
         self.run_btn.grid(row=4, column=0, columnspan=3, pady=10)
 
         self.progress = ttk.Progressbar(frm, mode="indeterminate")
@@ -541,7 +536,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
 
         ttk.Checkbutton(
             frm,
-            text="Show command log",
+            text='Afficher le journal',
             variable=self.show_log_var,
             command=self.toggle_log,
         ).grid(row=6, column=0, sticky="w", padx=10, pady=6)
@@ -558,7 +553,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
 
         release_link = ttk.Label(
             link_row,
-            text="Check for the Latest Release",
+            text='Vérifier la dernière version',
             cursor="hand2",
             foreground="blue",
             font=(tkfont.nametofont("TkDefaultFont").cget("family"), tkfont.nametofont("TkDefaultFont").cget("size"), "bold"),
@@ -573,7 +568,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
 
         info_link = ttk.Label(
             link_row,
-            text="View Information Page",
+            text="Voir la page d'informations",
             cursor="hand2",
             foreground="blue",
             font=(tkfont.nametofont("TkDefaultFont").cget("family"), tkfont.nametofont("TkDefaultFont").cget("size"), "bold"),
@@ -625,25 +620,25 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         path = self.clean_dropped_path(event.data)
         if path:
             self.rom_var.set(path)
-            self.out_var.set(str(Path(path).with_name(f"DQMJ2P_Eng_Patched_v{PATCHER_VERSION}.nds")))
+            self.out_var.set(str(Path(path).with_name(f"DQMJ2P_Fr_Patched_v{PATCHER_VERSION}.nds")))
             self.update_randomised_output_name()
 
 
     def browse_rom(self):
         path = filedialog.askopenfilename(
-            title="Select clean DQMJ2P ROM",
-            filetypes=[("Nintendo DS ROM", "*.nds"), ("All files", "*.*")]
+            title="Sélectionner la ROM DQMJ2P d'origine",
+            filetypes=[('ROM Nintendo DS', '*.nds'), ('Tous les fichiers', "*.*")]
         )
         if path:
             self.rom_var.set(path)
-            self.out_var.set(str(Path(path).with_name(f"DQMJ2P_Eng_Patched_v{PATCHER_VERSION}.nds")))
+            self.out_var.set(str(Path(path).with_name(f"DQMJ2P_Fr_Patched_v{PATCHER_VERSION}.nds")))
             self.update_randomised_output_name()
 
     def browse_output(self):
         path = filedialog.asksaveasfilename(
-            title="Save patched ROM as",
-            defaultextension=".nds",
-            filetypes=[("Nintendo DS ROM", "*.nds"), ("All files", "*.*")]
+            title='Enregistrer la ROM patchée sous',
+            defaultextension='.nds',
+            filetypes=[('ROM Nintendo DS', '*.nds'), ('Tous les fichiers', "*.*")]
         )
         if path:
             self.out_var.set(path)
@@ -660,8 +655,8 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
             return
 
         out_path = Path(out)
-        plain = f"DQMJ2P_Eng_Patched_v{PATCHER_VERSION}.nds"
-        rand = f"DQMJ2P_Eng_Patched_Randomised_v{PATCHER_VERSION}.nds"
+        plain = f"DQMJ2P_Fr_Patched_v{PATCHER_VERSION}.nds"
+        rand = f"DQMJ2P_Fr_Patched_Randomised_v{PATCHER_VERSION}.nds"
 
         if self.randomizer_enabled_var.get():
             if out_path.name == plain:
@@ -675,19 +670,19 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         out = self.out_var.get().strip()
 
         if not rom:
-            messagebox.showerror("Missing ROM", "Select a clean .nds ROM first.")
+            messagebox.showerror('ROM manquante', "Sélectionnez d'abord une ROM .nds d'origine.")
             return
         if not Path(rom).is_file():
-            messagebox.showerror("ROM not found", rom)
+            messagebox.showerror('ROM introuvable', rom)
             return
         if not out:
-            messagebox.showerror("Missing output", "Choose an output .nds path.")
+            messagebox.showerror('Sortie manquante', 'Choisissez un chemin de sortie .nds.')
             return
 
         if self.randomizer_enabled_var.get():
             out_path = Path(out)
-            default_plain = f"DQMJ2P_Eng_Patched_v{PATCHER_VERSION}.nds"
-            default_rand = f"DQMJ2P_Eng_Patched_Randomised_v{PATCHER_VERSION}.nds"
+            default_plain = f"DQMJ2P_Fr_Patched_v{PATCHER_VERSION}.nds"
+            default_rand = f"DQMJ2P_Fr_Patched_Randomised_v{PATCHER_VERSION}.nds"
             if out_path.name == default_plain:
                 out_path = out_path.with_name(default_rand)
                 out = str(out_path)
@@ -716,7 +711,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
             try:
                 int(seed)
             except ValueError:
-                messagebox.showerror("Invalid seed", "Randomizer seed must be a whole number.")
+                messagebox.showerror('Graine invalide', 'La graine du randomiseur doit être un nombre entier.')
                 return
 
             args.extend(["--randomizer-seed", seed])
@@ -729,13 +724,13 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
                 size_excludes = [size for size, var in self.randomizer_size_vars.items() if not var.get()]
 
                 if len(rank_excludes) == len(self.randomizer_rank_vars):
-                    messagebox.showerror("Invalid filters", "At least one monster rank must be allowed.")
+                    messagebox.showerror('Filtres invalides', 'Au moins un rang de monstre doit être autorisé.')
                     return
                 if len(family_excludes) == len(self.randomizer_family_vars):
-                    messagebox.showerror("Invalid filters", "At least one monster family must be allowed.")
+                    messagebox.showerror('Filtres invalides', 'Au moins une famille de monstres doit être autorisée.')
                     return
                 if len(size_excludes) == len(self.randomizer_size_vars):
-                    messagebox.showerror("Invalid filters", "At least one monster size must be allowed.")
+                    messagebox.showerror('Filtres invalides', 'Au moins une taille de monstre doit être autorisée.')
                     return
 
                 if rank_excludes:
@@ -764,10 +759,10 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
                 try:
                     variance_i = int(variance)
                 except ValueError:
-                    messagebox.showerror("Invalid variance", "Level Up XP variance must be a whole number.")
+                    messagebox.showerror('Variance invalide', "La variance d'exp. de niveau doit être un nombre entier.")
                     return
                 if variance_i < 100 or variance_i > 300:
-                    messagebox.showerror("Invalid variance", "Level Up XP variance must be between 100 and 300.")
+                    messagebox.showerror('Variance invalide', "La variance d'exp. de niveau doit être comprise entre 100 et 300.")
                     return
 
                 args.extend(["--randomizer-level-up", level_up_mode])
@@ -780,7 +775,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
                 args.append("--randomizer-generic-synthesis")
 
         self.log_text.delete("1.0", "end")
-        self.append_log("> gui_backend " + " ".join(args) + "\n\n")
+        self.append_log('> gui_backend ' + " ".join(args) + "\n\n")
 
         self.run_btn.config(state="disabled")
         self.progress.start(10)
@@ -802,20 +797,20 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
             code = 1
             self.log_queue.put(f"ERROR: {e}\n")
 
-        self.log_queue.put(("__DONE__", code))
+        self.log_queue.put(('__DONE__', code))
 
     def drain_log_queue(self):
         try:
             while True:
                 item = self.log_queue.get_nowait()
-                if isinstance(item, tuple) and item[0] == "__DONE__":
+                if isinstance(item, tuple) and item[0] == '__DONE__':
                     code = item[1]
                     self.progress.stop()
                     self.run_btn.config(state="normal")
                     if code == 0:
-                        messagebox.showinfo("Done", "Patched ROM created successfully.")
+                        messagebox.showinfo('Terminé', 'La ROM patchée a été créée avec succès.')
                     else:
-                        messagebox.showerror("Failed", f"Patcher failed with exit code {code}.")
+                        messagebox.showerror('Échec', f"Le patcheur a échoué (code de sortie {code}).")
                 else:
                     self.append_log(item)
         except queue.Empty:

@@ -18,7 +18,7 @@
 Double l'esquive des{315}attaques ennemies.
 Réduit à 1/3 les dégâts{315}subis des ennemis.
 Permet d'utiliser la tension.
-Agit deux fois de suite{315}sans ordre précis donné.
+Agit deux fois de suite sans ordre précis donné.
 Double les chances de{315}coup critique.
 Inflige 1 dégât de plus aux{315}ennemis au corps de métal.
 Annule Double esquive{315}chez l'ennemi.
@@ -28,8 +28,8 @@ Peut contre-attaquer quand{315}il est attaqué.
 Peut empoisonner l'ennemi{315}qui l'attaque.
 S'il est attaqué, le monstre peut{315}paralyser les ennemis.
 La fuite réussit toujours{315}au combat.
-Récupère un peu de PV à{315}chaque action au combat.
-Récupère un peu de PM à{315}chaque action au combat.
+Récupère un peu de PV à chaque action au combat.
+Récupère un peu de PM à chaque action au combat.
 Améliore les soins et{315}baisse le coût en PM.
 Renforce la magie Flamme et{315}baisse le coût en PM.
 Renforce la magie Bang et{315}baisse le coût en PM.
@@ -42,8 +42,8 @@ Double les attaques{315}préventives.
 Réduit le coût en PM à 3/4.
 Réduit le coût en PM à 1/2.
 Permet d'équiper tout{315}type d'arme.
-Augmente les dégâts des{315}attaques et talents.
-Frappe tous les ennemis et{315}accroît les dégâts des talents.
+Augmente les dégâts des{315}attaques et aptitudes.
+Frappe tous les ennemis et{315}accroît les dégâts des aptitudes.
 Peut lancer plusieurs{315}attaques d'affilée.
 Inflige de gros dégâts aux{315}monstres géants.
 Inflige de lourds dégâts{315}aux monstres de taille normale.
@@ -90,7 +90,7 @@ Sa présence imposante peut{315}figer les ennemis en{315}début de combat.
 Peut intimider les ennemis et les pétrifier{315}au début d'un combat.
 Peut parfois devenir trop{315}timide et refuser d'agir.
 Peut parfois désobéir aux{315}ordres et ne pas agir.
-Sans ordre précis, agit{315}une à deux fois de suite.
+Sans ordre précis, agit une à deux fois de suite.
 Sans ordre précis, agit{315}une à trois fois de suite.
 Peut remplir bien plus la{315}jauge de dressage à l'attaque.
 Les PV max peuvent varier{315}au combat.
@@ -110,26 +110,26 @@ Réduit la résistance ennemie à la{315}magie de type Tornade.{315}Sans effet s
 Réduit la résistance ennemie à la{315}magie de type Glace.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Foudre.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Élec.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie à la {315}Raptitude.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie à la {315}Lame-en-peine.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie au {315}Souffle de feu.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie au {315}Souffle glacial.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie à la{315}Raptitude.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie à la{315}Lame-en-peine.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie au{315}Souffle de feu.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie au{315}Souffle glacial.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Kill.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Illusion.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie au {315}Poison.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie aux {315}sorts d'Aspirmagie.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie au{315}Poison.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie aux{315}sorts d'Aspirmagie.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Antimagie.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à l'{315}Hygiaphone.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à l'{315}Antidanse.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie à la {315}Confusion.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie à la{315}Confusion.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à l'{315}Inaction.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie à la {315}Paralysie.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie au {315}Sommeil.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie à la{315}Paralysie.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie au{315}Sommeil.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Affaiblo.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Altération.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Décéléro.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Simplet.{315}Sans effet sur les ennemis{315}qui y résistent.
-Réduit la résistance ennemie à la {315}Faille magique.{315}Sans effet sur les ennemis{315}qui y résistent.
+Réduit la résistance ennemie à la{315}Faille magique.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Crame.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit la résistance ennemie à la{315}magie de type Lest.{315}Sans effet sur les ennemis{315}qui y résistent.
 Réduit toutes les résistances{315}de l'ennemi.
@@ -223,10 +223,10 @@ Résiste mieux aux sorts{315}de type Foudre
 Résiste mieux aux sorts{315}de type Élec
 Résiste mieux à la Raptitude
 Résiste mieux aux sorts{315}de type Crame
-Résiste mieux à la{315}Lame-en-peine
+Résiste mieux à la Lame-en-peine
 Résiste mieux aux sorts{315}de type Lest
-Résiste mieux au{315}Souffle de feu
-Résiste mieux au{315}Souffle glacial
+Résiste mieux au Souffle de feu
+Résiste mieux au Souffle glacial
 Résiste mieux aux sorts{315}de type Kill
 Résiste mieux aux sorts{315}de type Illusion
 Résiste mieux au Poison

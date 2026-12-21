@@ -269,7 +269,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42f00000
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Je vois...{BREAK}Je poursuivais ce misérable...{PAGE}"
+SAY "{VOICE=07}Je vois...{BREAK}Je poursuivais ce misérable..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
@@ -330,23 +330,23 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}...Ma mission était de gagner les terres{BREAK}infestées de démons et de les sceller.{PAGE}"
+SAY "{VOICE=07}Ma mission était de rejoindre les terres{BREAK}infestées de démons et de les sceller."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Pour l'accomplir, j'ai affronté là-bas{BREAK}d'innombrables démons, sans relâche.{PAGE}"
+SAY "{VOICE=07}Pour l'accomplir, j'ai affronté là-bas{BREAK}d'innombrables démons, sans relâche."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Mais alors que je croyais enfin{BREAK}toucher au but...{PAGE}"
+SAY "{VOICE=07}Mais alors que je croyais enfin{BREAK}toucher au but..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Un seul être échappa au sceau{BREAK}et s'élança vers le monde extérieur.{PAGE}"
+SAY "{VOICE=07}Un seul être échappa au sceau{BREAK}et s'élança vers le monde extérieur."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Son nom est Seigneur Hyurde.{PAGE}"
+SAY "{VOICE=07}Son nom est Seigneur Hyurde."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41a00000
 STORE 0x18 0x1 0x0 0x0 0x40c00000
@@ -408,11 +408,11 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}J'ai suivi la trace du Seigneur Hyurde{BREAK}jusqu'en ces lieux. Mais...{PAGE}"
+SAY "{VOICE=07}J'ai suivi la trace du Seigneur Hyurde{BREAK}jusqu'en ces lieux. Mais..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}N'ayant pu briser la barrière qu'il a{BREAK}dressée, mes forces m'ont abandonné.{PAGE}"
+SAY "{VOICE=07}N'ayant pu briser la barrière qu'il a{BREAK}dressée, mes forces m'ont abandonné."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40800000
@@ -430,7 +430,7 @@ STORE 0x18 0x1 0x0 0x2 0x42480000
 SYS_14 0x8 
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Incarnus"
-SAY "{VOICE=07}...Toi...tes yeux...{BREAK} Je les ai déjà vu auparavant...{PAGE}"
+SAY "{VOICE=07}...Toi...tes yeux...{BREAK}Je les ai déjà vu auparavant..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40c00000
@@ -450,11 +450,11 @@ STORE 0x18 0x1 0x0 0x2 0x424c0000
 SYS_14 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}J'ai connu jadis un être au même regard.{PAGE}"
+SAY "{VOICE=07}J'ai connu jadis un être au même regard."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
-SAY "{VOICE=07}Toi aussi, tu es dresseur de monstres, non？{BREAK}Prête-moi ta force, je t'en conjure."
+SAY "{VOICE=07}Toi aussi, tu es dresseur de monstres, non？{WAIT}{CLEAR}Prête-moi ta force, je t'en conjure."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -511,7 +511,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Oui. Fort du pouvoir du Soma,{BREAK}je devrais pouvoir briser sa barrière.{PAGE}"
+SAY "{VOICE=07}Oui. Fort du pouvoir du Soma,{BREAK}je devrais pouvoir briser sa barrière."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Incarnus"
@@ -539,11 +539,11 @@ WAIT 0x10 0x2 0x42200000
 STORE 0x18 0x0 0x40000000 0x2 0x3f800000
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Dis！ \"Dresseur de monstres\",{BREAK}je n'avais jamais entendu ce mot-là...{PAGE}"
+SAY "{VOICE=08}Dis！ \"Dresseur de monstres\",{BREAK}je n'avais jamais entendu ce mot-là..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"
-SAY "{VOICE=08}Mais être celui sur qui l'Incarnus compte,{BREAK}c'est énorme, {NAME}！？{PAGE}"
+SAY "{VOICE=08}Mais être celui sur qui l'Incarnus compte,{BREAK}c'est énorme, {NAME}！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"

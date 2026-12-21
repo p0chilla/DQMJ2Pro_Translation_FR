@@ -86,11 +86,11 @@ STORE 0x18 0x1 0x40000000 0x2 0x41f00000
 SYS_02 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{VOICE=07}... Je suis Lionyx, le Divin Guerrier.{PAGE}"
+SAY "{VOICE=07}... Je suis Lionyx, le Divin Guerrier."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}C'est ta puissance qui m'a ramené à la vie. Une puissance pure et authentique.{PAGE}{WAIT}{CLEAR}Tu as toute ma gratitude."
+SAY "{VOICE=07}C'est ta puissance qui m'a ramené à la vie. Une puissance pure et authentique.{WAIT}{CLEAR}Tu as toute ma gratitude."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -121,7 +121,7 @@ SYS_3C 0x8
 WAIT 0x10 0x2 0x42700000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}(gloups) Regardez！ Cette aura aveuglante！ Ça ne peut être que...{PAGE}"
+SAY "{VOICE=03}(gloups) Regardez！ Cette aura aveuglante！Ça ne peut être que..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40000000
@@ -182,7 +182,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}... Mynos！ Ça fait bien longtemps.{PAGE}{WAIT}{CLEAR}J'espère que vous me pardonnerez... mes derniers agissements."
+SAY "{VOICE=07}... Mynos！ Ça fait bien longtemps.{WAIT}{CLEAR}J'espère que vous me pardonnerez... mes derniers agissements."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -194,21 +194,21 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Ô Être suprême, est-ce possible？ Ce sanguini vache peut-il vraiment être...?"
+SAY "{VOICE=03}Ô Être suprême, est-ce possible？ Ce sanguini vache peut-il vraiment être...？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}C'est exact. Cette frêle créature était l'incarnation de mon véritable cœur...{PAGE}"
+SAY "{VOICE=07}C'est exact. Cette frêle créature était l'incarnation de mon véritable cœur..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Quand le démon a plongé mon âme dans les ténèbres...{PAGE}{WAIT}{CLEAR}... j'ai réussi à séparer mon cœur de mon corps corrompu.{PAGE}"
+SAY "{VOICE=07}Quand le démon a plongé mon âme dans les ténèbres...{WAIT}{CLEAR}... j'ai réussi à séparer mon cœur de mon corps corrompu."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Mon cœur s'est réveillé sur une terre lointaine...{PAGE}{WAIT}{CLEAR}Il n'était pas conscient d'avoir autrefois appartenu à un dieu...{PAGE}"
+SAY "{VOICE=07}Mon cœur s'est réveillé sur une terre lointaine...{WAIT}{CLEAR}Il n'était pas conscient d'avoir autrefois appartenu à un dieu..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -231,7 +231,7 @@ SYS_03 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Combien de temps il a passé sous cette forme...{PAGE}{WAIT}{CLEAR}... combien de dresseurs il a connus... je n'en sais rien.{PAGE}"
+SAY "{VOICE=07}Combien de temps il a passé sous cette forme...{WAIT}{CLEAR}... combien de dresseurs il a connus... je n'en sais rien."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x3f800000
@@ -252,7 +252,7 @@ SYS_02 0x8
 SYS_03 0x8 
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Pendant tout ce temps, mon cœur a cherché son corps...{PAGE}{WAIT}{CLEAR}... sentant qu'il n'était qu'une partie d'un tout.{PAGE}"
+SAY "{VOICE=07}Pendant tout ce temps, mon cœur a cherché son corps...{WAIT}{CLEAR}... sentant qu'il n'était qu'une partie d'un tout."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -289,15 +289,15 @@ SYS_02 0x8
 SYS_03 0x8 
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Jusqu'au jour fatidique où votre vaisseau a survolé cette île.{PAGE}"
+SAY "{VOICE=07}Jusqu'au jour fatidique où votre vaisseau a survolé cette île."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Mon corps perverti et mon cœur d'origine se sont appelés mutuellement.{PAGE}"
+SAY "{VOICE=07}Mon corps perverti et mon cœur d'origine se sont appelés mutuellement."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}C'est pourquoi votre vaisseau s'est écrasé. J'en suis navré.{PAGE}"
+SAY "{VOICE=07}C'est pourquoi votre vaisseau s'est écrasé. J'en suis navré."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -314,15 +314,15 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Ce vaisseau vous emmenait au Championnat des Dresseurs des humains.{PAGE}"
+SAY "{VOICE=07}Ce vaisseau vous emmenait au Championnat des Dresseurs des humains."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Alors j'aimerais vous aider à rejoindre votre destination initiale.{PAGE}{WAIT}{CLEAR}Voyez ça comme une manière d'expier mes péchés.{PAGE}"
+SAY "{VOICE=07}Alors j'aimerais vous aider à rejoindre votre destination initiale.{WAIT}{CLEAR}Voyez ça comme une manière d'expier mes péchés."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Je vais vous envoyer quelqu'un que vous attendrez au vaisseau.{PAGE}"
+SAY "{VOICE=07}Je vais vous envoyer quelqu'un que vous attendrez au vaisseau."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -338,15 +338,15 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Tu es un dresseur modèle. Tu possèdes à la fois une véritable force...{PAGE}{WAIT}{CLEAR}... et un cœur pur.{PAGE}"
+SAY "{VOICE=07}Tu es un dresseur d'exception. Tu possèdes à la fois une véritable force...{WAIT}{CLEAR}... et un cœur pur."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Il arrivera sans aucun doute un moment où je te prêterai ma puissance.{PAGE}"
+SAY "{VOICE=07}Il arrivera sans aucun doute un moment où je te prêterai ma puissance."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}En attendant, je te dis adieu. J'attends avec impatience le jour où je te reverrai."
+SAY "{VOICE=07}En attendant, je te dis adieu.{WAIT}{CLEAR}J'attends avec impatience le jour où je te reverrai."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -427,19 +427,19 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42c20000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}... {E321}{NAME}, vous avez ramené notre dieu à la vie.{PAGE}{WAIT}{CLEAR}Nous vous en serons éternellement reconnaissants.{PAGE}"
+SAY "{VOICE=03}... {E321}{NAME}, vous avez ramené notre dieu à la vie.{WAIT}{CLEAR}Nous vous en serons éternellement reconnaissants."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Vous allez sans aucun doute entrer dans la légende, vous aussi.{PAGE}"
+SAY "{VOICE=03}Vous allez sans aucun doute entrer dans la légende, vous aussi."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41a00000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Ah, quelle épopée. Maintenant, nous allons enfin pouvoir reposer en paix.{PAGE}"
+SAY "{VOICE=03}Ah, quelle épopée. Maintenant, nous allons enfin pouvoir reposer en paix."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Remerciez Mister Taupe et compagnie pour tous leurs... hum... efforts funky.{PAGE}"
+SAY "{VOICE=03}Remerciez Mister Taupe et compagnie pour tous leurs... hum... efforts funky."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -462,7 +462,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}... Adieu, jeune {NAME}...{PAGE}{WAIT}{CLEAR}Merci pour tout ce que vous avez fait..."
+SAY "{VOICE=03}... Adieu, jeune {NAME}...{WAIT}{CLEAR}Merci pour tout ce que vous avez fait..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

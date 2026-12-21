@@ -49,7 +49,7 @@ STORE 0x18 0x0 0x40e00000 0x1 0x0
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je te tire mon chapeau, marin d'eau douce. Mais gare à toi la prochaine fois！{PAGE}"
+SAY "{VOICE=07}Je te tire mon chapeau, marin d'eau douce. Mais gare à toi la prochaine fois！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
@@ -99,7 +99,7 @@ STORE 0x18 0x0 0x40e00000 0x1 0x0
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Raaah！ Quelle misérable tragédie... me faire battre par un marin d'eau douce！{PAGE}"
+SAY "{VOICE=07}Raaah！ Quelle misérable tragédie... me faire battre par un marin d'eau douce！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
@@ -149,15 +149,15 @@ STORE 0x18 0x0 0x40e00000 0x1 0x0
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Battu par un misérable moussaillon！ C'en est trop pour mon orgueil de pirate.{PAGE}"
+SAY "{VOICE=07}Battu par un misérable moussaillon！ C'en est trop pour mon orgueil de pirate."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je refuse cette défaite. Le capitaine Crow ne s'incline devant personne.{PAGE}"
+SAY "{VOICE=07}Je refuse cette défaite. Le capitaine Crow ne s'incline devant personne."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Tu me le paieras, {NAME}！{BREAK}Je t'enverrai par le fond... de la montagne！"
+SAY "{VOICE=07}Tu me le paieras, {NAME}！{WAIT}{CLEAR}Je t'enverrai par le fond... YARRR！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -203,15 +203,15 @@ STORE 0x18 0x0 0x40e00000 0x1 0x0
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Raaah！!! C'est impossible！ Le puissant Lord Lionel a été vaincu！{PAGE}"
+SAY "{VOICE=07}Raaah！！！ C'est impossible！ Le puissant Lord Lionel a été vaincu！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Après tant de jours au pain et à l'eau à mes frais, voilà comment il me remercie！?{PAGE}"
+SAY "{VOICE=07}Après tant de jours au pain et à l'eau à mes frais, voilà comment il me remercie！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Je l'enverrai sur la planche pour ça！ Bon, je bats en retraite！{PAGE}{WAIT}{CLEAR}Mais sache que je me vengerai！"
+SAY "{VOICE=07}Je l'enverrai sur la planche pour ça！ Bon, je bats en retraite！{WAIT}{CLEAR}Mais sache que je me vengerai！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -257,15 +257,15 @@ STORE 0x18 0x0 0x40e00000 0x1 0x0
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Raaah！ Je commence à m'habituer au goût amer de la défaite...{PAGE}"
+SAY "{VOICE=07}Raaah！ Je commence à m'habituer au goût amer de la défaite..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Pourquoi empêches-tu le capitaine Crow de commencer une nouvelle vie？{PAGE}"
+SAY "{VOICE=07}Pourquoi empêches-tu le capitaine Crow de commencer une nouvelle vie？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"
-SAY "{VOICE=07}Raaah！!! Il n'y a plus qu'une seule solution！{PAGE}"
+SAY "{VOICE=07}Raaah！！！ Il n'y a plus qu'une seule solution！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Crow"

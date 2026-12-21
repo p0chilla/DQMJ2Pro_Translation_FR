@@ -264,11 +264,11 @@ SYS_43 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Oui. L'Incarnus est un monstre sacré{BREAK}investi d'une noble mission...{PAGE}"
+SAY "{VOICE=03}Oui. L'Incarnus est un monstre sacré{BREAK}investi d'une noble mission..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Pour ce faire, il parcourt sans fin{BREAK}le monde des ténèbres où vit le mal.{PAGE}"
+SAY "{VOICE=03}Pour ce faire, il parcourt sans fin{BREAK}le monde des ténèbres où vit le mal."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
@@ -296,11 +296,11 @@ SYS_43 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Oui. L'Incarnus et l'hôte indésirable...{BREAK}Leur venue ici n'a rien d'un hasard.{PAGE}"
+SAY "{VOICE=03}Oui. L'Incarnus et l'hôte indésirable...{BREAK}Leur venue ici n'a rien d'un hasard."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Aidons-le à se rétablir{BREAK}puis posons-lui les questions.{PAGE}"
+SAY "{VOICE=03}Aidons-le à se rétablir{BREAK}puis posons-lui les questions."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
@@ -312,7 +312,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41700000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x41700000
 SETNAME "Ancien"
-SAY "{VOICE=03}Bien！ Pour soigner ses blessures,{BREAK}nous allons préparer un Soma du phénix！{PAGE}"
+SAY "{VOICE=03}Bien！ Pour soigner ses blessures,{BREAK}nous allons préparer un Soma du phénix！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SPAWN 0x10 L_1f78
@@ -340,19 +340,19 @@ WAIT 0x10 0x2 0x40a00000
 STORE 0x18 0x0 0x40c00000 0x2 0x3f800000
 WAIT 0x10 0x2 0x41700000
 SETNAME "Ancien"
-SAY "{VOICE=03}Je suis navré, {NAME}, mais j'aurai{BREAK}besoin de votre aide pour cela.{PAGE}"
+SAY "{VOICE=03}Je suis navré, {NAME}, mais j'aurai{BREAK}besoin de votre aide pour cela."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Les ingrédients du Soma du phénix{BREAK}sont tous fort difficiles à trouver.{PAGE}"
+SAY "{VOICE=03}Les ingrédients du Soma du phénix{BREAK}sont tous fort difficiles à trouver."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}J'aimerais que vous vous chargiez{BREAK}de me les rapporter.{PAGE}"
+SAY "{VOICE=03}J'aimerais que vous vous chargiez{BREAK}de me les rapporter."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"
-SAY "{VOICE=03}Je vous expliquerai tout en détail{BREAK}plus tard, alors revenez me parler.{PAGE}"
+SAY "{VOICE=03}Je vous expliquerai tout en détail{BREAK}plus tard, alors revenez me parler."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Ancien"

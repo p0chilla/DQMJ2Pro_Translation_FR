@@ -7,11 +7,11 @@ Augmente la tension et la puissance.
 
 
 Énormes dégâts tranchants{315}magiques à tous.
-Deux tornades: dégâts colossaux à tous.
-Tranchage: Démons,{315}Morts-vivants, Matière, ???
-Tranchage: Gluants,{315}Dragons, Nature, Bêtes.
+Deux tornades： dégâts colossaux à tous.
+Tranchage： Démons,{315}Morts-vivants, Matière, ???
+Tranchage： Gluants,{315}Dragons, Nature, Bêtes.
 Souffle Feu et Glace massif{315}à tous
-Rochers: dégâts massifs à tous.
+Rochers： dégâts massifs à tous.
 PM de tous pour dégâts Foudre.
 
 Roussit 1 ennemi, boule de feu.
@@ -176,27 +176,27 @@ Cri qui paralyse les ennemis.
 Bloque la danse des ennemis.
 Bloque le souffle d'un ennemi.
 Renvoie le prochain souffle subi.
-Brouillard: bloque une attaque.
+Brouillard： bloque une attaque.
 Absorbe le souffle et le renvoie.
 Rend environ 400 PV au lanceur.
 50% pour ranimer le groupe.
 Soigne tout le groupe au tour suivant.
 Prive un ennemi de coups critiques.
 Régénère les PV un moment.
-Attaque éclair: frappe toujours en premier.
+Attaque éclair： frappe toujours en premier.
 Contre les attaques de type tranchage.
 Contre les aptitudes physiques ennemies.
 Renvoie les sorts ennemis.
 Renvoie les souffles ennemis.
 Renvoie les danses ennemies.
-PM du groupe:{315}gros dégâts à tous.
+PM du groupe：{315}gros dégâts à tous.
 Interdit la Brèche aux ennemis.
 Transfère sa tension à un allié.
-En dernier: lourds dégâts tranchants.
+En dernier： lourds dégâts tranchants.
 Le lanceur meurt et emporte 1 ennemi.
-Tranche les points faibles: Tornade.
-Tranche les points faibles: Glace.
-Tranche les points faibles: Foudre.
+Tranche les points faibles： Tornade.
+Tranche les points faibles： Glace.
+Tranche les points faibles： Foudre.
 4 à 12 coups tranchants aléatoires.
 
 Danse qui frappe une cible au hasard.
@@ -228,12 +228,12 @@ Les moins agiles agissent en 1er.
 Bloque les tactiques ennemies.
 Scelle les taillades ennemies.
 Scelle les aptitudes physiques ennemies.
-Danse: 3 à 7 coups.
+Danse： 3 à 7 coups.
 Soigner PV/PM cause des dégâts.
-Feu: roussit les ennemis.
-Feu: brûle les ennemis.
-Feu: calcine tous les ennemis.
-Brasier: incinère tous les ennemis.
+Feu： roussit les ennemis.
+Feu： brûle les ennemis.
+Feu： calcine tous les ennemis.
+Brasier： incinère tous les ennemis.
 Frappe sacrée sur les ennemis.
 Blesse; rend la moitié en PV.
 Dégâts accrus aux Gluants.
@@ -250,7 +250,7 @@ Ampute les PM d'un ennemi.
 Vortex taille 1 ennemi.
 Vortex taille les ennemis.
 Vortex hache les ennemis.
-Lie les tours: attaques d'affilée.
+Lie les tours： attaques d'affilée.
 Retire 1/4 PV d'un ennemi.
 Retire 1/6 des PV ennemis.
 Dégâts féroces à 1 ennemi.

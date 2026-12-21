@@ -732,19 +732,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_26d8
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2770
 L_26d8:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2730
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2770
 L_2730:
 JMP_REL L_2738
 L_2738:
 JMP_ABS 0xc L_2744
 L_2744:
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2770
 L_2770:
 WAIT 0x10 0x2 0x42340000
@@ -831,19 +831,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_2d58
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2df0
 L_2d58:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2db0
-SAY "{COLOR=2}{NAME} obtient le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2df0
 L_2db0:
 JMP_REL L_2db8
 L_2db8:
 JMP_ABS 0xc L_2dc4
 L_2dc4:
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2df0
 L_2df0:
 WAIT 0x10 0x2 0x42340000
@@ -1215,7 +1215,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f19999a
 SYS_54 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}Toute l'équipe est guérie."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1226,7 +1226,7 @@ L_44b0:
 JMP_ABS 0xc L_44bc
 L_44bc:
 SYS_42 0x8 
-SAY "{COLOR=2}Le minerai mystère est en fait un monstre qui en avait pris l'apparence！"
+SAY "{COLOR=2}Pas de réaction.{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1337,10 +1337,10 @@ STORE 0x18 0x0 0x426c0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x426c0000 0x2 0x0
 JMP_IFNOT 0xc L_4c7c
 SYS_42 0x8 
-SAY "{COLOR=2}Le sac est en fait un monstre déguisé！"
+SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Toute l'équipe est guérie."
+SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1370,13 +1370,13 @@ SYS_A4 0x8
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41400000
 JMP_IFNOT 0xc L_4fb4
 SYS_42 0x8 
-SAY "{COLOR=2}Pas de réaction.{PAGE}{WAIT}{CLEAR}{E321}{NAME} ne peut pas utiliser ceci... pour l'instant."
+SAY "{COLOR=2}{NAME} apprend le sort Téléportation！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{PAGE}{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses.{PAGE}"
+SAY "{COLOR=2}Ce sort permet à {NAME} de se téléporter dans les régions déjà visitées！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
+SAY "{COLOR=2}{NAME} peut l'utiliser presque partout, même dans les cavernes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1393,7 +1393,7 @@ L_4fb4:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41700000
 JMP_IFNOT 0xc L_50ec
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} apprend l'aptitude Invisibilité！"
+SAY "{COLOR=2}{NAME} apprend l'aptitude Invisibilité！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
 SAY "{COLOR=2}Cette aptitude permet de passer près des ennemis sans se faire repérer."
@@ -1410,10 +1410,10 @@ L_50ec:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x40c00000
 JMP_IFNOT 0xc L_52a0
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} peut désormais utiliser le sort Soigner tous！"
+SAY "{COLOR=2}{NAME} peut désormais utiliser le sort Soigner tous！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Ce sort de guérison lui permet de restaurer tous les PV de son équipe！"
+SAY "{COLOR=2}Cette aptitude lui permet de restaurer tous les PV de son équipe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1433,10 +1433,10 @@ L_52a0:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41600000
 JMP_IFNOT 0xc L_53dc
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} apprend l'aptitude Détectrésor！"
+SAY "{COLOR=2}{NAME} apprend l'aptitude Détectrésor！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés alentour."
+SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés aux alentours."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1450,13 +1450,13 @@ L_53dc:
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41500000
 JMP_IFNOT 0xc L_5618
 SYS_42 0x8 
-SAY "{COLOR=2}{E321}{NAME} apprend l'aptitude Téléportaïaut！"
+SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportaïaut！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！{PAGE}"
+SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne.{PAGE}"
+SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Si vous apercevez un téléportail,{BREAK}examinez-le donc sans attendre."
@@ -1480,10 +1480,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} obtient le Monstrequinque！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe.{PAGE}"
+SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Contient trois doses.{PAGE}{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
+SAY "{COLOR=2}Contient trois doses.{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1511,7 +1511,7 @@ L_58a4:
 JMP_ABS 0xc L_58b0
 L_58b0:
 SYS_42 0x8 
-SAY "debug message MENU ERRORE{PAGE}6"
+SAY "debug message MENU ERRORE"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4796,7 +4796,7 @@ JMP_IFNOT 0xc L_12b0c
 CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x40800000
 JMP_IFNOT 0xc L_12a60
 SYS_42 0x8 
-SAY "{VOICE=07}Mmm... Vous n'êtes pas du coin, hein？{PAGE}"
+SAY "{VOICE=07}Mmm... Vous n'êtes pas du coin, hein？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Oooh, peut-être que vous voulez dresser le monstre qui est passé par ici！"
@@ -4841,7 +4841,7 @@ CMP_LT 0x18 0x0 0x42ce0000 0x2 0x40000000
 JMP_IFNOT 0xc L_12d4c
 L_12c70:
 SYS_42 0x8 
-SAY "{VOICE=07}Il faudrait faire plus ample connaissance si vous comptez revenir souvent.{PAGE}"
+SAY "{VOICE=07}Il faudrait faire plus ample connaissance si vous comptez revenir souvent."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}À chaque fois, vous avez l'air plus fort. Les glumains progressent vite."
@@ -4855,7 +4855,7 @@ L_12d54:
 JMP_ABS 0xc L_12d60
 L_12d60:
 SYS_42 0x8 
-SAY "{VOICE=07}Les glumains sont terrifiants. Ils ont même réussi à corrompre un dieu！{PAGE}"
+SAY "{VOICE=07}Les glumains sont terrifiants. Ils ont même réussi à corrompre un dieu！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}(se tortille) Vous, vous n'allez pas faire ça... hein？"
@@ -4871,7 +4871,7 @@ JMP_IFNOT 0xc L_12f38
 CMP_LE 0x18 0x0 0x42ce0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_12f2c
 SYS_42 0x8 
-SAY "{VOICE=07}Les glumains sont terrifiants. Ils ont même réussi à corrompre un dieu！{PAGE}"
+SAY "{VOICE=07}Les glumains sont terrifiants. Ils ont même réussi à corrompre un dieu！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}(se tortille) Vous, vous n'allez pas faire ça... hein？"
@@ -4913,7 +4913,7 @@ JMP_IFNOT 0xc L_132f4
 CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x40800000
 JMP_IFNOT 0xc L_131fc
 SYS_42 0x8 
-SAY "{VOICE=08}Un monstre est passé ici et il ne savait même pas qu'il était chez les taupes！{PAGE}"
+SAY "{VOICE=08}Un monstre est passé ici et il ne savait même pas qu'il était chez les taupes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Stupide créature. Il ne va pas passer un très bon moment ici！"
@@ -4925,10 +4925,10 @@ L_131fc:
 CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x41000000
 JMP_IFNOT 0xc L_132e8
 SYS_42 0x8 
-SAY "{VOICE=08}Oooh, c'est palpitant, je n'avais encore jamais vu de glumain.{PAGE}"
+SAY "{VOICE=08}Oooh, c'est palpitant, je n'avais encore jamais vu de glumain."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Je croyais que les glumains avaient disparu. On m'aurait menti！?"
+SAY "{VOICE=08}Je croyais que les glumains avaient disparu. On m'aurait menti！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4939,10 +4939,10 @@ L_132f4:
 CMP_EQ 0x18 0x0 0x42cc0000 0x2 0x40800000
 JMP_IFNOT 0xc L_133e0
 SYS_42 0x8 
-SAY "{VOICE=08}Oooh, c'est palpitant, je n'avais encore jamais vu de glumain.{PAGE}"
+SAY "{VOICE=08}Oooh, c'est palpitant, je n'avais encore jamais vu de glumain."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Je croyais que les glumains avaient disparu. On m'aurait menti！?"
+SAY "{VOICE=08}Je croyais que les glumains avaient disparu. On m'aurait menti！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4964,7 +4964,7 @@ CMP_LT 0x18 0x0 0x42ce0000 0x2 0x40000000
 JMP_IFNOT 0xc L_1356c
 L_134a0:
 SYS_42 0x8 
-SAY "{VOICE=08}On dit que des glumains ont véglu sur cette île.{PAGE}"
+SAY "{VOICE=08}On dit que des glumains ont véglu sur cette île."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Mais quelqu'un... ou quelque chose... les a tous fait disparaître."
@@ -4978,10 +4978,10 @@ L_13574:
 JMP_ABS 0xc L_13580
 L_13580:
 SYS_42 0x8 
-SAY "{VOICE=08}Oh, oui, on a tous entendu l'histoire de Mynos l'Ancien.{PAGE}"
+SAY "{VOICE=08}Oh, oui, on a tous entendu l'histoire de Mynos l'Ancien."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les glumains qui vivaient ici étaient bêtes, bêtes, BÊTES！{PAGE}{WAIT}{CLEAR}Je suis contente qu'ils soient partis."
+SAY "{VOICE=08}Les glumains qui vivaient ici étaient bêtes, bêtes, BÊTES！{WAIT}{CLEAR}Je suis contente qu'ils soient partis."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4994,10 +4994,10 @@ JMP_IFNOT 0xc L_13788
 CMP_LE 0x18 0x0 0x42ce0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1377c
 SYS_42 0x8 
-SAY "{VOICE=08}Oh, oui, on a tous entendu l'histoire de Mynos l'Ancien.{PAGE}"
+SAY "{VOICE=08}Oh, oui, on a tous entendu l'histoire de Mynos l'Ancien."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Les glumains qui vivaient ici étaient bêtes, bêtes, BÊTES！{PAGE}{WAIT}{CLEAR}Je suis contente qu'ils soient partis."
+SAY "{VOICE=08}Les glumains qui vivaient ici étaient bêtes, bêtes, BÊTES！{WAIT}{CLEAR}Je suis contente qu'ils soient partis."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5010,7 +5010,7 @@ JMP_IFNOT 0xc L_138b0
 CMP_GE 0x18 0x0 0x42ce0000 0x2 0x0
 JMP_IFNOT 0xc L_138a4
 SYS_42 0x8 
-SAY "{VOICE=08}Je ne suis pas près de pardonner aux glumains qui vivaient ici. Non, non, non...{PAGE}"
+SAY "{VOICE=08}Je ne suis pas près de pardonner aux glumains qui vivaient ici. Non, non, non..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Mais je me liquéfierai de joie de voir le puissant Lionyx ressuscité！"
@@ -5045,10 +5045,10 @@ CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_13bb8
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Un défi！? Ce Mister Taupe va organiser un Championnat des Dresseurs！?{PAGE}"
+SAY "{VOICE=03}Un défi！？ Ce Mister Taupe va organiser un Championnat des Dresseurs！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais je sais tout ce qu'il y a à savoir sur les Championnats des Dresseurs...{PAGE}{WAIT}{CLEAR}... et je n'ai jamais entendu dire qu'il y en avait un sur une île comme celle-ci！{PAGE}"
+SAY "{VOICE=03}Mais je sais tout ce qu'il y a à savoir sur les Championnats des Dresseurs...{WAIT}{CLEAR}... et je n'ai jamais entendu dire qu'il y en avait un sur une île comme celle-ci！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Il faut aller voir Mister Taupe de ce pas... j'ai hâte d'en savoir plus！"
@@ -5066,10 +5066,10 @@ JMP_ABS 0xc L_13bcc
 L_13bcc:
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Ce Mister Taupe prétend qu'il va organiser un Championnat des Dresseurs...{PAGE}"
+SAY "{VOICE=03}Ce Mister Taupe prétend qu'il va organiser un Championnat des Dresseurs..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais je sais tout ce qu'il y a à savoir sur les Championnats des Dresseurs...{PAGE}{WAIT}{CLEAR}... et je n'ai jamais entendu dire qu'il y en avait un sur une île comme celle-ci！{PAGE}"
+SAY "{VOICE=03}Mais je sais tout ce qu'il y a à savoir sur les Championnats des Dresseurs...{WAIT}{CLEAR}... et je n'ai jamais entendu dire qu'il y en avait un sur une île comme celle-ci！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Il faut aller voir Mister Taupe de ce pas... j'ai hâte d'en savoir plus！"
@@ -5092,7 +5092,7 @@ CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_13e8c
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Vous avez obtenu la médaille du Mérite！{BREAK}Je n'en attendais pas moins de vous, {NAME}！{PAGE}"
+SAY "{VOICE=07}Vous avez obtenu la médaille du Mérite！{WAIT}{CLEAR}Je n'en attendais pas moins de vous, {NAME}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Vous devez aller montrer la médaille du Mérite à Mister Taupe immédiatement！"
@@ -5105,13 +5105,13 @@ CMP_EQ 0x18 0x0 0x42ce0000 0x2 0x40000000
 JMP_IFNOT 0xc L_14054
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Mynos l'Ancien m'a tout expliqué.{PAGE}{WAIT}{CLEAR}Le dresseur légendaire... l'énigme du championnat... je sais tout！{PAGE}"
+SAY "{VOICE=07}Mynos l'Ancien m'a tout expliqué.{WAIT}{CLEAR}Le dresseur légendaire... l'énigme du championnat... je sais tout！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Il dit que si vous parvenez à réveiller le Divin Guerrier...{PAGE}{WAIT}{CLEAR}... vous pourrez dresser la puissante Empyréa！{PAGE}"
+SAY "{VOICE=07}Il dit que si vous parvenez à réveiller le Divin Guerrier...{WAIT}{CLEAR}... vous pourrez dresser la puissante Empyréa！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}L'espoir renaît pour de bon！{BREAK}Bon courage, {NAME}！{PAGE}"
+SAY "{VOICE=07}L'espoir renaît pour de bon！{BREAK}Bon courage, {NAME}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Je pense que vous avez tout ce qu'il faut pour devenir un dresseur de légende！"
@@ -5131,10 +5131,10 @@ CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_14238
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Beau travail！ Vous avez passé l'épreuve finale et le chemin est ouvert.{PAGE}"
+SAY "{VOICE=07}Beau travail！ Vous avez passé l'épreuve finale et le chemin est ouvert."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Maintenant, réveillez le Divin Guerrier et vous pourrez soumettre Empyréa！{PAGE}"
+SAY "{VOICE=07}Maintenant, réveillez le Divin Guerrier et vous pourrez soumettre Empyréa！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Allez, encore un petit effort！{BREAK}Bon courage, {NAME}！"
@@ -5149,10 +5149,10 @@ JMP_ABS 0xc L_1424c
 L_1424c:
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Quoi！? Vous vous êtes déjà retrouvé face au Divin Guerrier！?{PAGE}"
+SAY "{VOICE=07}Quoi！？ Vous vous êtes déjà retrouvé face au Divin Guerrier！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Maintenant, réveillez le Divin Guerrier et vous pourrez soumettre Empyréa！{PAGE}"
+SAY "{VOICE=07}Maintenant, réveillez le Divin Guerrier et vous pourrez soumettre Empyréa！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Allez, encore un petit effort！{BREAK}Bon courage, {NAME}！"
@@ -5175,7 +5175,7 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_14524
 SYS_42 0x8 
-SAY "{VOICE=07}Dire que le Vrai Championnat des Dresseurs est organisé par les taupes.{PAGE}"
+SAY "{VOICE=07}Dire que le Vrai Championnat des Dresseurs est organisé par les taupes."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}C'est complètement dingue. Qui a bien pu avoir cette idée？"
@@ -5198,7 +5198,7 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_14664
 SYS_42 0x8 
-SAY "{VOICE=07}C'est vraiment DÉMENT.{PAGE}{WAIT}{CLEAR}Le Vrai Championnat des Dresseurs va commencer pour de vrai！"
+SAY "{VOICE=07}C'est vraiment DÉMENT.{WAIT}{CLEAR}Le Vrai Championnat des Dresseurs va commencer pour de vrai！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5214,7 +5214,7 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_147ac
 SYS_42 0x8 
-SAY "{VOICE=07}Ils vont se battre sans répit jusqu'à ce qu'il n'en reste qu'un！{PAGE}"
+SAY "{VOICE=07}Ils vont se battre sans répit jusqu'à ce qu'il n'en reste qu'un！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Les copains me croiront jamais quand je leur dirai que j'y étais..."
@@ -5226,7 +5226,7 @@ L_147ac:
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x3f800000
 JMP_IFNOT 0xc L_148a4
 SYS_42 0x8 
-SAY "{VOICE=07}WAOUH！ Je vais faire une attaque！{PAGE}{WAIT}{CLEAR}C'est le vainqueur du Vrai Championnat des Dresseurs en personne！{PAGE}"
+SAY "{VOICE=07}WAOUH！ Je vais faire une attaque！{WAIT}{CLEAR}C'est le vainqueur du Vrai Championnat des Dresseurs en personne！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}J'ai vu tous vos combats, la moindre attaque... et je ne les oublierai jamais！"
@@ -5249,19 +5249,19 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_14b74
 SYS_42 0x8 
-SAY "{VOICE=07}Il y a peu de temps, une crapule est venue ici pour chercher les ennuis.{PAGE}"
+SAY "{VOICE=07}Il y a peu de temps, une crapule est venue ici pour chercher les ennuis."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Il a une barbe et il a des abrutis à ses côtés. Il n'apparaît que quand il pleut.{PAGE}"
+SAY "{VOICE=07}Il a une barbe et il a des sacripans à ses côtés. Il n'apparaît que quand il pleut."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Il rôde ici et là et mes frères l'ont aperçu un peu partout.{PAGE}"
+SAY "{VOICE=07}Il rôde ici et là et mes frères l'ont aperçu un peu partout."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}On aimerait le trouver, mais avec le spectacle, on ne peut pas s'absenter...{PAGE}"
+SAY "{VOICE=07}On aimerait le trouver, mais avec le spectacle, on ne peut pas s'absenter..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Si vous le croisez, sermonnez-le pour nous...{PAGE}{WAIT}{CLEAR}... et dites-lui \"sois funky, l'abruti\"."
+SAY "{VOICE=07}Si vous le croisez, sermonnez-le pour nous...{WAIT}{CLEAR}... et dites-lui \"sois funky, l'abruti\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5292,10 +5292,10 @@ L_14c90:
 CMP_EQ 0x18 0x0 0x42d40000 0x2 0x3f800000
 JMP_IFNOT 0xc L_14d90
 SYS_42 0x8 
-SAY "{VOICE=07}Le type barbu que vous avez chassé était un pirate qui voulait nous voler.{PAGE}"
+SAY "{VOICE=07}Le type barbu que vous avez chassé était un pirate qui voulait nous voler."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Vous avez fait du bon travail, mon ami.{PAGE}{WAIT}{CLEAR}Vous nous avez évité un terrible pillage pirate."
+SAY "{VOICE=07}Vous avez fait du bon travail, mon ami.{WAIT}{CLEAR}Vous nous avez évité un terrible pillage pirate."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5313,13 +5313,13 @@ CMP_LT 0x18 0x0 0x430c0000 0x2 0x40400000
 JMP_IFNOT 0xc L_14f54
 L_14e14:
 SYS_42 0x8 
-SAY "{VOICE=07}Le gars à la barbe et ses sbires n'apparaissent que quand il pleut.{PAGE}"
+SAY "{VOICE=07}Le gars à la barbe et ses sbires n'apparaissent que quand il pleut."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Il rôde ici et là et mes frères l'ont aperçu un peu partout.{PAGE}"
+SAY "{VOICE=07}Il rôde ici et là et mes frères l'ont aperçu un peu partout."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Si vous le croisez, sermonnez-le pour nous...{PAGE}{WAIT}{CLEAR}... et dites-lui \"sois funky, l'abruti\"."
+SAY "{VOICE=07}Si vous le croisez, sermonnez-le pour nous...{WAIT}{CLEAR}... et dites-lui \"sois funky, l'abruti\"."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5332,7 +5332,7 @@ STORE 0x18 0x1 0x0 0x2 0x42900000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_2A 0x8 
 SYS_42 0x8 
-SAY "{VOICE=07}Beau boulot, mon ami funky, vous avez chassé le barbu de nos plates-bandes.{PAGE}"
+SAY "{VOICE=07}Beau boulot, mon ami funky, vous avez chassé le barbu de nos plates-bandes."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Merci, mon frère. Voilà pour vous： un cadeau groovy de notre part à tous."
@@ -5344,7 +5344,7 @@ SYS_33 0x8
 SYS_42 0x8 
 STORE 0x18 0x1 0x0 0x2 0x43200000
 SYS_55 0x8 
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}{E321}{NAME} obtient {E32A}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5360,19 +5360,19 @@ JMP_IFNOT 0xc L_1574c
 CMP_LT 0x18 0x0 0x430c0000 0x2 0x40a00000
 JMP_IFNOT 0xc L_15378
 SYS_42 0x8 
-SAY "{VOICE=07}Hé, vous avez entendu la rumeur？{PAGE}"
+SAY "{VOICE=07}Hé, vous avez entendu la rumeur？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Ce bon à rien de pirate est de retour. Et il est accompagné de nouveaux sbires.{PAGE}"
+SAY "{VOICE=07}Ce bon à rien de pirate est de retour. Et il est accompagné de nouveaux sbires."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Le sermon n'a eu aucun effet et il va sévir à nouveau dès qu'il pleuvra.{PAGE}"
+SAY "{VOICE=07}Le sermon n'a eu aucun effet et il va sévir à nouveau dès qu'il pleuvra."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Cette île est notre territoire et ça ne nous plaît pas de voir un pirate y traîner.{PAGE}"
+SAY "{VOICE=07}Cette île est notre territoire et ça ne nous plaît pas de voir un pirate y traîner."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Accepteriez-vous à nouveau d'aider vos frères taupes, mon ami？{PAGE}{WAIT}{CLEAR}Trouvez ces canailles et faites-leur subir le supplice de la planche."
+SAY "{VOICE=07}Accepteriez-vous à nouveau d'aider vos frères taupes, mon ami？{WAIT}{CLEAR}Trouvez ces canailles et faites-leur subir le supplice de la planche."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5386,10 +5386,10 @@ STORE 0x18 0x1 0x0 0x2 0x42920000
 STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_2A 0x8 
 SYS_42 0x8 
-SAY "{VOICE=07}Vous avez encore chassé ces stupides barbus？ C'est top, mon frère！{PAGE}"
+SAY "{VOICE=07}Vous avez encore chassé ces stupides barbus？ C'est top, mon frère！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Pardon？ Vous avez dressé le pirate et il a rejoint votre ménagerie？{PAGE}"
+SAY "{VOICE=07}Pardon？ Vous avez dressé le pirate et il a rejoint votre ménagerie？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Alors ÇA！ C'est la chose la plus funky que j'aie jamais entendue！"
@@ -5404,7 +5404,7 @@ SYS_33 0x8
 SYS_42 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41e00000
 SYS_55 0x8 
-SAY "{COLOR=2}{E321}{NAME} obtient {E328}！"
+SAY "{COLOR=2}{E321}{NAME} obtient {E32A}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5416,7 +5416,7 @@ L_15640:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x3f800000
 JMP_IFNOT 0xc L_15734
 SYS_42 0x8 
-SAY "{VOICE=07}Hé, mais voilà le chasseur de pirates en personne！{PAGE}"
+SAY "{VOICE=07}Hé, mais voilà le chasseur de pirates en personne！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Vous avez été brillant, mon ami. Vous avez ramené la paix sur notre île！"
@@ -5438,16 +5438,16 @@ L_15770:
 CMP_EQ 0x18 0x0 0x430a0000 0x0 0x42fc0000
 JMP_IFNOT 0xc L_15990
 SYS_42 0x8 
-SAY "{VOICE=07}Vous aviez noté que les coffres au trésor pouvaient être bleus ou rouges？{PAGE}"
+SAY "{VOICE=07}Vous aviez noté que les coffres au trésor pouvaient être bleus ou rouges？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Les rouges ne délivrent leur trésor qu'une fois, mais les bleus...{PAGE}{WAIT}{CLEAR}Vous pouvez les ouvrir une fois et revenir autant de fois que vous le voulez！{PAGE}"
+SAY "{VOICE=07}Les rouges ne délivrent leur trésor qu'une fois, mais les bleus...{WAIT}{CLEAR}Vous pouvez les ouvrir une fois et revenir autant de fois que vous le voulez！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Il en va de même pour les cristaux et les petites plantes. Ils réapparaissent.{PAGE}"
+SAY "{VOICE=07}Il en va de même pour les cristaux et les petites plantes. Ils réapparaissent."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Alors veillez à les ramasser à nouveau quand vous revenez dans un endroit.{PAGE}"
+SAY "{VOICE=07}Alors veillez à les ramasser à nouveau quand vous revenez dans un endroit."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Tous les petits futés de l'île le savent, et maintenant, vous aussi, mon frère！"
@@ -5465,7 +5465,7 @@ JMP_IFNOT 0xc L_15d40
 CMP_LT 0x18 0x0 0x430c0000 0x2 0x40a00000
 JMP_IFNOT 0xc L_15b04
 SYS_42 0x8 
-SAY "{VOICE=07}Oooh, c'est terrible, c'est affreux！ Le pirate barbu est revenu！{PAGE}"
+SAY "{VOICE=07}Oooh, c'est terrible, c'est affreux！ Le pirate barbu est revenu！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}(brrr) Je ne mettrai plus jamais une patte dehors quand il pleut！"
@@ -5479,7 +5479,7 @@ JMP_IFNOT 0xc L_15d34
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x0
 JMP_IFNOT 0xc L_15c28
 SYS_42 0x8 
-SAY "{VOICE=07}Ça alors, vous êtes balèze！ Vous avez passé un sacré savon à ce pirate！{PAGE}"
+SAY "{VOICE=07}Ça alors, vous êtes balèze！ Vous avez passé un sacré savon à ce pirate！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Nous pouvons à nouveau nous balader sous la pluie... en bottes, bien sûr！"
@@ -5491,7 +5491,7 @@ L_15c28:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x3f800000
 JMP_IFNOT 0xc L_15d28
 SYS_42 0x8 
-SAY "{VOICE=07}Ça alors, vous êtes balèze！ Vous avez passé un sacré savon à ce pirate！{PAGE}"
+SAY "{VOICE=07}Ça alors, vous êtes balèze！ Vous avez passé un sacré savon à ce pirate！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Nous pouvons à nouveau nous balader sous la pluie... en bottes, bien sûr！"
@@ -5560,7 +5560,7 @@ JMP_IFNOT 0xc L_16214
 CMP_EQ 0x18 0x0 0x42d40000 0x2 0x0
 JMP_IFNOT 0xc L_1612c
 SYS_42 0x8 
-SAY "{COLOR=2}\"Attention！ Un homme barbu a été repéré pendant les averses.\"{PAGE}"
+SAY "{COLOR=2}\"Attention！ Un homme barbu a été repéré pendant les averses.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}\"Les mauviettes sont priées de rester chez elles par temps de pluie.\""
@@ -5574,7 +5574,7 @@ L_16134:
 JMP_ABS 0xc L_16140
 L_16140:
 SYS_42 0x8 
-SAY "{COLOR=2}\"Le barbu récemment repéré pendant les averses a été chassé.\"{PAGE}"
+SAY "{COLOR=2}\"Le barbu récemment repéré pendant les averses a été chassé.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}\"Merci à {NAME} d'avoir écarté la menace.\""
@@ -5592,7 +5592,7 @@ L_16228:
 CMP_EQ 0x18 0x0 0x42d60000 0x2 0x0
 JMP_IFNOT 0xc L_16318
 SYS_42 0x8 
-SAY "{COLOR=2}\"ATTENTION！ Pirates repérés sur l'île！\"{PAGE}"
+SAY "{COLOR=2}\"ATTENTION！ Pirates repérés sur l'île！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}\"Les visiteurs sont priés de cacher leurs objets de valeur.\""
@@ -5606,7 +5606,7 @@ L_16320:
 JMP_ABS 0xc L_1632c
 L_1632c:
 SYS_42 0x8 
-SAY "{COLOR=2}\"Le pirate a renoncé au pillage et a rejoint {NAME}.\"{PAGE}"
+SAY "{COLOR=2}\"Le pirate a renoncé au pillage et a rejoint {NAME}.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}\"{E321}{NAME} est un exemple pour nous qui voulons une île paisible！\""
@@ -5647,7 +5647,7 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_16644
 SYS_42 0x8 
-SAY "{COLOR=2}\"IMPORTANT： le Vrai Championnat des Dresseurs va bientôt commencer！\"{PAGE}"
+SAY "{COLOR=2}\"IMPORTANT： le Vrai Championnat des Dresseurs va bientôt commencer！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}\"Seules les équipes puissantes et en bonne santé peuvent s'inscrire.\""
@@ -5666,7 +5666,7 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_16734
 SYS_42 0x8 
-SAY "{COLOR=2}\"Le Vrai Championnat des Dresseurs a commencé！{PAGE}{WAIT}{CLEAR}Si vous voulez participer, allez voir Mister Taupe.\""
+SAY "{COLOR=2}\"Le Vrai Championnat des Dresseurs a commencé！{WAIT}{CLEAR}Si vous voulez participer, allez voir Mister Taupe.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5677,10 +5677,10 @@ L_1673c:
 JMP_ABS 0xc L_16748
 L_16748:
 SYS_42 0x8 
-SAY "{COLOR=2}\"{E321}{NAME} a remporté le Vrai Championnat des Dresseurs！\"{PAGE}"
+SAY "{COLOR=2}\"{E321}{NAME} a remporté le Vrai Championnat des Dresseurs！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Son nom va traverser les âges. Pour tous, il sera...{PAGE}{WAIT}{CLEAR}... le seul et l'unique champion du Vrai Championnat des Dresseurs！\""
+SAY "{COLOR=2}\"Son nom va traverser les âges. Pour tous, il sera...{WAIT}{CLEAR}... le seul et l'unique champion du Vrai Championnat des Dresseurs！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5693,10 +5693,10 @@ L_16828:
 CMP_EQ 0x18 0x0 0x42cc0000 0x2 0x41100000
 JMP_IFNOT 0xc L_16928
 SYS_42 0x8 
-SAY "{COLOR=2}\"Par la main d'un seul maître, notre{BREAK}Divin Guerrier est enfin ressuscité！\"{PAGE}"
+SAY "{COLOR=2}\"Le grand {NAME} a réveillé le Divin Guerrier.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Le grand {NAME} a réveillé le Divin Guerrier.\"{PAGE}"
+SAY "{COLOR=2}\"{E321}{NAME} restera dans les mémoires comme une nouvelle légende du dressage！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5705,10 +5705,10 @@ L_16928:
 CMP_EQ 0x18 0x0 0x42cc0000 0x2 0x41000000
 JMP_IFNOT 0xc L_16a10
 SYS_42 0x8 
-SAY "{COLOR=2}\"Quelqu'un a enfin triomphé de tous les{BREAK}niveaux du Championnat des Dresseurs！\"{PAGE}"
+SAY "{COLOR=2}\"Nous avons un champion！{WAIT}{CLEAR}{E321}{NAME} a passé tous les niveaux du Championnat des Dresseurs.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Nous avons un champion！{PAGE}{WAIT}{CLEAR}{E321}{NAME} a passé tous les niveaux du Championnat des Dresseurs.\"{PAGE}"
+SAY "{COLOR=2}\"Son prochain objectif est de réveiller le Divin Guerrier！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5724,7 +5724,7 @@ STORE 0x18 0x0 0x42d20000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42d20000 0x2 0x0
 JMP_IFNOT 0xc L_16ae8
 SYS_42 0x8 
-SAY "{COLOR=2}\"Son prochain objectif est de réveiller le Divin Guerrier！\""
+SAY "{COLOR=2}\"Pour toute question sur la synthèse, adressez-vous au Dr Flappy.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5735,7 +5735,7 @@ L_16af0:
 JMP_ABS 0xc L_16afc
 L_16afc:
 SYS_42 0x8 
-SAY "{COLOR=2}\"Pour toute question sur la synthèse, adressez-vous au Dr Flappy.\""
+SAY "{COLOR=2}\"Inscriptions ouvertes pour le Championnat des Dresseurs！{WAIT}{CLEAR}Renseignements auprès de Mister Taupe, président.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 

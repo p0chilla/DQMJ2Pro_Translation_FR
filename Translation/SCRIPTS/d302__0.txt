@@ -490,10 +490,10 @@ STORE 0x18 0x1 0x40000000 0x2 0x41200000
 SYS_02 0x8 
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
-SAY "{VOICE=08}Héhéhé...{PAGE}"
+SAY "{VOICE=08}Héhéhé..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
-SAY "{VOICE=08}Dire qu'à ce moment précis, quelqu'un{BREAK}a réuni toutes les plaques... Incroyable.{PAGE}"
+SAY "{VOICE=08}Dire qu'à ce moment précis, quelqu'un{BREAK}a réuni toutes les plaques... Incroyable."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41a80000
@@ -522,7 +522,7 @@ SYS_4E 0x8
 STORE 0x18 0x1 0x0 0x0 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x433e0000
 SYS_18 0x8 
-SAY "{VOICE=08}Je suis Tiko, du peuple Pipit.{BREAK}Désolée d'être aussi directe, mais...{PAGE}"
+SAY "{VOICE=08}Je suis Tiko, du peuple Pipit.{BREAK}Désolée d'être aussi directe, mais..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -614,11 +614,11 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x40e00000
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Hein... Quoiiii！！ U-Un humain！？{PAGE}"
+SAY "{VOICE=08}Hein... Quoiiii！！ U-Un humain！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"
-SAY "{VOICE=08}Pas possible... Un humain aurait battu{BREAK}ce monstre géant et réuni les plaques？{PAGE}"
+SAY "{VOICE=08}Pas possible... Un humain aurait battu{BREAK}ce monstre géant et réuni les plaques？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -646,7 +646,7 @@ STORE 0x18 0x1 0x0 0x0 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x43410000
 SYS_18 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Qu'est-ce que je fais...？ Plus le temps{BREAK}de chercher un autre guerrier...{PAGE}"
+SAY "{VOICE=08}Qu'est-ce que je fais...？ Plus le temps{BREAK}de chercher un autre guerrier..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SPAWN 0x10 L_3e3c
@@ -724,9 +724,9 @@ STORE 0x18 0x1 0x0 0x0 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x433e0000
 SYS_18 0x8 
 WAIT 0x10 0x2 0x41200000
-SYS_42 0x8 
+SYS_42 0x8  
 SETNAME "Tiko"
-SAY "{VOICE=08}Dis, comment tu t'appelles？{BREAK}...Je vois. {NAME}, donc.{PAGE}"
+SAY "{VOICE=08}Dis, comment tu t'appelles？{BREAK}...Je vois. {NAME}, donc."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -737,7 +737,7 @@ STORE 0x18 0x1 0x0 0x0 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x43410000
 SYS_18 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Je t'en supplie, {NAME}！{BREAK}Sauve le pauvre peuple Pipit！{PAGE}"
+SAY "{VOICE=08}Je t'en supplie, {NAME}！{BREAK}Sauve le pauvre peuple Pipit！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Tiko"

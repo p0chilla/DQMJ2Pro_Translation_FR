@@ -8,6 +8,17 @@ import subprocess
 import sys
 from pathlib import Path
 
+# Les messages de progression contiennent des caractères non-ASCII (flèches,
+# accents). Sur une console Windows (cp1252) cela provoque un plantage à
+# l'affichage. On force une sortie UTF-8 tolérante quand c'est possible.
+for _flux in ('stdout', 'stderr'):
+    _s = getattr(sys, _flux, None)
+    if _s is not None and hasattr(_s, 'reconfigure'):
+        try:
+            _s.reconfigure(encoding='utf-8', errors='replace')
+        except Exception:  # noqa: BLE001
+            pass
+
 
 def run(cmd, cwd=None):
     print("> " + " ".join(map(str, cmd)), flush=True)
@@ -37,6 +48,16 @@ def app_root():
     return Path(__file__).resolve().parent
 
 
+def _ids_only(text):
+    """Les CSV de nouvelles recettes nomment les monstres en anglais (« Nom|ID »)
+    alors que la table de noms est française : on ne garde que les ID."""
+    lignes = []
+    for ligne in text.splitlines():
+        cellules = [c.rsplit("|", 1)[-1].strip() if "|" in c else c.strip() for c in ligne.split(",")]
+        lignes.append(",".join(cellules))
+    return "\n".join(lignes) + "\n"
+
+
 def run_py_script(script_path, argv):
     script_path = Path(script_path).resolve()
     old_argv = sys.argv[:]
@@ -57,24 +78,24 @@ def run_py_script(script_path, argv):
 def inject_splash_assets(root, data_dir):
     splash_dir = root / "splash"
     if not splash_dir.is_dir():
-        print(f"WARNING: splash asset folder missing: {splash_dir}")
+        print(f"ATTENTION : dossier des graphismes d'écran de démarrage introuvable : {splash_dir}")
         return
 
     files = [
-        "warning.chr",
-        "warning.pal",
-        "warning_lo.scrn",
-        "warning_up.scrn",
+        'warning.chr',
+        'warning.pal',
+        'warning_lo.scrn',
+        'warning_up.scrn',
     ]
 
-    print("Injecting custom splash graphics...")
+    print("Injection des graphismes d'écran de démarrage personnalisés...")
 
     for name in files:
         src = splash_dir / name
         dst = Path(data_dir) / name
 
         if not src.is_file():
-            raise SystemExit(f"Missing splash asset: {src}")
+            raise SystemExit(f"Graphisme d'écran de démarrage manquant : {src}")
 
         shutil.copy2(src, dst)
         print(f"  {name} -> {dst}")
@@ -92,7 +113,7 @@ def find_ndstool(root, repo):
         return bundled
 
     if sys.platform.startswith("win"):
-        db_tool = repo / "Database" / "ndstool.exe"
+        db_tool = repo / 'Database' / "ndstool.exe"
         if db_tool.exists():
             return db_tool
 
@@ -100,24 +121,24 @@ def find_ndstool(root, repo):
     if found:
         return Path(found)
 
-    raise SystemExit("ndstool not found.")
+    raise SystemExit('ndstool introuvable.')
 
 AP_PATCHES = [
     (0x00004500,
-     "AB 6C 48 42 E2 00 9B 10 0E E3 62 A1 B4 96 67 FB",
-     "00 00 9F E5 1E FF 2F E1 83 A8 00 00 07 40 2D E9"),
+     'AB 6C 48 42 E2 00 9B 10 0E E3 62 A1 B4 96 67 FB',
+     '00 00 9F E5 1E FF 2F E1 83 A8 00 00 07 40 2D E9'),
     (0x00004510,
-     "F8 E8 C7 E2 A8 E1 87 76 96 9D F5 6C A0 3C F0 1A",
-     "14 00 9F E5 14 10 9F E5 00 20 91 E5 02 00 50 E1"),
+     'F8 E8 C7 E2 A8 E1 87 76 96 9D F5 6C A0 3C F0 1A',
+     '14 00 9F E5 14 10 9F E5 00 20 91 E5 02 00 50 E1'),
     (0x00004520,
-     "FA B2 CF B2 13 94 FE 10 9C 6B 4A 11 C4 5A 4F F3",
-     "0C 00 9F 05 00 00 81 05 07 80 BD E8 EC 90 1D 02"),
+     'FA B2 CF B2 13 94 FE 10 9C 6B 4A 11 C4 5A 4F F3',
+     '0C 00 9F 05 00 00 81 05 07 80 BD E8 EC 90 1D 02'),
     (0x00004530,
-     "C9 D3 5E 75 00 6E 0B C7",
-     "C8 88 1D 02 00 15 00 02"),
+     'C9 D3 5E 75 00 6E 0B C7',
+     'C8 88 1D 02 00 15 00 02'),
     (0x000049F8,
-     "1E FF 2F E1",
-     "C3 FE FF EA"),
+     '1E FF 2F E1',
+     'C3 FE FF EA'),
 ]
 
 
@@ -132,7 +153,7 @@ def apply_antipiracy_patch(input_rom, work_dir):
 
     data = bytearray(dst.read_bytes())
 
-    print("Applying anti-piracy patch for official hardware...")
+    print('Application du patch anti-piratage pour console officielle...')
 
     for off, old_hex, new_hex in AP_PATCHES:
         old = _hexbytes(old_hex)
@@ -140,18 +161,18 @@ def apply_antipiracy_patch(input_rom, work_dir):
         cur = bytes(data[off:off + len(old)])
 
         if cur == new:
-            print(f"  0x{off:08X}: already patched")
+            print(f"  0x{off:08X} : déjà patché")
             continue
 
         if cur != old:
             raise SystemExit(
-                f"Anti-piracy patch mismatch at 0x{off:08X}. "
-                "This ROM does not match the expected clean DQMJ2P ROM, "
-                "or it was already modified differently."
+                f"Discordance du patch anti-piratage à 0x{off:08X}. "
+                "Cette ROM ne correspond pas à la ROM DQMJ2P d'origine attendue, "
+                "ou elle a déjà été modifiée autrement."
             )
 
         data[off:off + len(old)] = new
-        print(f"  0x{off:08X}: patched")
+        print(f"  0x{off:08X} : patché")
 
     dst.write_bytes(data)
     return dst
@@ -161,14 +182,14 @@ def apply_antipiracy_patch(input_rom, work_dir):
 def apply_overlay4_antipiracy_patch(ov4_path, overlay_decompress, overlay_compress):
     ov4_path = Path(ov4_path)
     if not ov4_path.is_file():
-        raise SystemExit(f"overlay_0004.bin not found: {ov4_path}")
+        raise SystemExit(f"overlay_0004.bin introuvable : {ov4_path}")
 
-    print("Applying anti-piracy patch to overlay_0004...")
+    print('Application du patch anti-piratage sur overlay_0004...')
 
     dec = overlay_decompress(ov4_path)
 
     if len(dec) < 0x1F8:
-        raise SystemExit("overlay_0004.bin is smaller than expected after decompression")
+        raise SystemExit('overlay_0004.bin est plus petit que prévu après décompression')
 
     ptr_154 = dec[0x154:0x158]
     ptr_1f4 = dec[0x1F4:0x1F8]
@@ -179,8 +200,8 @@ def apply_overlay4_antipiracy_patch(ov4_path, overlay_decompress, overlay_compre
     dec[0x150:0x154] = ptr_154
     dec[0x1F0:0x1F4] = ptr_1f4
 
-    print(f"  overlay_0004 +0x150: {old_150.hex(' ')} -> {ptr_154.hex(' ')}")
-    print(f"  overlay_0004 +0x1F0: {old_1f0.hex(' ')} -> {ptr_1f4.hex(' ')}")
+    print(f"  overlay_0004 +0x150 : {old_150.hex(' ')} -> {ptr_154.hex(' ')}")
+    print(f"  overlay_0004 +0x1F0 : {old_1f0.hex(' ')} -> {ptr_1f4.hex(' ')}")
 
     ov4_path.write_bytes(overlay_compress(bytes(dec)))
 
@@ -193,44 +214,44 @@ def _csv_set(value):
 def build_randomizer_settings_summary(args):
     lines = [
         "",
-        "--- Patcher Settings ---",
-        "Patch options:",
-        "- Anti-piracy: on",
-        f"- New synthesis recipes: {'on' if args.new_synths else 'off'}",
-        f"- X/XY monster suffixes: {'on' if args.xvariant_suffix else 'off'}",
-        f"- Gender icons: {'on' if args.gender_icons else 'off'}",
-        f"- XP multiplier: {'on' if bool(args.xp_mult) else 'off'}",
-        f"- Scout offense boost: {'on' if args.scout_offense else 'off'}",
-        f"- Scout penalty changes: {'on' if args.scout_penalty else 'off'}",
-        f"- Synthesis level changes: {'on' if args.synthesis_level else 'off'}",
-        f"- Synthesis polarity changes: {'on' if args.synthesis_polarity else 'off'}",
+        '--- Réglages du patcheur ---',
+        'Options du patch :',
+        '- Anti-piratage : on',
+        f"- Nouvelles recettes de synthèse : {'on' if args.new_synths else 'off'}",
+        f"- Suffixes de monstres X/XY : {'on' if args.xvariant_suffix else 'off'}",
+        f"- Icônes de genre : {'on' if args.gender_icons else 'off'}",
+        f"- Multiplicateur d'expérience : {'on' if bool(args.xp_mult) else 'off'}",
+        f"- Bonus d'attaque au dressage : {'on' if args.scout_offense else 'off'}",
+        f"- Modif. des malus de dressage : {'on' if args.scout_penalty else 'off'}",
+        f"- Modif. des niveaux de synthèse : {'on' if args.synthesis_level else 'off'}",
+        f"- Modif. des polarités de synthèse : {'on' if args.synthesis_polarity else 'off'}",
         "",
-        "Randomiser settings:",
-        f"- Battle monsters: {'on' if args.randomizer_monsters else 'off'}",
-        f"- Battle XP rewards: {'on' if args.randomizer_xp else 'off'}",
-        f"- Spoiler log: {'on' if args.randomizer_spoiler else 'off'}",
-        f"- Allow Flee/Scout: {'on' if args.randomizer_allow_flee else 'off'}",
-        f"- Stronger monsters: {'on' if args.randomizer_stronger else 'off'}",
-        f"- No flee: {'on' if args.randomizer_no_flee else 'off'}",
-        f"- Level Up XP mode: {args.randomizer_level_up}",
-        f"- Level Up XP variance: {args.randomizer_level_up_variance}",
-        f"- Skill Points mode: {args.randomizer_skill_points}",
-        f"- Generic synthesis: {'on' if args.randomizer_generic_synthesis else 'off'}",
-        f"- Excluded ranks: {args.randomizer_rank_excludes or 'none'}",
-        f"- Excluded families: {args.randomizer_family_excludes or 'none'}",
-        f"- Excluded sizes: {args.randomizer_size_excludes or 'none'}",
-        "- 0-XP battle entries: always skipped",
+        'Réglages du randomiseur :',
+        f"- Monstres des combats : {'on' if args.randomizer_monsters else 'off'}",
+        f"- Expérience des combats : {'on' if args.randomizer_xp else 'off'}",
+        f"- Journal des spoilers : {'on' if args.randomizer_spoiler else 'off'}",
+        f"- Autoriser fuite/dressage : {'on' if args.randomizer_allow_flee else 'off'}",
+        f"- Monstres renforcés : {'on' if args.randomizer_stronger else 'off'}",
+        f"- Fuite interdite : {'on' if args.randomizer_no_flee else 'off'}",
+        f"- Mode d'exp. de niveau : {args.randomizer_level_up}",
+        f"- Variance de l'exp. de niveau : {args.randomizer_level_up_variance}",
+        f"- Mode points de compétence : {args.randomizer_skill_points}",
+        f"- Synthèse générique : {'on' if args.randomizer_generic_synthesis else 'off'}",
+        f"- Rangs exclus : {args.randomizer_rank_excludes or 'none'}",
+        f"- Familles exclues : {args.randomizer_family_excludes or 'none'}",
+        f"- Tailles exclues : {args.randomizer_size_excludes or 'none'}",
+        '- Combats sans expérience : toujours ignorés',
         "",
     ]
 
     return "\n".join(lines)
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="DQMJ2P GUI patch backend")
+    ap = argparse.ArgumentParser(description="Moteur de patch de l'interface DQMJ2P")
     ap.add_argument("--rom", required=True)
     ap.add_argument("--output", required=True)
     ap.add_argument("--work", default="GUI_WORK")
-    ap.add_argument("--keep-work", action="store_true", help="Do not delete GUI_WORK after patching")
+    ap.add_argument("--keep-work", action="store_true", help='Ne pas supprimer GUI_WORK après le patch')
     ap.add_argument("--repo", default="AUTO")
 
     ap.add_argument("--new-synths", action="store_true")
@@ -271,22 +292,22 @@ def main(argv=None):
     rom = Path(args.rom).resolve()
     output = Path(args.output).resolve()
     work = Path(args.work).resolve()
-    pro_rom = work / "Pro_ROM"
+    pro_rom = work / 'Pro_ROM'
 
     def _cleanup_work():
         if args.keep_work:
-            print(f"Keeping work dir: {work}")
+            print(f"Conservation du dossier de travail : {work}")
             return
         try:
             if work.exists():
                 shutil.rmtree(work)
-                print(f"Cleaned work dir: {work}")
+                print(f"Dossier de travail nettoyé : {work}")
         except Exception as e:
-            print(f"WARNING: failed to clean work dir {work}: {e}")
+            print(f"ATTENTION : échec du nettoyage du dossier de travail {work}: {e}")
 
     atexit.register(_cleanup_work)
 
-    sys.path.insert(0, str(repo / "Pro_Tools"))
+    sys.path.insert(0, str(repo / 'Pro_Tools'))
 
     import msgtool
     import storytool
@@ -307,7 +328,7 @@ def main(argv=None):
     )
 
     if not rom.is_file():
-        raise SystemExit(f"ROM not found: {rom}")
+        raise SystemExit(f"ROM introuvable : {rom}")
 
     ndstool = find_ndstool(root, repo)
 
@@ -315,9 +336,9 @@ def main(argv=None):
         shutil.rmtree(work)
     pro_rom.mkdir(parents=True)
 
-    print(f"Input ROM: {rom}")
-    print(f"Output ROM: {output}")
-    print(f"Work dir: {work}")
+    print(f"ROM d'entrée : {rom}")
+    print(f"ROM de sortie : {output}")
+    print(f"Dossier de travail : {work}")
     print()
 
     rom_for_extract = rom
@@ -337,24 +358,27 @@ def main(argv=None):
 
     inject_splash_assets(root, pro_rom / "data_dir")
 
-    print("Decompressing ARM9 for text tools...")
-    run_py_script(repo / "Pro_Tools" / "arm9tool.py", [
+    from images_vf import apply_images_vf
+    apply_images_vf(pro_rom / "data_dir")
+
+    print("Décompression de l'ARM9 pour les outils de texte...")
+    run_py_script(repo / 'Pro_Tools' / "arm9tool.py", [
         "decompress",
         pro_rom / "arm9.bin",
-        repo / "Pro_Tools" / "Pro_ARM9.bin",
+        repo / 'Pro_Tools' / "Pro_ARM9.bin",
     ])
 
-    print("Repacking strings...")
-    msgtool.cmd_repack(str(repo / "Translation" / "STRINGS"), str(pro_rom / "data_dir"))
+    print('Réinjection des textes...')
+    msgtool.cmd_repack(str(repo / 'Translation' / "STRINGS"), str(pro_rom / "data_dir"))
 
-    print("Assembling scripts...")
-    storytool.cmd_asm(str(repo / "Translation" / "SCRIPTS"), str(pro_rom / "data_dir"))
+    print('Assemblage des scripts...')
+    storytool.cmd_asm(str(repo / 'Translation' / "SCRIPTS"), str(pro_rom / "data_dir"))
 
     files = find_rom(pro_rom)
 
-    print("Applying ARM9 patches...")
+    print('Application des patchs ARM9...')
     if "arm9" not in files:
-        raise SystemExit("arm9.bin not found")
+        raise SystemExit('arm9.bin introuvable')
     arm9 = files["arm9"]
     dec = arm9_decompress(arm9)
     apply_grow_msg_pool(dec, 0x35000)
@@ -362,9 +386,9 @@ def main(argv=None):
         apply_xvariant_suffix(dec)
     arm9.write_bytes(arm9_compress(dec))
 
-    print("Applying overlay_0001 patches...")
+    print('Application des patchs overlay_0001...')
     if "ov0001" not in files or "y9" not in files:
-        raise SystemExit("overlay_0001.bin or y9.bin not found")
+        raise SystemExit('overlay_0001.bin ou y9.bin introuvable')
     ov1 = files["ov0001"]
     orig = ov1.stat().st_size
     dec = overlay_decompress(ov1)
@@ -385,9 +409,9 @@ def main(argv=None):
         update_y9(files["y9"], 1, len(comp))
 
     if args.synthesis_level is not None or args.synthesis_polarity:
-        print("Applying overlay_0000 patches...")
+        print('Application des patchs overlay_0000...')
         if "ov0000" not in files:
-            raise SystemExit("overlay_0000.bin not found")
+            raise SystemExit('overlay_0000.bin introuvable')
         ov0 = files["ov0000"]
         orig = ov0.stat().st_size
         dec = overlay_decompress(ov0)
@@ -403,40 +427,40 @@ def main(argv=None):
             update_y9(files["y9"], 0, len(comp))
 
     if args.gender_icons:
-        print("Applying gender icon replacement...")
+        print('Remplacement des icônes de genre...')
         if "nftr" not in files:
-            raise SystemExit("font_16x16.NFTR not found")
+            raise SystemExit('font_16x16.NFTR introuvable')
         apply_gender_icons(files["nftr"])
 
     if args.new_synths:
-        print("Adding new synthesis recipes...")
+        print('Ajout des nouvelles recettes de synthèse...')
 
         kind_csv = work / "Kind.csv"
-        fourg_csv = work / "4g.csv"
+        fourg_csv = work / '4g.csv'
 
-        run_py_script(repo / "Pro_Tools" / "synthesis_parser.py", [
+        run_py_script(repo / 'Pro_Tools' / "synthesis_parser.py", [
             "--in", pro_rom / "data_dir" / "CombinationKindTbl.bin",
             "--out", kind_csv,
         ])
 
-        run_py_script(repo / "Pro_Tools" / "synthesis_parser.py", [
+        run_py_script(repo / 'Pro_Tools' / "synthesis_parser.py", [
             "--in", pro_rom / "data_dir" / "Combination4GTbl.bin",
             "--out", fourg_csv,
             "--type", "4g",
         ])
 
         with open(kind_csv, "a", encoding="utf-8", newline="") as out:
-            out.write((repo / "Database" / "new_synths_kind.csv").read_text(encoding="utf-8"))
+            out.write(_ids_only((repo / 'Database' / "new_synths_kind.csv").read_text(encoding="utf-8")))
 
         with open(fourg_csv, "a", encoding="utf-8", newline="") as out:
-            out.write((repo / "Database" / "new_synths_4g.csv").read_text(encoding="utf-8"))
+            out.write(_ids_only((repo / 'Database' / "new_synths_4g.csv").read_text(encoding="utf-8")))
 
-        run_py_script(repo / "Pro_Tools" / "synthesis_parser.py", [
+        run_py_script(repo / 'Pro_Tools' / "synthesis_parser.py", [
             "--in", kind_csv,
             "--out", pro_rom / "data_dir" / "CombinationKindTbl.bin",
         ])
 
-        run_py_script(repo / "Pro_Tools" / "synthesis_parser.py", [
+        run_py_script(repo / 'Pro_Tools' / "synthesis_parser.py", [
             "--in", fourg_csv,
             "--out", pro_rom / "data_dir" / "Combination4GTbl.bin",
             "--type", "4g",
@@ -484,13 +508,13 @@ def main(argv=None):
         ov4 = pro_rom / "overlay_dir" / "overlay_0004.bin"
         y9 = pro_rom / "y9.bin"
         if not ov4.is_file() or not y9.is_file():
-            raise SystemExit("overlay_0004.bin or y9.bin not found")
+            raise SystemExit('overlay_0004.bin ou y9.bin introuvable')
         orig = ov4.stat().st_size
         apply_overlay4_antipiracy_patch(ov4, overlay_decompress, overlay_compress)
         if ov4.stat().st_size != orig:
             update_y9(y9, 4, ov4.stat().st_size)
 
-    print("Rebuilding ROM...")
+    print('Reconstruction de la ROM...')
     run([
         str(ndstool), "-c", str(output),
         "-7", str(pro_rom / "arm7.bin"),
@@ -505,7 +529,7 @@ def main(argv=None):
     ])
 
     print()
-    print(f"Done: {output}")
+    print(f"Terminé : {output}")
 
 
 if __name__ == "__main__":

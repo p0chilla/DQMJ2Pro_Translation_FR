@@ -125,29 +125,29 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Vous l'avez vu aussi, ce ver gigantesque qui vient de passer？{PAGE}"
+SAY "{VOICE=07}Vous l'avez vu aussi, ce ver gigantesque qui vient de passer？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}On dit que ça n'arrive que dans les contes de fées...{PAGE}{WAIT}{CLEAR}... mais cette île prouve que tout est vrai！"
+SAY "{VOICE=07}On dit que ça n'arrive que dans les contes de fées...{WAIT}{CLEAR}... mais cette île prouve que tout est vrai！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Qu'est-ce que tu racontes comme bêtises, mon garçon？{PAGE}{WAIT}{CLEAR}On a des choses plus importantes à faire que de s'occuper d'un stupide ver！{PAGE}"
+SAY "{VOICE=07}Qu'est-ce que tu racontes comme bêtises, mon garçon？{WAIT}{CLEAR}On a des choses plus importantes à faire que de s'occuper d'un stupide ver！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Tu devrais te réjouir d'être encore en un seul morceau！ Allez, en route！{PAGE}{WAIT}{CLEAR}Notre fidèle Albatros nous attend！"
+SAY "{VOICE=07}Tu devrais te réjouir d'être encore en un seul morceau！ Allez, en route！{WAIT}{CLEAR}Notre fidèle Albatros nous attend！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}M-Mais je suis en train d'explorer cette île！{PAGE}"
+SAY "{VOICE=07}M-Mais je suis en train d'explorer cette île！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
@@ -158,7 +158,7 @@ WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}\"Quelle chance\"！? Ça va pas la tête！? Tu as complètement perdu l'esprit！?"
+SAY "{VOICE=07}\"Quelle chance\"！？ Ça va pas la tête！？{WAIT}{CLEAR}Tu as complètement perdu l'esprit！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -421,7 +421,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Oh, par la Déesse！ Bob！ Nooooooon！!!"
+SAY "{VOICE=07}Oh, par la Déesse！ Bob！ Nooooooon！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -594,19 +594,19 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Mais c'est notre manœuvre！{BREAK}Vous êtes sain et sauf, quel soulagement！{PAGE}"
+SAY "{VOICE=07}{E321}{NAME}！Vous êtes sain et sauf, quel soulagement！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Vous avez raté un événement affreux. Un ver géant est arrivé droit sur nous et...{PAGE}{WAIT}{CLEAR}... Bob a été héroïque... il a risqué sa vie pour me protéger...{PAGE}"
+SAY "{VOICE=07}Vous avez raté un événement affreux.{WAIT}{CLEAR}Un ver géant est arrivé droit sur nous et...{WAIT}{CLEAR}... Bob a été héroïque... il a risqué sa vie pour me protéger..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Si seulement j'étais retourné au vaisseau, comme il me l'avait dit...{PAGE}{WAIT}{CLEAR}... ça ne serait jamais arrivé！{PAGE}"
+SAY "{VOICE=07}Si seulement j'étais retourné au vaisseau, comme il me l'avait dit...{WAIT}{CLEAR}... ça ne serait jamais arrivé！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Il faut suivre ce ver et sauver Bob！{PAGE}"
+SAY "{VOICE=07}Il faut suivre ce ver et sauver Bob！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -623,7 +623,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41b00000
 SYS_1F 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Il est parti par là-bas, il me semble...{BREAK}Venez avec moi, je vous en prie！"
+SAY "{VOICE=07}Il est parti par là-bas, il me semble...{WAIT}{CLEAR}{NAME}, venez avec moi, je vous en prie！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

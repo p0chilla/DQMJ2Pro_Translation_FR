@@ -10,7 +10,7 @@ Restaure tous les PM d'un équipier.
 Feuille mystique qui ressuscite un équipier mort.
 Guérit un équipier des effets du poison.
 Guérit un équipier des effets de la paralysie.
-Guérit un équipier: poison, paralysie, sommeil, confusion.
+Guérit un équipier： poison, paralysie, sommeil, confusion.
 Poudre scellant la magie d'un ennemi.
 Augmente fortement l'attaque d'un allié pendant 2 à 5 tours.
 Hausse la résistance magique d'un allié.
@@ -25,7 +25,7 @@ Augmente à vie la Défense d'un allié de 1 à 2 points.
 Augmente à vie l'Agilité d'un allié de 1 à 2 points.
 Augmente à vie la Sagesse d'un allié de 1 à 2 points.
 Sent très mauvais mais se lance sur les ennemis au combat. N'inflige que 0 ou 1 dégât à un ennemi, mais fait mal aux monstres de métal.
-Amène un allié à 1 point d'Exp{315}du niveau suivant.
+Amène un allié à 1 point d'Exp du niveau suivant.
 Permet d'acheter des objets à prix réduit.
 Gros morceau d'or.
 Attire les monstres {231} au combat. Effet perdu ensuite.
@@ -80,7 +80,7 @@ Livre conférant la compétence Bonus Agilité.
 Livre conférant la compétence Bonus Sagesse.
 Grande médaille gravée d'une tête de lion.
 Clef donnant accès aux ruines d'Archéopolis.
-Accessoire clé du dresseur: cet anneau permet à son porteur de dresser des monstres et de les recruter.
+Accessoire clé du dresseur： cet anneau permet à son porteur de dresser des monstres et de les recruter.
 Lettre visqueuse remise par le gluant devant le repaire des taupes.
 Confère la compétence Guérisseur.
 
@@ -232,26 +232,26 @@ Attaque +130{315}Dégâts accrus aux Dragons.
 Attaque +55{315}Gros dégâts aux monstres de métal.
 Attaque +110{315}Peut lancer Perturbonde.
 Attaque +35{315}Chance accrue à bas PV.
-Oeuf de monstre précieux.{315}Offrez-le à l'arbre mystérieux{315}de l'Île de Domus.
-Attaque de l'équipe accrue{315}pendant 2 à 5 tours.
-Défense de l'équipe accrue{315}pendant 4 à 7 tours.
-Agilité de l'équipe accrue{315}pendant 4 à 7 tours.
-Sagesse de l'équipe accrue{315}pendant 4 à 7 tours.
-Attaque des ennemis réduite{315}pendant 2 à 5 tours.
-Réduit la Défense des ennemis{315}pendant 4 à 7 tours.
-Réduit l'Agilité des ennemis{315}pendant 4 à 7 tours.
-Sagesse des ennemis réduite{315}pendant 4 à 7 tours.
-Ressuscite toute l'équipe{315}et restaure tous ses PV.
-Permet d'apprendre le talent{315}" Anti-Lame ".
-Permet d'apprendre le talent{315}" Anti-Sort ".
-Enseigne le talent{315}"Anti-Souffle".
-Enseigne le talent{315}"Guérison".
-Enseigne le talent{315}"Sélection de Morry".
-Permet d'apprendre le talent{315}" Maître de l'Arène".
+Oeuf de monstre précieux. Offrez-le à l'arbre mystérieux de l'Île de Domus.
+Attaque de l'équipe accrue pendant 2 à 5 tours.
+Défense de l'équipe accrue pendant 4 à 7 tours.
+Agilité de l'équipe accrue pendant 4 à 7 tours.
+Sagesse de l'équipe accrue pendant 4 à 7 tours.
+Attaque des ennemis réduite pendant 2 à 5 tours.
+Réduit la Défense des ennemis pendant 4 à 7 tours.
+Réduit l'Agilité des ennemis pendant 4 à 7 tours.
+Sagesse des ennemis réduite pendant 4 à 7 tours.
+Ressuscite toute l'équipe et restaure tous ses PV.
+Enseigne la compétence "Anti-lame".
+Enseigne la compétence "Antimage".
+Enseigne la compétence "Anti-dragon".
+Enseigne la compétence "Nettoyeur".
+Enseigne la compétence "Morryvari".
+Enseigne la compétence "Maître de l'arène".
 
 
-Enseigne le talent{315}"Anti-Métal".
-Enseigne le talent{315}"Anti-Zone Zéro".
-Enseigne le talent{315}"Anti-Géant".
+Enseigne la compétence "Chasse-métal".
+Enseigne la compétence "Anti-rafale/zéro".
+Enseigne la compétence "Chasse-géant".
 
 

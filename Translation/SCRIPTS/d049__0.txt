@@ -74,7 +74,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}J'avais promis de vous parler d'un endroit et je suis une taupe de parole.{PAGE}"
+SAY "{VOICE=07}J'avais promis de vous parler d'un endroit et je suis une taupe de parole."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x42740000
@@ -84,11 +84,11 @@ STORE 0x18 0x1 0x0 0x2 0x42740000
 STORE 0x18 0x1 0x3f800000 0x2 0x42200000
 SYS_17 0x8 
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}C'est un territoire dangereux que nous autres appelons \"Escarpic\"！{PAGE}"
+SAY "{VOICE=07}C'est un territoire dangereux que nous autres appelons \"Escarpic\"！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
-SAY "{VOICE=07}Au sommet des falaises, vous trouverez la demeure d'une véritable star...{PAGE}{WAIT}{CLEAR}... d'une créature suprême.{PAGE}"
+SAY "{VOICE=07}Au sommet des falaises, vous trouverez la demeure d'une véritable star...{WAIT}{CLEAR}... d'une créature suprême."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mister Taupe"
@@ -176,7 +176,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Une \"créature suprême\", rien que ça. Mmm, je me demande si...{PAGE}"
+SAY "{VOICE=07}Une \"créature suprême\", rien que ça. Mmm, je me demande si..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -222,7 +222,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}À vrai dire, {NAME}... En parcourant de{BREAK}vieux livres, j'ai fait une découverte...{PAGE}"
+SAY "{VOICE=07}À vrai dire, en parcourant de{BREAK}vieux livres, j'ai fait une découverte..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -242,7 +242,7 @@ STORE 0x18 0x1 0x0 0x2 0x42240000
 STORE 0x18 0x1 0x3f800000 0x2 0x41200000
 SYS_17 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Jadis, les autochtones auraient fui cette île.{PAGE}{WAIT}{CLEAR}Ils seraient partis sur le dos d'un oiseau géant！ Vous imaginez！?{PAGE}"
+SAY "{VOICE=07}Jadis, les autochtones auraient fui cette île.{WAIT}{CLEAR}Ils seraient partis sur le dos d'un oiseau géant！ Vous imaginez！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"

@@ -39,17 +39,17 @@ Quittez les Combats tombola et revenez à l'écran de jeu.
 
 
 Affrontez une nouvelle fois cet adversaire.{315}Souvenez-vous que vous ne pouvez dresser qu'un seul monstre de chaque adversaire.
-Enregistrez cet adversaire dans vos Adversaires mémorables{315} pour l'affronter plus tard.
+Enregistrez cet adversaire dans vos Adversaires mémorables{315}pour l'affronter plus tard.
 Effacez cet adversaire sans l'affronter.
 
 
 
 Affrontez une nouvelle fois cet adversaire.{315}Souvenez-vous que vous ne pouvez dresser qu'un seul monstre de chaque adversaire.
-Gagnez le combat pour voir le Score des monstres {315}utilisés par votre adversaire.
+Gagnez le combat pour voir le Score des monstres{315}utilisés par votre adversaire.
 Effacez cet adversaire de la liste de vos Adversaires mémorables.
 
 
-Utilisez votre équipe principale de la carte au trésor {315}pour les Combats tombola.
+Utilisez votre équipe principale de la carte au trésor{315}pour les Combats tombola.
 Accédez à la réorganisation pour configurer l'équipe des Combats tombola.
 Choisissez parmi vos favoris pour configurer l'équipe des Combats tombola.{315}Vous pouvez également réorganiser votre liste de favoris.
 
@@ -60,12 +60,12 @@ Choisissez l'action à attribuer à chacun{315}de vos adversaires des Combats to
 Vous défiez {322}！
 Vous défiez l'équipe DQM Joker 2{315}de {322}！
 
-L'équipe de {30f} remporte la victoire！{315}Préparez-vous à recevoir votre récompense.{30c}
+Félicitations pour cette belle victoire！
 Félicitations pour votre {322}e victoire！{315}Voici votre prix spécial.
 Ah！ Le goût amer de la défaite.
-Dressage réussi！ Les monstres dressés en mode Combats tombola sont considérés comme des invités.{315}Pour plus d'informations sur les invités, consultez le Manuel du dresseur.{30c}
+Dressage réussi！ Les monstres dressés en mode Combats tombola sont considérés comme des invités.{315}Pour plus d'informations sur les invités, consultez le Manuel du dresseur.
 Zut！ La cible s'est enfuie！
-Bonne chance pour décrocher{315}votre {322}e victoire！
+Bonne chance pour décrocher votre {322}e victoire！
 Il reste encore plein de prix spéciaux！{315}Donnez tout ce que vous avez！
 Enregistrer cet adversaire dans vos Adversaires mémorables？
 L'adversaire {322} a été ajouté{315}à vos Adversaires mémorables！
@@ -75,14 +75,14 @@ Annuler l'enregistrement de l'adversaire{315}{322} dans vos Adversaires mémorab
 Vous n'avez pas enregistré {322} dans vos Adversaires mémorables.
 Vous défiez Terry, le dresseur légendaire！
 Vous défiez Cobi et Tara,{315}les dresseurs légendaires！
-L'équipe de {30f} tombe sur une bande de voleurs！{315}Appuyez sur n'importe quel bouton pour commencer le combat.
+Une bande de voleurs{315}vous lance un défi！
 Vous avez battu Terry, le dresseur légendaire！
 Vous avez battu Cobi et Tara, les dresseurs légendaires！
-Vous avez donné une bonne leçon{315}au mystérieux gang de voleurs！
+Vous avez donné une bonne leçon au mystérieux gang de voleurs！
 Effacer {322} sans faire de combat？
 {322} a été effacé.
 Combattre {322}？
-{321}{322} ne fait plus partie de vos Adversaires mémorables.
+{322} ne fait plus partie de vos Adversaires mémorables.
 Votre équipe actuelle a été configurée{315}pour les combats en mode Tag.
 Déconnexion en cours...
 
@@ -91,19 +91,19 @@ Il se peut que votre équipe présente des données de monstres non autorisées.
 C'est l'heure d'affronter {322}！
 C'est l'heure d'affronter {322}！
 Appuyez sur un bouton pour commencer le combat！
-Le {322} de Terry semble vouloir{315}rejoindre votre équipe. {315}L'acceptez-vous？
-Le {322} de Cobi et Tara semble vouloir{315}rejoindre votre équipe. {315}L'acceptez-vous？
-Le {322} du mystérieux gang de voleurs{315}semble vouloir rejoindre votre équipe. {315}L'acceptez-vous？
+Le {322} de Terry semble vouloir{315}rejoindre votre équipe.{315}L'acceptez-vous？
+Le {322} de Cobi et Tara semble vouloir{315}rejoindre votre équipe.{315}L'acceptez-vous？
+Le {322} du mystérieux gang de voleurs{315}semble vouloir rejoindre votre équipe.{315}L'acceptez-vous？
 {322} rejoint votre équipe！
-{322} s'en va,{315}l'air triste...
+{322} s'en va, l'air triste...
 Vous avez battu {322}！
 Vous avez battu l'équipe DQM Joker 2{315}de {322}！
-Le {324} semble vouloir{315}rejoindre votre équipe. {315}L'acceptez-vous？
+Le {324} semble vouloir{315}rejoindre votre équipe.{315}L'acceptez-vous？
 
 Des données ont été reçues{315}depuis DQM Joker 2！
 La section {322} de la Bibliothèque{315}est désormais ouverte！
 Vous ne pouvez pas utiliser ceci{315}tant que l'enregistrement d'équipes favorites{315}à l'enclos des monstres n'est pas disponible.
-En plus de votre propre équipe, vous pouvez{315}partager une équipe enregistrée{315}dans vos combats souvenirs. {315}Voulez-vous la joindre à l'envoi？
+En plus de votre propre équipe, vous pouvez{315}partager une équipe enregistrée{315}dans vos combats souvenirs.{315}Voulez-vous la joindre à l'envoi？
 Veuillez sélectionner l'équipe des combats souvenirs{315}que vous souhaitez joindre à l'envoi.
 L'équipe de {322} va{315}être jointe à l'envoi.
 Vous ne pouvez pas partager l'équipe{315}d'un adversaire que vous n'avez jamais battu.
@@ -124,12 +124,12 @@ Terry, le dresseur légendaire,{315}approche！
 Cobi et Tara, les dresseurs légendaires,{315}approchent！
 Vous avez croisé l'équipe{315}de {324}, originaire de {322}！
 Un défi de {322}{315}commence！
-Une équipe de DQMJ2{315}approche！
+L'équipe {322} de DQMJ2{315}approche！
 Vous êtes la {322}e personne.
 Historique des dresseurs reçus
 Vous avez croisé {324},{315}dont l'origine n'est pas définie！
 Équipe
-Rang :
+Rang：
 ☆1
 ☆2
 ☆3

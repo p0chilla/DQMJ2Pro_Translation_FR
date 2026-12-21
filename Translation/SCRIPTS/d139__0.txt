@@ -272,15 +272,15 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42c20000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Ceci, jeune homme, est l'enclos des monstres！ Ça fait rêver, hein？{PAGE}"
+SAY "{VOICE=03}Ceci, jeune homme, est l'enclos des monstres！ Ça fait rêver, hein？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Les dresseurs peuvent y amener tous les monstres avec lesquels ils se sont alliés.{PAGE}"
+SAY "{VOICE=03}Les dresseurs peuvent y amener tous les monstres avec lesquels ils se sont alliés."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Tout vaisseau de dresseurs digne de ce nom est équipé d'un enclos de monstres.{PAGE}"
+SAY "{VOICE=03}Tout vaisseau de dresseurs digne de ce nom est équipé d'un enclos de monstres."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"
@@ -316,7 +316,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Eugène Étik"
-SAY "{VOICE=03}Cet ordinateur permet de faire entrer ou sortir des monstres de l'enclos.{PAGE}"
+SAY "{VOICE=03}Cet ordinateur permet de faire entrer ou sortir des monstres de l'enclos."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Eugène Étik"

@@ -475,7 +475,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42880000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Nom d'une clef à molette！ Ce ne serait pas notre petit passager clandestin？{PAGE}{WAIT}{CLEAR}Est-ce que c'est à ton intervention que je dois mon salut, fiston？"
+SAY "{VOICE=07}Aïe！ Ouille！ Quelle poisse！{BREAK}... Mais où suis-je donc！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -509,23 +509,23 @@ STORE 0x18 0x1 0x3f800000 0x2 0x428c0000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Dans ce cas, il est grand temps que j'arrête de t'appeler \"le clandestin\".{PAGE}"
+SAY "{VOICE=07}Nom d'une clef à molette！ Ce ne serait pas notre petit passager clandestin？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Je te suis redevable, fiston！ Ça ne fait plus aucun doute...{PAGE}{WAIT}{CLEAR}Tu es un vrai dresseur de monstres, maintenant！{PAGE}"
+SAY "{VOICE=07}Est-ce que c'est à ton intervention que je dois mon salut, fiston？"
+SYS_44 0x8 
+WAIT 0x10 0x2 0x41200000
+SETNAME "Bob Lattirail"
+SAY "{VOICE=07}Dans ce cas, il est grand temps que j'arrête de t'appeler \"le clandestin\"."
+SYS_44 0x8 
+WAIT 0x10 0x2 0x41200000
+SETNAME "Bob Lattirail"
+SAY "{VOICE=07}Je te suis redevable, fiston！ Ça ne fait plus aucun doute...{WAIT}{CLEAR}Tu es un vrai dresseur de monstres, maintenant！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
 SAY "{VOICE=07}La situation avait l'air désespérée, mais tu nous as redonné espoir！"
-SYS_44 0x8 
-WAIT 0x10 0x2 0x41200000
-SETNAME "Marc Héaut"
-SAY "{VOICE=07}Bob！ {E321}{NAME}！ La Déesse soit louée, vous êtes sains et saufs！{PAGE}"
-SYS_44 0x8 
-WAIT 0x10 0x2 0x41200000
-SETNAME "Marc Héaut"
-SAY "{VOICE=07}Je suis sincèrement désolé, Bob, mais quelque chose a retenu mon attenti..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -641,11 +641,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}... (gloups) C-Cette médaille！ L-Laissez-moi y jeter un œil..."
+SAY "{VOICE=07}Bob！ {E321}{NAME}！ La Déesse soit louée, vous êtes sains et saufs！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Aucun doute possible. Ce qui signifie que les légendes disent vrai. Je le SAVAIS！"
+SAY "{VOICE=07}Je suis sincèrement désolé, Bob, mais quelque chose a retenu mon attenti..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -698,7 +698,7 @@ SYS_54 0x8
 WAIT 0x10 0x2 0x40a00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Ce monstre géant m'a tout de suite fait penser à un passage que j'avais lu...{PAGE}"
+SAY "{VOICE=07}... (gloups) C-Cette médaille！ L-Laissez-moi y jeter un œil..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -758,7 +758,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42b40000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}D'après la légende, il existait autrefois un extraordinaire maître dresseur.{PAGE}{WAIT}{CLEAR}On dit qu'il était capable de soumettre les plus grands monstres...{PAGE}"
+SAY "{VOICE=07}Aucun doute possible. Ce qui signifie que les légendes disent vrai. Je le SAVAIS！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -830,7 +830,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a00000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Et le symbole qui figure sur cette médaille est celui de ce maître dresseur！{PAGE}"
+SAY "{VOICE=07}Ce monstre géant m'a tout de suite fait penser à un passage que j'avais lu..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40c00000
@@ -844,7 +844,7 @@ STORE 0x18 0x1 0x0 0x0 0x40c00000
 STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Vous ne voyez pas ce que ça veut dire！?{PAGE}{WAIT}{CLEAR}C'est sur cette île sacrée que vivait autrefois ce dresseur légendaire！"
+SAY "{VOICE=07}D'après la légende, il existait autrefois un extraordinaire maître dresseur.{WAIT}{CLEAR}On dit qu'il était capable de soumettre les plus grands monstres..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -893,8 +893,8 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40a00000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x40a00000
 SYS_42 0x8 
-SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Tu es en train de nous dire que tu veux continuer à explorer cet endroit！?{PAGE}{WAIT}{CLEAR}Tu n'as donc pas retenu la leçon, mon garçon？"
+SETNAME "Marc Héaut"
+SAY "{VOICE=07}Et le symbole qui figure sur cette médaille est celui de ce maître dresseur！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -956,7 +956,7 @@ SYS_54 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Bien sûr, vous avez raison. Je vais immédiatement retourner au vaisseau.{PAGE}"
+SAY "{VOICE=07}Vous ne voyez pas ce que ça veut dire！？{WAIT}{CLEAR}C'est sur cette île sacrée que vivait autrefois ce dresseur légendaire！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1001,8 +1001,8 @@ STORE 0x18 0x1 0x0 0x0 0x41000000
 STORE 0x18 0x1 0x3f800000 0x2 0x428c0000
 SYS_18 0x8 
 SYS_42 0x8 
-SETNAME "Marc Héaut"
-SAY "{VOICE=07}Je vous en prie, veillez sur cet objet comme sur la prunelle de vos yeux.{PAGE}{WAIT}{CLEAR}Il est d'une importance historique fondamentale."
+SETNAME "Bob Lattirail"
+SAY "{VOICE=07}Tu es en train de nous dire que tu veux continuer à explorer cet endroit！？{WAIT}{CLEAR}Tu n'as donc pas retenu la leçon, mon garçon？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1043,8 +1043,8 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42bc0000
 SYS_18 0x8 
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
-SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Oh et tant que je vous tiens, mes petites cervelles de moineaux...{PAGE}{WAIT}{CLEAR}... vous n'auriez pas vu d'autres passagers du vaisseau, par hasard？ "
+SETNAME "Marc Héaut"
+SAY "{VOICE=07}Bien sûr, vous avez raison. Je vais immédiatement retourner au vaisseau."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1085,7 +1085,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Je crains que non. Mais j'ai trouvé un passage pour rejoindre les plaines.{PAGE}"
+SAY "{VOICE=07}Je vous en prie, veillez sur cet objet comme sur la prunelle de vos yeux.{WAIT}{CLEAR}Il est d'une importance historique fondamentale."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1138,8 +1138,8 @@ STORE 0x18 0x1 0x40000000 0x2 0x41a00000
 SYS_02 0x8 
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
-SETNAME "Marc Héaut"
-SAY "{VOICE=07}Écoutez-moi attentivement. Je vais vous dire où il se trouve exactement..."
+SETNAME "Bob Lattirail"
+SAY "{VOICE=07}Oh et tant que je vous tiens, mes petites cervelles de moineaux...{WAIT}{CLEAR}... vous n'auriez pas vu d'autres passagers du vaisseau, par hasard？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1152,11 +1152,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42a40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Je n'ai vu personne, hélas. Mais j'ai{BREAK}découvert un passage qui mène à Prairia.{PAGE}"
+SAY "{VOICE=07}Je crains que non. Mais j'ai trouvé un passage pour rejoindre les plaines."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Marc Héaut"
-SAY "{VOICE=07}Laissez-moi vous indiquer l'endroit{BREAK}à tous les deux."
+SAY "{VOICE=07}Écoutez-moi attentivement. Je vais vous dire où il se trouve exactement..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -1184,7 +1184,7 @@ STORE 0x18 0x1 0x0 0x2 0x42780000
 SYS_A5 0x8 
 WAIT 0x10 0x2 0x42340000
 WAIT 0x10 0x2 0x41200000
-SAY "{COLOR=2}Rendez-vous sur la carte principale et la nouvelle région s'affichera！{PAGE}{WAIT}{CLEAR}Ensuite, vous pourrez utiliser la Téléportation pour y aller directement."
+SAY "{COLOR=2}Rendez-vous sur la carte principale et la nouvelle région s'affichera！{WAIT}{CLEAR}Ensuite, vous pourrez utiliser la Téléportation pour y aller directement."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

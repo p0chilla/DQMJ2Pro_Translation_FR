@@ -726,19 +726,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_26d8
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2770
 L_26d8:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2730
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2770
 L_2730:
 JMP_REL L_2738
 L_2738:
 JMP_ABS 0xc L_2744
 L_2744:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2770
 L_2770:
 WAIT 0x10 0x2 0x42340000
@@ -750,7 +750,7 @@ JMP_IFNOT 0xc L_2c5c
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40400000
 JMP_IFNOT 0xc L_293c
-SAY "{COLOR=2}Le minerai mystère est en fait un monstre qui en avait pris l'apparence！"
+SAY "{COLOR=2}Surprise！{BREAK}Le minerai mystère est en fait un monstre！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x3f800000
@@ -769,7 +769,7 @@ JMP_ABS 0xc L_2c50
 L_293c:
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40800000
 JMP_IFNOT 0xc L_2c50
-SAY "{COLOR=2}Le sac est en fait un monstre déguisé！"
+SAY "{COLOR=2}Surprise！{BREAK}Le sac est en fait un monstre déguisé！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x42c80000
@@ -825,19 +825,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_2d58
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2df0
 L_2d58:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2db0
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2df0
 L_2db0:
 JMP_REL L_2db8
 L_2db8:
 JMP_ABS 0xc L_2dc4
 L_2dc4:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2df0
 L_2df0:
 WAIT 0x10 0x2 0x42340000
@@ -1209,7 +1209,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f19999a
 SYS_54 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} et son équipe{BREAK}récupèrent toute leur vitalité."
+SAY "{COLOR=2}Toute l'équipe est guérie."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1220,7 +1220,7 @@ L_44b0:
 JMP_ABS 0xc L_44bc
 L_44bc:
 SYS_42 0x8 
-SAY "{COLOR=2}Pas de réaction.{PAGE}{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
+SAY "{COLOR=2}Pas de réaction.{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1331,7 +1331,7 @@ STORE 0x18 0x0 0x426c0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x426c0000 0x2 0x0
 JMP_IFNOT 0xc L_4c7c
 SYS_42 0x8 
-SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{PAGE}{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses.{PAGE}"
+SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
@@ -1364,13 +1364,13 @@ SYS_A4 0x8
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41400000
 JMP_IFNOT 0xc L_4fb4
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportation！"
+SAY "{COLOR=2}{NAME} apprend le sort Téléportation！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de rejoindre en un instant une zone déjà visitée.{PAGE}"
+SAY "{COLOR=2}Ce sort permet à {NAME} de se téléporter dans les régions déjà visitées！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Sauf en de rares endroits, elle s'utilise partout, grottes comprises."
+SAY "{COLOR=2}{NAME} peut l'utiliser presque partout, même dans les cavernes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1407,7 +1407,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} peut désormais utiliser le sort Soigner tous！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Ce sort de guérison lui permet de restaurer tous les PV de son équipe！"
+SAY "{COLOR=2}Cette aptitude lui permet de restaurer tous les PV de son équipe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1430,7 +1430,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Détectrésor！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés alentour."
+SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés aux alentours."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1447,10 +1447,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportaïaut！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！{PAGE}"
+SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne.{PAGE}"
+SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Si vous apercevez un téléportail,{BREAK}examinez-le donc sans attendre."
@@ -1474,10 +1474,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} obtient le Monstrequinque！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe.{PAGE}"
+SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Contient trois doses.{PAGE}{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
+SAY "{COLOR=2}Contient trois doses.{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3707,10 +3707,10 @@ JMP_IFNOT 0xc L_e450
 L_e300:
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}L'hôte indésirable a filé vers le sanctuaire{BREAK}au centre de l'île : le palais Blanc.{PAGE}"
+SAY "{VOICE=03}L'hôte indésirable a filé vers le sanctuaire au centre de l'île{WAIT}{CLEAR}le Palais Blanc."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Je vous en conjure, messire {NAME}.{BREAK}Avant que notre pouvoir ne s'éteigne...{PAGE}"
+SAY "{VOICE=03}Je vous en conjure, messire {NAME}.{BREAK}Avant que notre pouvoir ne s'éteigne..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Allez terrasser l'hôte indésirable qui{BREAK}apporte le malheur sur notre sanctuaire！"
@@ -3733,31 +3733,31 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f800000
 SYS_2A 0x8 
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Pour préparer le Soma du phénix qui{BREAK}guérira l'Incarnus, il me faut...{PAGE}"
+SAY "{VOICE=03}Pour préparer le Soma du phénix qui{BREAK}guérira l'Incarnus, il me faut..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}la Flamme du renouveau, la Larme de dragon{BREAK}et le Cristal du temps. Trois ingrédients.{PAGE}"
+SAY "{VOICE=03}la Flamme du renouveau, la Larme de dragon et le Cristal du temps.{WAIT}{CLEAR}Trois ingrédients."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Je vais de ce pas consulter les augures{BREAK}sur les monstres qui les détiennent...{PAGE}"
+SAY "{VOICE=03}Je vais de ce pas consulter les augures{BREAK}sur les monstres qui les détiennent..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Fiez-vous à mes visions pour les trouver{BREAK}et rapportez-les-moi un par un.{PAGE}"
+SAY "{VOICE=03}Fiez-vous à mes visions pour les trouver{BREAK}et rapportez-les-moi un par un."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Commençons par le monstre qui possède{BREAK}la Flamme du renouveau.{PAGE}"
+SAY "{VOICE=03}Commençons par le monstre qui possède{BREAK}la Flamme du renouveau."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...Hmmmmm！ Haaaaaah！！{PAGE}"
+SAY "{VOICE=03}...Hmmmmm！ Haaaaaah！！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...Hum. Est-ce là une queue？{BREAK}Je vois une queue d'un rouge ardent...{PAGE}"
+SAY "{VOICE=03}...Hum. Est-ce là une queue？{BREAK}Je vois une queue d'un rouge ardent..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Au-dessus des nuages... j'entends{BREAK}un hennissement furieux...！{PAGE}"
+SAY "{VOICE=03}Au-dessus des nuages... j'entends{BREAK}un hennissement furieux...！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Et il semble que certains portent la{BREAK}Flamme du renouveau, d'autres non...！{PAGE}"
+SAY "{VOICE=03}Et il semble que certains portent la{BREAK}Flamme du renouveau, d'autres non...！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Hum. Voilà tout ce que je puis voir.{BREAK}Le reste repose sur vous."
@@ -3772,7 +3772,7 @@ JMP_ABS 0xc L_e918
 L_e918:
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Oh, messire {NAME}.{BREAK}Avez-vous obtenu la Flamme du renouveau？{VOICE=09}"
+SAY "{VOICE=03}Oh, messire {NAME}.{WAIT}{CLEAR}Avez-vous obtenu la Flamme du renouveau？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_7A 0x8 
@@ -3784,13 +3784,13 @@ SYS_74 0x8
 STORE 0x18 0x0 0x42c00000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42c00000 0x2 0x0
 JMP_IFNOT 0xc L_ebb0
-SAY "{VOICE=03}Tiens？ Messire {NAME} ne possède{BREAK}pas encore la Flamme du renouveau.{PAGE}"
+SAY "{VOICE=03}Tiens？ Messire {NAME} ne possède{BREAK}pas encore la Flamme du renouveau."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Flamme du renouveau...{PAGE}"
+SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Flamme du renouveau..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...est un monstre à la queue d'un rouge{BREAK}ardent, qui hennit au-dessus des nuages.{PAGE}"
+SAY "{VOICE=03}...est un monstre à la queue d'un rouge{BREAK}ardent, qui hennit au-dessus des nuages."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Certains ne la portent pas, aussi{BREAK}persévérez jusqu'à l'obtenir."
@@ -3817,22 +3817,22 @@ STORE 0x18 0x1 0x3f800000 0x2 0xbf800000
 SYS_73 0x8 
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Oh, c'est bien la Flamme du renouveau！{BREAK}Je l'accepte avec gratitude.{PAGE}"
+SAY "{VOICE=03}Oh, c'est bien la Flamme du renouveau！{BREAK}Je l'accepte avec gratitude."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Passons maintenant au monstre qui{BREAK}possède la Larme de dragon.{PAGE}"
+SAY "{VOICE=03}Passons maintenant au monstre qui{BREAK}possède la Larme de dragon."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...Hmmmmm！ Haaaaaah！！{PAGE}"
+SAY "{VOICE=03}...Hmmmmm！ Haaaaaah！！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...Hum. Est-ce de l'eau？{BREAK}Je vois une vaste étendue d'eau...{PAGE}"
+SAY "{VOICE=03}...Hum. Est-ce de l'eau？{BREAK}Je vois une vaste étendue d'eau..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Hum, hum... une grotte d'Engloutîle.{PAGE}"
+SAY "{VOICE=03}Hum, hum... une grotte d'Engloutîle."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Et ceci... trois pattes？{BREAK}Je vois des pattes qui ondulent...！{PAGE}"
+SAY "{VOICE=03}Et ceci... trois pattes？{BREAK}Je vois des pattes qui ondulent...！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Hum. Voilà tout ce que je puis voir.{BREAK}Le reste repose sur vous."
@@ -3847,13 +3847,13 @@ JMP_REL L_ef4c
 L_ef4c:
 JMP_ABS 0xc L_ef58
 L_ef58:
-SAY "{VOICE=03}Ah, je vois. Je compte donc{BREAK}toujours sur vous.{PAGE}"
+SAY "{VOICE=03}Ah, je vois. Je compte donc{BREAK}toujours sur vous."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Flamme du renouveau...{PAGE}"
+SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Flamme du renouveau..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...est un monstre à la queue d'un rouge{BREAK}ardent, qui hennit au-dessus des nuages.{PAGE}"
+SAY "{VOICE=03}...est un monstre à la queue d'un rouge{BREAK}ardent, qui hennit au-dessus des nuages."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Certains ne la portent pas, aussi{BREAK}persévérez jusqu'à l'obtenir."
@@ -3882,13 +3882,13 @@ SYS_74 0x8
 STORE 0x18 0x0 0x42c00000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42c00000 0x2 0x0
 JMP_IFNOT 0xc L_f34c
-SAY "{VOICE=03}Tiens？ Messire {NAME} ne possède{BREAK}pas encore la Larme de dragon.{PAGE}"
+SAY "{VOICE=03}Tiens？ Messire {NAME} ne possède{BREAK}pas encore la Larme de dragon."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Larme de dragon...{PAGE}"
+SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Larme de dragon..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...est un monstre à trois pattes ondulantes,{BREAK}vivant dans une grotte d'Engloutîle."
+SAY "{VOICE=03}...est un monstre à trois pattes ondulantes,{WAIT}{CLEAR}vivant dans une grotte d'Engloutîle."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3912,19 +3912,19 @@ STORE 0x18 0x1 0x3f800000 0x2 0xbf800000
 SYS_73 0x8 
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Oh, c'est bien la Larme de dragon！{BREAK}Je l'accepte avec gratitude.{PAGE}"
+SAY "{VOICE=03}Oh, c'est bien la Larme de dragon！{BREAK}Je l'accepte avec gratitude."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Voyons enfin le monstre qui possède{BREAK}le Cristal du temps.{PAGE}"
+SAY "{VOICE=03}Voyons enfin le monstre qui possède{BREAK}le Cristal du temps."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...Hmmmmm！ Haaaaaah！！{PAGE}"
+SAY "{VOICE=03}...Hmmmmm！ Haaaaaah！！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...Je vois un labyrinthe sinistre.{BREAK}On dirait Ténébria.{PAGE}"
+SAY "{VOICE=03}...Je vois un labyrinthe sinistre.{BREAK}On dirait Ténébria."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Et dans les tréfonds de Ténébria,{BREAK}je vois un rouage qui s'agite...！{PAGE}"
+SAY "{VOICE=03}Et dans les tréfonds de Ténébria,{BREAK}je vois un rouage qui s'agite...！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Hum. Voilà tout ce que je puis voir.{BREAK}Le reste repose sur vous."
@@ -3939,13 +3939,13 @@ JMP_REL L_f6a8
 L_f6a8:
 JMP_ABS 0xc L_f6b4
 L_f6b4:
-SAY "{VOICE=03}Ah, je vois. Je compte donc{BREAK}toujours sur vous.{PAGE}"
+SAY "{VOICE=03}Ah, je vois. Je compte donc{BREAK}toujours sur vous."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Larme de dragon...{PAGE}"
+SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}la Larme de dragon..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}...est un monstre à trois pattes ondulantes,{BREAK}vivant dans une grotte d'Engloutîle."
+SAY "{VOICE=03}...est un monstre à trois pattes ondulantes,{WAIT}{CLEAR}vivant dans une grotte d'Engloutîle."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3969,10 +3969,10 @@ SYS_74 0x8
 STORE 0x18 0x0 0x42c00000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42c00000 0x2 0x0
 JMP_IFNOT 0xc L_fa34
-SAY "{VOICE=03}Tiens？ Messire {NAME} ne possède{BREAK}pas encore le Cristal du temps.{PAGE}"
+SAY "{VOICE=03}Tiens？ Messire {NAME} ne possède{BREAK}pas encore le Cristal du temps."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}le Cristal du temps...{PAGE}"
+SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}le Cristal du temps..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}...est un monstre muni de rouages, tapi{BREAK}dans les tréfonds de Ténébria."
@@ -4005,10 +4005,10 @@ STORE 0x18 0x1 0x3f800000 0x2 0x0
 SYS_2A 0x8 
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Oh, c'est bien le Cristal du temps！{BREAK}Je l'accepte avec gratitude.{PAGE}"
+SAY "{VOICE=03}Oh, c'est bien le Cristal du temps！{BREAK}Je l'accepte avec gratitude."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Parfait！ J'ai enfin réuni tous les{BREAK}ingrédients du Soma du phénix！{PAGE}"
+SAY "{VOICE=03}Parfait！ J'ai enfin réuni tous les{BREAK}ingrédients du Soma du phénix！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Préparons vite le mélange{BREAK}et faisons-le boire à l'Incarnus！"
@@ -4046,10 +4046,10 @@ JMP_REL L_fe80
 L_fe80:
 JMP_ABS 0xc L_fe8c
 L_fe8c:
-SAY "{VOICE=03}Ah, je vois. Je compte donc{BREAK}toujours sur vous.{PAGE}"
+SAY "{VOICE=03}Ah, je vois. Je compte donc{BREAK}toujours sur vous."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}le Cristal du temps...{PAGE}"
+SAY "{VOICE=03}D'après mes augures, celui qui détient{BREAK}le Cristal du temps..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}...est un monstre muni de rouages, tapi{BREAK}dans les tréfonds de Ténébria."
@@ -4107,16 +4107,16 @@ CMP_EQ 0x18 0x0 0x42b40000 0x2 0x0
 JMP_IFNOT 0xc L_10444
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}La mission de l'Incarnus est de sceller les{BREAK}démons en refermant la porte des ténèbres.{PAGE}"
+SAY "{VOICE=03}La mission de l'Incarnus est de sceller les{BREAK}démons en refermant la porte des ténèbres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Et celui qui en a profité pour s'enfuir{BREAK}de là, c'est l'hôte indésirable... Hyurde.{PAGE}"
+SAY "{VOICE=03}Et celui qui en a profité pour s'enfuir{BREAK}de là, c'est l'hôte indésirable... Hyurde."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Pfff... Cela dit, plus que jamais,{BREAK}mon corps refuse de m'obéir...{PAGE}"
+SAY "{VOICE=03}Pfff... Cela dit, plus que jamais,{BREAK}mon corps refuse de m'obéir..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}C'est la preuve que ce Hyurde continue{BREAK}de souiller notre sanctuaire...{PAGE}"
+SAY "{VOICE=03}C'est la preuve que ce Hyurde continue{BREAK}de souiller notre sanctuaire..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Messire {NAME}, je compte sur vous.{BREAK}Abattez-le avant qu'il ne soit trop tard."
@@ -4134,10 +4134,10 @@ JMP_ABS 0xc L_10458
 L_10458:
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Pfff... Cela dit, plus que jamais,{BREAK}mon corps refuse de m'obéir...{PAGE}"
+SAY "{VOICE=03}Pfff... Cela dit, plus que jamais,{BREAK}mon corps refuse de m'obéir..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}C'est la preuve que ce Hyurde continue{BREAK}de souiller notre sanctuaire...{PAGE}"
+SAY "{VOICE=03}C'est la preuve que ce Hyurde continue{BREAK}de souiller notre sanctuaire..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Messire {NAME}, je compte sur vous.{BREAK}Abattez-le avant qu'il ne soit trop tard."
@@ -4193,13 +4193,13 @@ CMP_EQ 0x18 0x0 0x42b40000 0x2 0x0
 JMP_IFNOT 0xc L_10a44
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Messire {NAME}.{BREAK}Prenez bien soin de Tiko.{PAGE}"
+SAY "{VOICE=03}Messire {NAME}.{BREAK}Prenez bien soin de Tiko."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Si vous la soumettez à la synthèse,{BREAK}elle disparaîtra : soyez très prudent.{PAGE}"
+SAY "{VOICE=03}Si vous la soumettez à la synthèse,{BREAK}elle disparaîtra： soyez très prudent."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Et si vous montiez donc sur le toit{BREAK}du palais Blanc？{PAGE}"
+SAY "{VOICE=03}Et si vous montiez donc sur le toit{BREAK}du Palais Blanc？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Les Combats en série et l'Arène des{BREAK}dresseurs suprêmes seront prêts sous peu."
@@ -4214,10 +4214,10 @@ JMP_ABS 0xc L_10a58
 L_10a58:
 SYS_42 0x8 
 SETNAME "Ancien"
-SAY "{VOICE=03}Messire {NAME}.{BREAK}Prenez bien soin de Tiko.{PAGE}"
+SAY "{VOICE=03}Messire {NAME}.{BREAK}Prenez bien soin de Tiko."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Si vous la soumettez à la synthèse,{BREAK}elle disparaîtra : soyez très prudent."
+SAY "{VOICE=03}Si vous la soumettez à la synthèse,{BREAK}elle disparaîtra： soyez très prudent."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4233,13 +4233,13 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x40000000
 JMP_IFNOT 0xc L_10cdc
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Pas question de perdre contre Kukri,{BREAK}qui se pâme en soupirant \"Ohhh, Lionyx\"！{PAGE}"
+SAY "{VOICE=08}\"Lionyxeau\" a l'air si fort...{WAIT}{CLEAR}Mais pas question de perdre contre Kukri！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Allez, en route, {NAME}！{BREAK}Cap sur le sanctuaire de l'hôte indésirable！{PAGE}"
+SAY "{VOICE=08}Allez, en route, {NAME}！{WAIT}{CLEAR}Cap sur le sanctuaire de l'hôte indésirable！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}D'abord, quitte la ville par le passage sud.{BREAK}Je t'indiquerai la route là-bas！"
+SAY "{VOICE=08}D'abord, quitte la ville par le passage sud.{WAIT}{CLEAR}Je t'indiquerai la route là-bas！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4249,10 +4249,10 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x40800000
 JMP_IFNOT 0xc L_10e50
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Allez, en route, {NAME}！{BREAK}Cap sur le sanctuaire de l'hôte indésirable！{PAGE}"
+SAY "{VOICE=08}Allez, en route, {NAME}！{WAIT}{CLEAR}Cap sur le sanctuaire de l'hôte indésirable！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}En sautant d'îlot en îlot et en montant{BREAK}toujours, on atteindra le sanctuaire.{PAGE}"
+SAY "{VOICE=08}En sautant d'îlot en îlot et en montant{BREAK}toujours, on atteindra le sanctuaire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Pour commencer, suis le passage{BREAK}juste à la sortie de la ville."
@@ -4265,10 +4265,10 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x40c00000
 JMP_IFNOT 0xc L_10fa8
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Laisser tomber quelqu'un d'aussi éminent{BREAK}que l'Incarnus... Kukri est vraiment bête.{PAGE}"
+SAY "{VOICE=08}Laisser tomber quelqu'un d'aussi éminent{BREAK}que l'Incarnus... Kukri est vraiment bête."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Bon, mettons de côté la poursuite{BREAK}de l'hôte indésirable pour l'instant...{PAGE}"
+SAY "{VOICE=08}Bon, mettons de côté la poursuite{BREAK}de l'hôte indésirable pour l'instant..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Concentrons-nous d'abord{BREAK}sur la guérison de l'Incarnus！"
@@ -4281,10 +4281,10 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x40e00000
 JMP_IFNOT 0xc L_1110c
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Dresseur de monstres, c'est la première{BREAK}fois que j'entends ce mot...{PAGE}"
+SAY "{VOICE=08}Dresseur de monstres, c'est la première{BREAK}fois que j'entends ce mot..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Mais être celui sur qui l'Incarnus compte,{BREAK}c'est énorme, {NAME}！？{PAGE}"
+SAY "{VOICE=08}Mais être celui sur qui l'Incarnus compte,{BREAK}c'est énorme, {NAME}！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Mon flair ne m'avait pas trompée！{BREAK}Allez, direction la barrière！"
@@ -4297,10 +4297,10 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x41000000
 JMP_IFNOT 0xc L_11268
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Grâce à l'Incarnus, on a réussi{BREAK}à percer la barrière.{PAGE}"
+SAY "{VOICE=08}Grâce à l'Incarnus, on a réussi{BREAK}à percer la barrière."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Filons vite au palais Blanc, le sanctuaire{BREAK}où se trouve le Seigneur Hyurde.{PAGE}"
+SAY "{VOICE=08}Filons vite au Palais Blanc, le sanctuaire{BREAK}où se trouve le Seigneur Hyurde."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Lionyx est parti devant, mais{BREAK}on va vite le rattraper！"
@@ -4324,7 +4324,7 @@ JMP_IFNOT 0xc L_113f0
 L_11304:
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}On a fini par atteindre le palais Blanc,{BREAK}notre sanctuaire.{PAGE}"
+SAY "{VOICE=08}On a fini par atteindre le Palais Blanc,{BREAK}notre sanctuaire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Il ne reste que le combat décisif contre{BREAK}Hyurde！ Un dernier effort, {NAME}！"
@@ -4342,16 +4342,16 @@ CMP_EQ 0x18 0x0 0x42b40000 0x2 0x0
 JMP_IFNOT 0xc L_116a0
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Ah！ Te voilà de retour, {NAME}！{BREAK}Tout le monde t'attendait！{PAGE}"
+SAY "{VOICE=08}Ah！ Te voilà de retour, {NAME}！{BREAK}Tout le monde t'attendait！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Comme tu as battu Hyurde,{BREAK}j'ai gagné mon pari contre Kukri！{PAGE}"
+SAY "{VOICE=08}Comme tu as battu Hyurde,{BREAK}j'ai gagné mon pari contre Kukri！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Quand je t'ai recruté à la surface,{BREAK}je me demandais ce que ça donnerait...{PAGE}"
+SAY "{VOICE=08}Quand je t'ai recruté à la surface,{BREAK}je me demandais ce que ça donnerait..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Tu es vraiment fort, ça m'a épatée！{BREAK}Merci pour tout, {NAME}！{PAGE}"
+SAY "{VOICE=08}Tu es vraiment fort, ça m'a épatée！{BREAK}Merci pour tout, {NAME}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Allez, va parler à l'Ancien.{BREAK}Il a sûrement une récompense pour toi."
@@ -4369,10 +4369,10 @@ JMP_ABS 0xc L_116b4
 L_116b4:
 SYS_42 0x8 
 SETNAME "Tiko"
-SAY "{VOICE=08}Quand je t'ai recruté à la surface,{BREAK}je me demandais ce que ça donnerait...{PAGE}"
+SAY "{VOICE=08}Quand je t'ai recruté à la surface,{BREAK}je me demandais ce que ça donnerait..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Tu es vraiment fort, ça m'a épatée！{BREAK}Merci pour tout, {NAME}！{PAGE}"
+SAY "{VOICE=08}Tu es vraiment fort, ça m'a épatée！{BREAK}Merci pour tout, {NAME}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Allez, va parler à l'Ancien.{BREAK}Il a sûrement une récompense pour toi."
@@ -4443,7 +4443,7 @@ JMP_REL L_11c18
 L_11c18:
 JMP_ABS 0xc L_11c24
 L_11c24:
-SAY "{VOICE=08}...Ah！ Ta réponse me fait plaisir, mais{BREAK}l'enclos des monstres est plein, on dirait.{PAGE}"
+SAY "{VOICE=08}...Ah！ Ta réponse me fait plaisir, mais{BREAK}l'enclos des monstres est plein, on dirait."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Reviens quand tu auras fait de la place.{BREAK}Je t'attendrai ici！"
@@ -4477,13 +4477,13 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x40e00000
 JMP_IFNOT 0xc L_11f64
 SYS_42 0x8 
 SETNAME "Incarnus"
-SAY "{VOICE=07}Avant de partir pour la terre des monstres,{BREAK}j'ai voyagé avec un être ayant ton regard.{PAGE}"
+SAY "{VOICE=07}Avant de partir pour la terre des monstres,{WAIT}{CLEAR}j'ai voyagé avec un être ayant ton regard."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Aussi le sais-je : tu es{BREAK}un dresseur de monstres accompli...{PAGE}"
+SAY "{VOICE=07}Aussi le sais-je： tu es{BREAK}un dresseur de monstres accompli..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Allons, gagnons la barrière dressée par{BREAK}Hyurde. Tel que je suis, je puis la briser."
+SAY "{VOICE=07}Allons, gagnons la barrière dressée par Hyurde.{WAIT}{CLEAR}J'ai la force de la briser à présent."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4497,10 +4497,10 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x41e00000
 JMP_IFNOT 0xc L_120f4
 SYS_42 0x8 
 SETNAME "Kukri"
-SAY "{VOICE=08}Dire que tu as vraiment terrassé{BREAK}ce singe monstrueux...{PAGE}"
+SAY "{VOICE=08}Dire que tu as vraiment terrassé{BREAK}ce singe monstrueux..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Du coup, moi qui ai flairé le danger et{BREAK}pris la fuite, j'ai l'air bien bête！{PAGE}"
+SAY "{VOICE=08}Du coup, moi qui ai flairé le danger et{BREAK}pris la fuite, j'ai l'air bien bête！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}...De toute façon, c'est Tiko qui{BREAK}sera la prochaine Ancienne. Pfff..."
@@ -4513,7 +4513,7 @@ CMP_EQ 0x18 0x0 0x42a60000 0x2 0x41e80000
 JMP_IFNOT 0xc L_12214
 SYS_42 0x8 
 SETNAME "Kukri"
-SAY "{VOICE=08}Quoi！？ Si Tiko ne devient pas Ancienne,{BREAK}c'est moi le suivant sur la liste, non！？{PAGE}"
+SAY "{VOICE=08}Quoi！？ Si Tiko ne devient pas Ancienne,{BREAK}c'est moi le suivant sur la liste, non！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Moi qui comptais faire trimer tout le{BREAK}monde... Cet Ancien a la tête bien dure！"
@@ -4579,10 +4579,10 @@ SYS_49 0x8
 STORE 0x18 0x1 0x0 0x2 0x41200000
 SYS_AD 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Un livre intitulé \"Grand traité des potions{BREAK}mystiques\". {NAME} le prend et le lit.{PAGE}"
+SAY "{COLOR=2}Un livre intitulé \"Grand traité des potions{BREAK}mystiques\". {NAME} le prend et le lit."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}...Mais c'était bien trop ardu :{BREAK}{NAME} n'y a rien compris du tout..."
+SAY "{COLOR=2}Mais {NAME} ne sait pas lire cette ancienne écriture."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4595,16 +4595,16 @@ SYS_49 0x8
 STORE 0x18 0x1 0x0 0x2 0x41300000
 SYS_AD 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Un livre intitulé \"L'Arbre berceau\".{BREAK}{NAME} le prend et le lit.{PAGE}"
+SAY "{COLOR=2}Un livre intitulé \"L'Arbre berceau\".{BREAK}{NAME} le prend et le lit."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Quelque part en ce monde s'élevait un arbre{BREAK}immense, enveloppant tout avec douceur...\"{PAGE}"
+SAY "{COLOR=2}\"Quelque part en ce monde s'élevait un arbre{WAIT}{CLEAR}immense, enveloppant tout avec douceur...\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Les gens bâtirent leur pays tout contre{BREAK}lui et y vécurent dans l'abondance.\"{PAGE}"
+SAY "{COLOR=2}\"Les gens bâtirent leur pays tout contre{BREAK}lui et y vécurent dans l'abondance.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Et dans cet arbre doux comme un berceau,{BREAK}dit-on, naquirent d'innombrables vies.\""
+SAY "{COLOR=2}\"Et dans cet arbre doux comme un berceau,{WAIT}{CLEAR}dit-on, naquirent d'innombrables vies.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4617,15 +4617,15 @@ SYS_49 0x8
 STORE 0x18 0x1 0x0 0x2 0x41400000
 SYS_AD 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}Un livre intitulé \"Journal de synthèse de{BREAK}l'Ancien\". {NAME} le prend et le lit.{PAGE}"
+SAY "{COLOR=2}Un livre intitulé \"Journal de synthèse de{BREAK}l'Ancien\". {NAME} le prend et le lit."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Ces derniers temps, ma mémoire{BREAK}me joue de bien vilains tours.\"{PAGE}"
+SAY "{COLOR=2}\"Ces derniers temps, ma mémoire{BREAK}me joue de bien vilains tours.\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 CMP_LT 0x18 0x0 0x42a60000 0x2 0x41e00000
 JMP_IFNOT 0xc L_12968
-SAY "{COLOR=2}\"Que donne donc la synthèse d'un encorneur{BREAK}et d'un général Mandragore, déjà...？\""
+SAY "{COLOR=2}\"Que donne donc la synthèse d'un encorneur{WAIT}{CLEAR}et d'un général Mandragore, déjà...？\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_12ab8
@@ -4634,13 +4634,13 @@ JMP_REL L_12970
 L_12970:
 JMP_ABS 0xc L_1297c
 L_1297c:
-SAY "{COLOR=2}\"Que donne donc la synthèse d'un encorneur{BREAK}et d'un général Mandragore, déjà...？\"{PAGE}"
+SAY "{COLOR=2}\"Que donne donc la synthèse d'un encorneur{WAIT}{CLEAR}et d'un général Mandragore, déjà...？\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"Pire encore, j'ai aussi oublié le résultat{BREAK}d'un hyperanémox et d'un noirdaigle！\"{PAGE}"
+SAY "{COLOR=2}\"Pire encore, j'ai aussi oublié le résultat{BREAK}d'un hyperanémox et d'un noirdaigle！\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}\"J'avais l'impression que ça donnait quelque{BREAK}chose d'inouï... Je perds la tête...\""
+SAY "{COLOR=2}\"J'avais l'impression que ça donnait quelque{WAIT}{CLEAR}chose d'inouï... Je perds la tête...\""
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_12ab8

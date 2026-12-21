@@ -109,7 +109,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Dire que c'est toi qui voles à mon secours！ Je suis fier de toi, le bleu！{PAGE}"
+SAY "{VOICE=07}Dire que c'est toi qui voles à mon secours！ Je suis fier de toi, le bleu！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41f80000
@@ -118,11 +118,11 @@ STORE 0x18 0x1 0x0 0x2 0x41f80000
 SYS_14 0x8 
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Laisse-moi te regarder... Mince alors！{BREAK}Tu as l'air d'être un autre homme！{PAGE}"
+SAY "{VOICE=07}Laisse-moi te regarder... Mince alors！{BREAK}Tu as l'air d'être un autre homme！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}On dirait un vrai dresseur de monstres{BREAK}pro！ Je ne t'arrive pas à la cheville！{PAGE}"
+SAY "{VOICE=07}Tu as dû livrer de sacrés combats."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41a00000
@@ -156,7 +156,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41200000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x40a00000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Et les autres passagers？ Qui a disparu？ Qui manque à l'appel？{PAGE}{WAIT}{CLEAR}Je veux un rapport complet de la situation sur-le-champ！"
+SAY "{VOICE=07}Et les autres passagers？ Qui a disparu？ Qui manque à l'appel？{WAIT}{CLEAR}Je veux un rapport complet de la situation sur-le-champ！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -176,15 +176,15 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}... Voilà qui me rassure. Donc à part nous et Bétanie, tout le monde est à la base.{PAGE}"
+SAY "{VOICE=07}... Voilà qui me rassure. Donc à part nous et Bétanie, tout le monde est à la base."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Quand l'Albatros a fait le grand plongeon, j'ai fini à la baille.{PAGE}{WAIT}{CLEAR}Il ne me restait plus qu'à regagner la rive à la nage.{PAGE}"
+SAY "{VOICE=07}Quand l'Albatros a fait le grand plongeon, j'ai fini à la baille.{WAIT}{CLEAR}Il ne me restait plus qu'à regagner la rive à la nage."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Je me suis retrouvé en territoire hostile, sans connaître ma position...{PAGE}"
+SAY "{VOICE=07}Je me suis retrouvé en territoire hostile, sans connaître ma position..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
@@ -206,7 +206,7 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Mais je dois dire que je suis impressionné que tu aies trouvé cet endroit, le bleu."
+SAY "{VOICE=07}Mais je dois dire que je suis impressionné{BREAK}que tu aies trouvé cet endroit, le bleu."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -231,19 +231,19 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}... Hein！? Je ne suis pas sûr de bien comprendre.{PAGE}{WAIT}{CLEAR}... Un Championnat des Dresseurs organisé par des taupes！?{PAGE}{WAIT}{CLEAR}... Un oiseau géant au sommet de ces falaises！?{PAGE}"
+SAY "{VOICE=07}... Hein！？ Je ne suis pas sûr de bien comprendre.{WAIT}{CLEAR}... Un Championnat des Dresseurs organisé par des taupes！？{WAIT}{CLEAR}... Un oiseau géant au sommet de ces falaises！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}J'ai un peu de mal à te suivre, le bleu.{PAGE}"
+SAY "{VOICE=07}J'ai un peu de mal à te suivre, le bleu."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Dire que c'est toi qui voles à mon secours！ Je suis fier de toi, le bleu！{PAGE}"
+SAY "{VOICE=07}Alors pour résumer,{WAIT}{CLEAR}tu es venu ici pour trouver un oiseau légendaire, c'est ça？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Laisse-moi te regarder... Mince alors！ Tu as l'air d'être un autre homme！{PAGE}{WAIT}{CLEAR}Tu as dû livrer de sacrés combats.{PAGE}"
+SAY "{VOICE=07}... Qu'est-ce que...！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -284,13 +284,13 @@ SYS_8C 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Et les autres passagers？ Qui a disparu？ Qui manque à l'appel？{PAGE}{WAIT}{CLEAR}Je veux un rapport complet de la situation sur-le-champ！"
+SAY "{VOICE=07}Tu es toujours vivant！？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
-SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}... Voilà qui me rassure. Donc à part nous et Bétanie, tout le monde est à la base.{PAGE}"
+SETNAME "Jamirus"
+SAY "{VOICE=07}Ah, je vois. Donc vous êtes à la recherche de cet oiseau géant..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -334,8 +334,8 @@ STORE 0x18 0x1 0x40400000 0x2 0x0
 SYS_1E 0x8 
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
-SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Quand l'Albatros a fait le grand plongeon, j'ai fini à la baille.{PAGE}{WAIT}{CLEAR}Il ne me restait plus qu'à regagner la rive à la nage.{PAGE}"
+SETNAME "Jamirus"
+SAY "{VOICE=07}Eh bien, bonne chance à vous... Ha ha ha！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -427,7 +427,7 @@ SYS_18 0x8
 STORE 0x18 0x0 0x40a00000 0x2 0x3f800000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Je me suis retrouvé en territoire hostile, sans connaître ma position...{PAGE}"
+SAY "{VOICE=07}Une seconde！ Qu'est-ce que tu entends par là！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x40400000
@@ -435,7 +435,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42c80000
 SYS_1F 0x8 
 WAIT 0x10 0x2 0x41a00000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Puis j'ai entendu Bétanie crier et là, j'ai su que ma mission était de la protéger."
+SAY "{VOICE=07}Bon sang！ Il s'est échappé..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -482,7 +482,7 @@ STORE 0x18 0x0 0x3f800000 0x2 0x3f800000
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Mais je dois dire que je suis impressionné que tu aies trouvé cet endroit, le bleu."
+SAY "{VOICE=07}Pourquoi tu me regardes comme ça, le bleu？{WAIT}{CLEAR}J'ai encore des miettes dans la barbe？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -502,7 +502,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}... Hein！? Je ne suis pas sûr de bien comprendre.{PAGE}{WAIT}{CLEAR}... Un Championnat des Dresseurs organisé par des taupes！?{PAGE}{WAIT}{CLEAR}... Un oiseau géant au sommet de ces falaises！?{PAGE}"
+SAY "{VOICE=07}Tu dis que tu as vu mon FANTÔME！？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x0
@@ -513,7 +513,7 @@ STORE 0x18 0x1 0x0 0x0 0x0
 STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}J'ai un peu de mal à te suivre, le bleu.{PAGE}"
+SAY "{VOICE=07}Ha！ Tu t'es emmêlé les pinceaux. Le capitaine Eliès Hoess est bien vivant！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -544,15 +544,15 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Alors pour résumer, tu es venu ici pour trouver un oiseau important, c'est ça？{PAGE}"
+SAY "{VOICE=07}Bon, assez d'histoires de fantômes.{WAIT}{CLEAR}Mettons-nous plutôt à la recherche de Bétanie."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}... Qu'est-ce que...!?"
+SAY "{VOICE=07}On a chassé cette cervelle d'oiseau et Bétanie sait se débrouiller seule, mais..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Tu es toujours vivant！?"
+SAY "{VOICE=07}Eliès Hoess n'abandonne jamais ses compagnons sur le champ de bataille！{WAIT}{CLEAR}Il faut la retrouver aussi vite que possible！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x0
@@ -562,8 +562,8 @@ WAIT 0x10 0x2 0x422c0000
 STORE 0x18 0x1 0x0 0x0 0x0
 STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
-SETNAME "Jamirus"
-SAY "{VOICE=07}Ah, je vois. Donc vous êtes à la recherche de cet oiseau géant..."
+SETNAME "Capitaine Eliès Hoess"
+SAY "{VOICE=07}Mais c'est un territoire inconnu. Qui sait quels dangers nous attendent？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

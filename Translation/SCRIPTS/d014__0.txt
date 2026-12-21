@@ -59,27 +59,27 @@ SYS_1F 0x8
 WAIT 0x10 0x2 0x43200000
 SYS_42 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Allez, fiston！ Voyons si tu peux suivre le rythme de ce bon vieux Bob. En avant！{PAGE}"
+SAY "{VOICE=07}Écoute bien, fiston. C'est à toi de retrouver les passagers disparus."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Si tes petites bestioles sont fatiguées ou en piteux état, retourne au vaisseau.{PAGE}{WAIT}{CLEAR}On les remettra sur pied！"
+SAY "{VOICE=07}Tu vas devoir devenir un vrai pro！ Un vrai dresseur de monstres！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}À partir d'ici, ça va grouiller de{BREAK}monstres que tu n'as encore jamais vus.{PAGE}"
+SAY "{VOICE=07}À partir d'ici, ça va grouiller de{BREAK}monstres que tu n'as encore jamais vus."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Il y en aura même de si puissants que{BREAK}ça en paraîtra presque injuste...{PAGE}"
+SAY "{VOICE=07}Des plus puissants que tout{BREAK}ce que tu peux imaginer！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Mais écoute-moi bien！{BREAK}Ne te laisse jamais abattre！{PAGE}"
+SAY "{VOICE=07}Mais écoute-moi bien！{BREAK}Ne te laisse jamais abattre！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}La route pour devenir un professionnel{BREAK}n'est pas une partie de plaisir！ Compris？{PAGE}"
+SAY "{VOICE=07}La route pour devenir un pro{BREAK}n'est pas une partie de plaisir！ Compris？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x3f800000
@@ -90,11 +90,11 @@ STORE 0x18 0x1 0x0 0x0 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x2 0x428c0000
 SYS_18 0x8 
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Allez, fiston！ Voyons si tu peux suivre le rythme de ce bon vieux Bob. En avant！{PAGE}"
+SAY "{VOICE=07}Allez, fiston！ Voyons si tu peux suivre le rythme de ce bon vieux Bob. En avant！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Bob Lattirail"
-SAY "{VOICE=07}Si tes petites bestioles sont fatiguées ou en piteux état, retourne au vaisseau.{PAGE}{WAIT}{CLEAR}On les remettra sur pied！"
+SAY "{VOICE=07}Si tes petites bestioles sont fatiguées ou en piteux état, retourne au vaisseau.{WAIT}{CLEAR}On les remettra sur pied！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000

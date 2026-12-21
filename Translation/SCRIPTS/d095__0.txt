@@ -69,7 +69,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}... Graaar！ Quelle performance extraordinaire！{PAGE}"
+SAY "{VOICE=07}... Graaar！ Quelle performance extraordinaire！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -92,7 +92,7 @@ STORE 0x18 0x1 0x0 0x2 0x41200000
 SYS_A7 0x8 
 SYS_AC 0x8 
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} obtient{BREAK}la plaque du Dieu guerrier！"
+SAY "{COLOR=2}{NAME} obtient{BREAK}la Plaque du Dieu guerrier！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -130,11 +130,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}J'ai mesuré l'étendue de ta puissance. Mmm... Peut-être que tu es prêt...{PAGE}"
+SAY "{VOICE=07}J'ai mesuré l'étendue de ta puissance. Mmm... Peut-être que tu es prêt..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}... Écoute-moi, {NAME}. J'ai une requête à te soumettre.{PAGE}"
+SAY "{VOICE=07}... Écoute-moi, {NAME}. J'ai une requête à te soumettre."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -154,11 +154,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}C'est mon vœu le plus cher... cet être ignoble qui a corrompu mon âme...{PAGE}"
+SAY "{VOICE=07}C'est mon vœu le plus cher... cet être ignoble qui a corrompu mon âme..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}... son nom est Rigor Mortex. Je veux que tu le détruises une bonne fois pour toutes.{PAGE}"
+SAY "{VOICE=07}... son nom est Rigor Mortex. Je veux que tu le détruises une bonne fois pour toutes."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -180,19 +180,19 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43480000
 SYS_17 0x8 
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Rigor Mortex est une arme que des humains imprudents ont créée pour me surpasser.{PAGE}"
+SAY "{VOICE=07}Rigor Mortex est une arme que des humains imprudents ont créée pour me surpasser."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Mais les humains ont perdu le contrôle de leur création, au prix de nombreuses vies.{PAGE}"
+SAY "{VOICE=07}Mais les humains ont perdu le contrôle de leur création, au prix de nombreuses vies."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Rigor Mortex a créé son propre royaume magique. C'est là qu'il rôde...{PAGE}{WAIT}{CLEAR}... et qu'il panse les blessures que je lui ai infligées.{PAGE}"
+SAY "{VOICE=07}Rigor Mortex a créé son propre royaume magique. C'est là qu'il rôde...{WAIT}{CLEAR}... et qu'il panse les blessures que je lui ai infligées."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
-SAY "{VOICE=07}Si nous le laissons à ses plans démoniaques, il reviendra sûrement.{PAGE}"
+SAY "{VOICE=07}Si nous le laissons à ses plans démoniaques, il reviendra sûrement."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"
@@ -401,7 +401,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42700000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Au-delà de cette porte se trouve le monde obscur et tordu dans lequel il rôde.{PAGE}"
+SAY "{VOICE=07}Au-delà de cette porte se trouve le monde obscur et tordu dans lequel il rôde."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -419,7 +419,7 @@ SYS_17 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Lionyx"
-SAY "{VOICE=07}Je t'en supplie. Rassemble tout ton courage et détruis Rigor Mortex.{PAGE}"
+SAY "{VOICE=07}Je t'en supplie. Rassemble tout ton courage et détruis Rigor Mortex."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Lionyx"

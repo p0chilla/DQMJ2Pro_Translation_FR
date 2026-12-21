@@ -55,7 +55,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x42200000
 SYS_42 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Si vous ne faites rien, ce sanguini vache va se faire dévorer.{PAGE}"
+SAY "{VOICE=03}Serait-ce possible？ Cet humble sanguini vache..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SPAWN 0x10 L_11fc
@@ -81,16 +81,16 @@ STORE 0x18 0x1 0x0 0x2 0x41300000
 STORE 0x18 0x1 0x3f800000 0x2 0x41200000
 SYS_17 0x8 
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Vous devez l'aider！ Vous devez affronter Lionyx！"
+SAY "{VOICE=03}Ah...！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}L'Être suprême doit s'incliner devant votre puissance...{PAGE}"
+SAY "{VOICE=03}C-C'est inquiétant. La puissance du mal est trop forte..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}... ce n'est qu'à cette condition que tous les mystères de l'île seront éclaircis！{PAGE}"
+SAY "{VOICE=03}Je ne peux plus rester ici sous cette forme..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -127,11 +127,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42be0000
 SYS_18 0x8 
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Vous êtes notre dernier espoir, {NAME}...{PAGE}{WAIT}{CLEAR}... notre ultime tentative...{BREAK}Ne nous décevez pas."
+SAY "{VOICE=03}{NAME}, si vous ne faites rien, ce sanguini vache va se faire dévorer."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Vous devez aider le sanguini vache！{BREAK}Vous devez affronter Lionyx...！{PAGE}"
+SAY "{VOICE=03}Vous devez l'aider！ Vous devez affronter Lionyx！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x0 0x41100000 0x2 0x3f800000
@@ -141,17 +141,17 @@ SPAWN 0x10 L_1418
 DATA 0x00000004
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Lorsque votre puissance... aura fait{BREAK}s'incliner... l'Être suprême...{PAGE}"
+SAY "{VOICE=03}Lorsque votre puissance... aura fait{BREAK}s'incliner... l'Être suprême..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}... tous les mystères... seront alors...{BREAK}éclaircis...！{PAGE}"
+SAY "{VOICE=03}seulement à ce moment précis...{WAIT}{CLEAR}tous les mystères de l'île seront éclaircis！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Mynos l'Ancien"
-SAY "{VOICE=03}Vous... êtes... notre dernier... espoir......{BREAK}Je compte... sur vous... {NAME}...！"
+SAY "{VOICE=03}Vous êtes notre dernier espoir, {NAME}...{WAIT}{CLEAR}... notre ultime tentative...{BREAK}Ne nous décevez pas."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x3f800000
 STORE 0x18 0x1 0x0 0x2 0x433a0000

@@ -734,19 +734,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_26d8
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2770
 L_26d8:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2730
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2770
 L_2730:
 JMP_REL L_2738
 L_2738:
 JMP_ABS 0xc L_2744
 L_2744:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2770
 L_2770:
 WAIT 0x10 0x2 0x42340000
@@ -758,7 +758,7 @@ JMP_IFNOT 0xc L_2c5c
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40400000
 JMP_IFNOT 0xc L_293c
-SAY "{COLOR=2}Le minerai mystère est en fait un monstre qui en avait pris l'apparence！"
+SAY "{COLOR=2}Surprise！{BREAK}Le minerai mystère est en fait un monstre！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x3f800000
@@ -777,7 +777,7 @@ JMP_ABS 0xc L_2c50
 L_293c:
 CMP_EQ 0x18 0x0 0x42400000 0x2 0x40800000
 JMP_IFNOT 0xc L_2c50
-SAY "{COLOR=2}Le sac est en fait un monstre déguisé！"
+SAY "{COLOR=2}Surprise！{BREAK}Le sac est en fait un monstre déguisé！"
 WAIT 0x10 0x2 0x42340000
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x42c80000
@@ -833,19 +833,19 @@ SYS_55 0x8
 SYS_42 0x8 
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43360000
 JMP_IFNOT 0xc L_2d58
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{232}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Moins！"
 JMP_ABS 0xc L_2df0
 L_2d58:
 CMP_EQ 0x18 0x0 0x423c0000 0x2 0x43350000
 JMP_IFNOT 0xc L_2db0
-SAY "{COLOR=2}{NAME} obtient{BREAK}le sceptre {COLOR=0}{231}{COLOR=2}！"
+SAY "{COLOR=2}{NAME} obtient le sceptre Plus！"
 JMP_ABS 0xc L_2df0
 L_2db0:
 JMP_REL L_2db8
 L_2db8:
 JMP_ABS 0xc L_2dc4
 L_2dc4:
-SAY "{COLOR=2}{NAME} obtient{BREAK}{E328}！"
+SAY "{COLOR=2}{NAME} obtient {E328}！"
 JMP_ABS 0xc L_2df0
 L_2df0:
 WAIT 0x10 0x2 0x42340000
@@ -1217,7 +1217,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x3f19999a
 SYS_54 0x8 
 WAIT 0x10 0x2 0x42480000
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} et son équipe{BREAK}récupèrent toute leur vitalité."
+SAY "{COLOR=2}Toute l'équipe est guérie."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1228,7 +1228,7 @@ L_44b0:
 JMP_ABS 0xc L_44bc
 L_44bc:
 SYS_42 0x8 
-SAY "{COLOR=2}Pas de réaction.{PAGE}{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
+SAY "{COLOR=2}Pas de réaction.{WAIT}{CLEAR}{NAME} ne peut pas utiliser ceci... pour l'instant."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1339,7 +1339,7 @@ STORE 0x18 0x0 0x426c0000 0x1 0x0
 CMP_EQ 0x18 0x0 0x426c0000 0x2 0x0
 JMP_IFNOT 0xc L_4c7c
 SYS_42 0x8 
-SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{PAGE}{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses.{PAGE}"
+SAY "{COLOR=2}La curiosité est un vilain défaut, mais pas pour un dresseur de monstres！{WAIT}{CLEAR}Examinez ces étranges pierres pour apprendre de nouvelles choses."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Ces Pierres du dresseur sont représentées par des icônes bleues sur la carte."
@@ -1372,13 +1372,13 @@ SYS_A4 0x8
 CMP_EQ 0x18 0x0 0x42640000 0x2 0x41400000
 JMP_IFNOT 0xc L_4fb4
 SYS_42 0x8 
-SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportation！"
+SAY "{COLOR=2}{NAME} apprend le sort Téléportation！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de rejoindre en un instant une zone déjà visitée.{PAGE}"
+SAY "{COLOR=2}Ce sort permet à {NAME} de se téléporter dans les régions déjà visitées！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Sauf en de rares endroits, elle s'utilise partout, grottes comprises."
+SAY "{COLOR=2}{NAME} peut l'utiliser presque partout, même dans les cavernes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1415,7 +1415,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} peut désormais utiliser le sort Soigner tous！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Ce sort de guérison lui permet de restaurer tous les PV de son équipe！"
+SAY "{COLOR=2}Cette aptitude lui permet de restaurer tous les PV de son équipe！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1438,7 +1438,7 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Détectrésor！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés alentour."
+SAY "{COLOR=2}Cette aptitude permet de savoir combien d'objets sont cachés aux alentours."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -1455,10 +1455,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} apprend l'aptitude Téléportaïaut！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！{PAGE}"
+SAY "{COLOR=2}Elle permet d'aller au téléportail le plus proche en un clin d'œil！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne.{PAGE}"
+SAY "{COLOR=2}Bien sûr, le portail doit être déjà ouvert pour que l'opération fonctionne."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{COLOR=2}Si vous apercevez un téléportail,{BREAK}examinez-le donc sans attendre."
@@ -1482,10 +1482,10 @@ SYS_42 0x8
 SAY "{COLOR=2}{NAME} obtient le Monstrequinque！"
 STORE 0x18 0x1 0x0 0x2 0x42800000
 SYS_A5 0x8 
-SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe.{PAGE}"
+SAY "{COLOR=2}Utilisez ce flacon pour restaurer les PV et les PM de toute l'équipe."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{COLOR=2}Contient trois doses.{PAGE}{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
+SAY "{COLOR=2}Contient trois doses.{WAIT}{CLEAR}Une fois qu'il est vide, retournez au vaisseau pour le remplir！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3293,22 +3293,22 @@ STORE 0x18 0x1 0x0 0x2 0x41d80000
 SYS_27 0x8 
 STORE 0x18 0x0 0x42b00000 0x1 0x0
 SYS_42 0x8 
-SETNAME "GJ"
+SETNAME "Eugène Étik"
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x0
 JMP_IFNOT 0xc L_cf8c
-SAY "{VOICE=03}Oh！ Vous voilà enfin, jeune homme！{BREAK}Cela fait un moment que je vous cherche！{PAGE}"
+SAY "{VOICE=03}Oh！ Vous voilà enfin, jeune homme！{BREAK}Cela fait un moment que je vous cherche！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}La première fois que je me suis égaré{BREAK}ici, j'étais trop troublé pour agir...{PAGE}"
+SAY "{VOICE=03}La première fois que je me suis égaré{BREAK}ici, j'étais trop troublé pour agir..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais à mon réveil, allez savoir pourquoi,{BREAK}l'envie de vous affronter m'a pris.{PAGE}"
+SAY "{VOICE=03}Mais à mon réveil, allez savoir pourquoi,{BREAK}l'envie de vous affronter m'a pris."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Le sang du dresseur que j'étais jadis{BREAK}doit bouillir encore dans mes veines.{PAGE}"
+SAY "{VOICE=03}Le sang du dresseur que j'étais jadis{BREAK}doit bouillir encore dans mes veines."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Alors voilà, qu'en dites-vous？{BREAK}Un petit combat de dresseurs avec moi？{PAGE}"
+SAY "{VOICE=03}Alors voilà, qu'en dites-vous？{BREAK}Un petit combat de dresseurs avec moi？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Battez-moi et vous aurez une récompense！{BREAK}Alors, on s'affronte tout de suite？{VOICE=09}"
@@ -3328,7 +3328,7 @@ JMP_ABS 0xc L_d0a8
 L_d018:
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x40000000
 JMP_IFNOT 0xc L_d0a8
-SAY "{VOICE=03}Oh, jeune homme！ On se retrouve！{BREAK}Alors, un combat de dresseurs avec moi？{VOICE=09}"
+SAY "{VOICE=03}Oh, jeune homme！ On se retrouve！{BREAK}Alors, envie d'un combat？{VOICE=09}"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 JMP_ABS 0xc L_d0a8
@@ -3345,7 +3345,7 @@ L_d128:
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x3f800000
 JMP_IFNOT 0xc L_d230
 L_d14c:
-SAY "{VOICE=03}Bien, bien！ Vous acceptez donc！{PAGE}"
+SAY "{VOICE=03}Bien, bien！ Vous acceptez donc！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Un combat de dresseurs, ça faisait un bail.{BREAK}Soyez un peu indulgent, hein."
@@ -3358,7 +3358,7 @@ JMP_ABS 0xc L_d2f4
 L_d230:
 CMP_EQ 0x18 0x0 0x42b00000 0x2 0x40000000
 JMP_IFNOT 0xc L_d2f4
-SAY "{VOICE=03}Ho ho ho！{BREAK}Voilà qui est parlé！{PAGE}"
+SAY "{VOICE=03}Ho ho ho！{BREAK}Voilà qui est parlé！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Allez, c'est parti！{BREAK}Moi, je ne retiendrai pas mes coups！"
@@ -3375,7 +3375,7 @@ JMP_REL L_d340
 L_d340:
 JMP_ABS 0xc L_d34c
 L_d34c:
-SAY "{VOICE=03}... Ah, je vois, je vois.{BREAK}Vous avez sûrement d'autres choses à faire.{PAGE}"
+SAY "{VOICE=03}... Ah, je vois, je vois.{WAIT}{CLEAR}Vous avez sûrement d'autres choses à faire."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Ça me rend un brin nostalgique,{BREAK}mais ne vous en faites pas pour moi."
@@ -3492,11 +3492,11 @@ STORE 0x18 0x1 0x0 0x2 0x40400000
 SYS_24 0x8 
 STORE 0x18 0x0 0x42bc0000 0x1 0x0
 SYS_42 0x8 
-SETNAME "GJ"
-SAY "{VOICE=03}Bon sang de bonsoir！ J'ai perdu！{BREAK}Vous êtes vraiment fort, jeune homme.{PAGE}"
+SETNAME "Eugène Étik"
+SAY "{VOICE=03}Bon sang de bonsoir！ J'ai perdu！{BREAK}Vous êtes vraiment fort, jeune homme."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Tenez, pour me remercier de ce bon moment,{BREAK}je vais vous offrir un de mes monstres.{PAGE}"
+SAY "{VOICE=03}Tenez, pour me remercier de ce bon moment,{WAIT}{CLEAR}je vais vous offrir un de mes monstres."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Voulez-vous un spécimen de la collection{BREAK}de monstres attrayants d'Eugène？{VOICE=09}"
@@ -3694,7 +3694,7 @@ JMP_REL L_e9f0
 L_e9f0:
 JMP_ABS 0xc L_e9fc
 L_e9fc:
-SAY "{VOICE=03}Allons！ Cessez de vous jouer d'un vieillard！{BREAK}Prenez celui que j'ai choisi！ Tenez！"
+SAY "{VOICE=03}Allons！ Cessez de vous jouer d'un vieillard！{WAIT}{CLEAR}Prenez celui que j'ai choisi！ Tenez！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -3842,13 +3842,13 @@ STORE 0x18 0x1 0x0 0x2 0x41e00000
 SYS_27 0x8 
 STORE 0x18 0x0 0x42b80000 0x1 0x0
 SYS_42 0x8 
-SETNAME "GJ"
+SETNAME "Eugène Étik"
 CMP_LE 0x18 0x0 0x42b80000 0x2 0x40400000
 JMP_IFNOT 0xc L_f5b4
-SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment.{PAGE}"
+SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Bien. Je vais errer quelque temps{BREAK}en quête de monstres plus puissants.{PAGE}"
+SAY "{VOICE=03}Bien. Je vais errer quelque temps{BREAK}en quête de monstres plus puissants."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Revenez me trouver demain, jeune homme.{BREAK}Je vous attendrai avec impatience."
@@ -3860,7 +3860,7 @@ JMP_REL L_f5bc
 L_f5bc:
 JMP_ABS 0xc L_f5c8
 L_f5c8:
-SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment.{PAGE}"
+SAY "{VOICE=03}Décidément, les combats de dresseurs,{BREAK}c'est un plaisir. Merci pour ce moment."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Bien. Nous nous sommes bien battus,{BREAK}il est temps pour moi de me réveiller."
@@ -4296,10 +4296,10 @@ SYS_99 0x8
 STORE 0x18 0x1 0x0 0x2 0x40400000
 SYS_AD 0x8 
 SYS_42 0x8 
-SAY "{VOICE=07}Piou-piou！ On ne passe pas！{BREAK}Sortir maintenant serait bien trop risqué！{PAGE}"
+SAY "{VOICE=07}Piou-piou！ On ne passe pas！{BREAK}Sortir maintenant serait bien trop risqué！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Tantôt, une bête blanche a bien réussi{BREAK}à sortir en trompant ma vigilance...{PAGE}"
+SAY "{VOICE=07}Tantôt, une bête blanche a bien réussi{BREAK}à sortir en trompant ma vigilance..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Mais je ne commettrai pas deux fois{BREAK}la même erreur！ Restez sage en ville！"
@@ -4664,14 +4664,14 @@ STORE 0x18 0x0 0x42f80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x0
 JMP_IFNOT 0xc L_1253c
 SYS_42 0x8 
-SETNAME "GJ"
-SAY "{VOICE=03}Oh！ Un être humain！{BREAK}Sauriez-vous me dire où nous sommes？{PAGE}"
+SETNAME "Eugène Étik"
+SAY "{VOICE=03}Oh！ Un être humain！{BREAK}Sauriez-vous me dire où nous sommes？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Avant d'arriver ici, il me semble bien{BREAK}m'être endormi à bord d'un vaisseau...{PAGE}"
+SAY "{VOICE=03}Avant d'arriver ici, il me semble bien{BREAK}m'être endormi à bord d'un vaisseau..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais oui！ Ceci est un rêve！{BREAK}Me voilà dans le monde des songes！{PAGE}"
+SAY "{VOICE=03}Mais oui！ Ceci est un rêve！{BREAK}Me voilà dans le monde des songes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}... Pour un rêve, tout cela est bien réel.{BREAK}Que peut donc signifier tout ceci？"
@@ -4688,8 +4688,8 @@ L_12544:
 JMP_ABS 0xc L_12550
 L_12550:
 SYS_42 0x8 
-SETNAME "GJ"
-SAY "{VOICE=03}Hmm？ En vous regardant de plus près,{BREAK}votre visage me dit quelque chose...{PAGE}"
+SETNAME "Eugène Étik"
+SAY "{VOICE=03}Hmm？ En vous regardant de plus près,{BREAK}votre visage me dit quelque chose..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Bah, peu importe, après tout！{BREAK}Dites-moi plutôt où nous sommes！？"
@@ -4749,14 +4749,14 @@ STORE 0x18 0x0 0x42f80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x0
 JMP_IFNOT 0xc L_12a80
 SYS_42 0x8 
-SETNAME "GJ"
-SAY "{VOICE=03}Oh！ Un être humain！{BREAK}Sauriez-vous me dire où nous sommes？{PAGE}"
+SETNAME "Eugène Étik"
+SAY "{VOICE=03}Oh！ Un être humain！{BREAK}Sauriez-vous me dire où nous sommes？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Avant d'arriver ici, il me semble bien{BREAK}m'être endormi à bord d'un vaisseau...{PAGE}"
+SAY "{VOICE=03}Avant d'arriver ici, il me semble bien{BREAK}m'être endormi à bord d'un vaisseau..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mais oui！ Ceci est un rêve！{BREAK}Me voilà dans le monde des songes！{PAGE}"
+SAY "{VOICE=03}Mais oui！ Ceci est un rêve！{BREAK}Me voilà dans le monde des songes！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}... Pour un rêve, tout cela est bien réel.{BREAK}Que peut donc signifier tout ceci？"
@@ -4773,11 +4773,11 @@ L_12a88:
 JMP_ABS 0xc L_12a94
 L_12a94:
 SYS_42 0x8 
-SETNAME "GJ"
-SAY "{VOICE=03}Si les Pipits venaient à disparaître,{BREAK}que deviendrais-je, moi？{PAGE}"
+SETNAME "Eugène Étik"
+SAY "{VOICE=03}Si les Pipits venaient à disparaître,{BREAK}que deviendrais-je, moi？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Mon corps, dans l'autre monde, ne se{BREAK}réveillerait plus et attendrait la mort？{PAGE}"
+SAY "{VOICE=03}Mon corps, dans l'autre monde, ne se{BREAK}réveillerait plus et attendrait la mort？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Ouuuh！ Je ne veux pas de ça！{BREAK}Que quelqu'un fasse quelque chose！"
@@ -4795,7 +4795,7 @@ JMP_IFNOT 0xc L_133e0
 CMP_LE 0x18 0x0 0x42ca0000 0x2 0x40c00000
 JMP_IFNOT 0xc L_12e84
 SYS_42 0x8 
-SAY "{VOICE=07}On dirait bien que tu étais{BREAK}en train de parler avec Tiko...{PAGE}"
+SAY "{VOICE=07}On dirait bien que tu étais{BREAK}en train de parler avec Tiko..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Ne me dis pas que tu es le guerrier{BREAK}que Tiko a ramené ici？{VOICE=09}"
@@ -4805,7 +4805,7 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x42f60000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x0
 JMP_IFNOT 0xc L_12df4
-SAY "{VOICE=07}Pas possible！ Tiko est allée recruter{BREAK}un humain, rien que ça！{PAGE}"
+SAY "{VOICE=07}Pas possible！ Tiko est allée recruter{BREAK}un humain, rien que ça！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Elle a grimpé les échelons par chance,{BREAK}mais là, elle a tiré le mauvais lot."
@@ -4865,10 +4865,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41d00000
 JMP_IFNOT 0xc L_1317c
 L_1304c:
 SYS_42 0x8 
-SAY "{VOICE=07}J'ai appris la nouvelle！ C'est toi{BREAK}qui as sauvé le grand Incarnus！{PAGE}"
+SAY "{VOICE=07}J'ai appris la nouvelle！ C'est toi{BREAK}qui as sauvé le grand Incarnus！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Les humains ne sont pas si nuls！{BREAK}Tu remontes dans mon estime！{PAGE}"
+SAY "{VOICE=07}Les humains ne sont pas si nuls！{BREAK}Tu remontes dans mon estime！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}... J'aimerais te complimenter encore,{BREAK}mais je n'ai plus de force. Désolé..."
@@ -4880,10 +4880,10 @@ L_1317c:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e00000
 JMP_IFNOT 0xc L_132d8
 SYS_42 0x8 
-SAY "{VOICE=07}J'ai su que tu avais arraché notre terre{BREAK}sainte, le palais Blanc, aux griffes du mal！{PAGE}"
+SAY "{VOICE=07}J'ai su que tu avais arraché notre terre sainte,{WAIT}{CLEAR}le Palais Blanc, aux griffes du mal！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Et regarde un peu le résultat！{BREAK}On a récupéré nos forces, nous aussi！{PAGE}"
+SAY "{VOICE=07}Et regarde un peu le résultat！{BREAK}On a récupéré nos forces, nous aussi！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Allez, va saluer l'Ancien！{BREAK}Il t'attend, c'est sûr！"
@@ -4895,10 +4895,10 @@ L_132d8:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e80000
 JMP_IFNOT 0xc L_133d4
 SYS_42 0x8 
-SAY "{VOICE=07}J'ai su que tu avais arraché notre terre{BREAK}sainte, le palais Blanc, aux griffes du mal！{PAGE}"
+SAY "{VOICE=07}J'ai su que tu avais arraché notre terre sainte,{WAIT}{CLEAR}le Palais Blanc, aux griffes du mal！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Et regarde un peu le résultat！{BREAK}On a récupéré nos forces, nous aussi！"
+SAY "{VOICE=07}Tout ça, c'est grâce à toi！{BREAK}Hourra pour {NAME}！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -4911,10 +4911,10 @@ JMP_IFNOT 0xc L_13d48
 CMP_LE 0x18 0x0 0x42ca0000 0x2 0x40c00000
 JMP_IFNOT 0xc L_13568
 SYS_42 0x8 
-SAY "{VOICE=07}On dit que le vent qui souffle sur cette île{BREAK}traverse bien des mondes avant de venir ici.{PAGE}"
+SAY "{VOICE=07}On dit que le vent de cette île traverse bien des mondes avant de venir ici."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}C'est pourquoi nous appelons cette terre{BREAK}l'île Pipit, le chemin des vents.{PAGE}"
+SAY "{VOICE=07}C'est pourquoi nous appelons cette terre{BREAK}l'île Pipit, le chemin des vents."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Un caprice du vent, sans doute. Tantôt,{BREAK}un vieil homme s'est égaré jusqu'ici."
@@ -4962,10 +4962,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41d00000
 JMP_IFNOT 0xc L_13874
 L_13730:
 SYS_42 0x8 
-SAY "{VOICE=07}Que se passe-t-il donc？ Je sens toutes{BREAK}mes forces me quitter peu à peu...{PAGE}"
+SAY "{VOICE=07}Que se passe-t-il donc？ Je sens toutes{BREAK}mes forces me quitter peu à peu..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Notre pouvoir de relier les mondes{BREAK}semble sur le point de s'éteindre...{PAGE}"
+SAY "{VOICE=07}Notre pouvoir de relier les mondes{BREAK}semble sur le point de s'éteindre..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Maudit hôte indésirable...{BREAK}Que fait-il donc dans notre terre sainte？"
@@ -4977,7 +4977,7 @@ L_13874:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e00000
 JMP_IFNOT 0xc L_13980
 SYS_42 0x8 
-SAY "{VOICE=07}Le vieil Eugène, qui était ici tantôt,{BREAK}a regagné son monde sain et sauf.{PAGE}"
+SAY "{VOICE=07}Le vieil Eugène, qui était ici tantôt,{BREAK}a regagné son monde sain et sauf."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Il vous était très reconnaissant d'avoir{BREAK}rendu leur pouvoir aux Pipits."
@@ -4994,7 +4994,7 @@ STORE 0x18 0x0 0x42f80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x0
 JMP_IFNOT 0xc L_13ae8
 SYS_42 0x8 
-SAY "{VOICE=07}Le vieil Eugène, qui était ici tantôt,{BREAK}a regagné son monde sain et sauf.{PAGE}"
+SAY "{VOICE=07}Le vieil Eugène, qui était ici tantôt,{BREAK}a regagné son monde sain et sauf."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Il vous était très reconnaissant d'avoir{BREAK}rendu leur pouvoir aux Pipits."
@@ -5013,7 +5013,7 @@ STORE 0x18 0x0 0x42f80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x0
 JMP_IFNOT 0xc L_13c34
 SYS_42 0x8 
-SAY "{VOICE=07}Tiens？ J'ai vu ce vieil Eugène{BREAK}revenir et ressortir de la ville...{PAGE}"
+SAY "{VOICE=07}Tiens？ J'ai vu ce vieil Eugène{BREAK}revenir et ressortir de la ville..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Revenir sur cette île de son plein gré...{BREAK}Quel homme singulier, tout de même."
@@ -5027,7 +5027,7 @@ L_13c3c:
 JMP_ABS 0xc L_13c48
 L_13c48:
 SYS_42 0x8 
-SAY "{VOICE=07}Le vieil Eugène, égaré jusqu'ici,{BREAK}a lui aussi regagné son monde sain et sauf.{PAGE}"
+SAY "{VOICE=07}Le vieil Eugène, égaré jusqu'ici,{BREAK}a lui aussi regagné son monde sain et sauf."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Revenir sur cette île de son plein gré...{BREAK}Quel homme singulier, tout de même."
@@ -5047,10 +5047,10 @@ JMP_IFNOT 0xc L_14618
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_13ec4
 SYS_42 0x8 
-SAY "{VOICE=03}Chez les Pipits, après l'Ancien,{BREAK}c'est moi la plus âgée, pour sûr.{PAGE}"
+SAY "{VOICE=03}Chez les Pipits, après l'Ancien,{BREAK}c'est moi la plus âgée, pour sûr."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Une vieille bique comme moi peut bien{BREAK}s'en aller n'importe quand, remarquez...{PAGE}"
+SAY "{VOICE=03}Une vieille bique comme moi peut bien{BREAK}s'en aller n'importe quand, remarquez..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Mais j'aimerais qu'au moins les jeunes{BREAK}Pipits soient sauvés, ma foi."
@@ -5073,10 +5073,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x40c00000
 JMP_IFNOT 0xc L_1409c
 L_13f60:
 SYS_42 0x8 
-SAY "{VOICE=03}Ce duel de succession pour la place{BREAK}d'Ancien, ça me travaille sans arrêt.{PAGE}"
+SAY "{VOICE=03}Chez les Pipits, après l'Ancien,{BREAK}c'est moi la plus âgée, pour sûr."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Je dis bien que je peux m'en aller{BREAK}n'importe quand, mais tout de même...{PAGE}"
+SAY "{VOICE=03}Je dis bien que je peux m'en aller{BREAK}n'importe quand, mais tout de même..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Tant que je ne saurai pas qui, de Tiko{BREAK}ou de Kukri, l'emporte, je ne partirai pas."
@@ -5124,7 +5124,7 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41d00000
 JMP_IFNOT 0xc L_14350
 L_14264:
 SYS_42 0x8 
-SAY "{VOICE=03}Fiou, fiou... Mon corps est si lourd...{BREAK}Mon heure serait-elle enfin venue...？{PAGE}"
+SAY "{VOICE=03}Fiou, fiou... Mon corps est si lourd...{BREAK}Mon heure serait-elle enfin venue...？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Ouuh... J'aurais tant voulu voir l'issue{BREAK}du duel de succession de l'Ancien..."
@@ -5136,10 +5136,10 @@ L_14350:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e00000
 JMP_IFNOT 0xc L_144a8
 SYS_42 0x8 
-SAY "{VOICE=03}Vous êtes bien celui qui a terrassé{BREAK}le Seigneur Hyurde, {NAME}.{PAGE}"
+SAY "{VOICE=03}Vous êtes bien celui qui a terrassé{BREAK}le Seigneur Hyurde, {NAME}."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Cela veut dire que le duel de succession{BREAK}a été remporté par Tiko...{PAGE}"
+SAY "{VOICE=03}Cela veut dire que le duel de succession{BREAK}a été remporté par Tiko..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Ma foi, me voilà rassurée, c'est réglé.{BREAK}Je peux m'en aller quand on voudra."
@@ -5151,10 +5151,10 @@ L_144a8:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e80000
 JMP_IFNOT 0xc L_1460c
 SYS_42 0x8 
-SAY "{VOICE=03}J'ai tout entendu！ Il paraît que Tiko{BREAK}a refusé de devenir la prochaine Ancienne！{PAGE}"
+SAY "{VOICE=03}J'ai tout entendu！ Il paraît que Tiko{BREAK}a refusé de devenir la prochaine Ancienne！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=03}Du coup, on ne sait plus du tout{BREAK}qui sera le prochain Ancien.{PAGE}"
+SAY "{VOICE=03}Du coup, on ne sait plus du tout{BREAK}qui sera le prochain Ancien."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=03}Dans ce cas, tant que le prochain Ancien{BREAK}n'est pas choisi, je ne partirai pas！"
@@ -5170,10 +5170,10 @@ JMP_IFNOT 0xc L_14df4
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_14798
 SYS_42 0x8 
-SAY "{VOICE=08}C'est affreux！ Absolument affreux！{BREAK}Notre ville est complètement en ruine！{PAGE}"
+SAY "{VOICE=08}C'est affreux！ Absolument affreux！{BREAK}Notre ville est complètement en ruine！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Celui qui a détruit la ville, c'est cet hôte{BREAK}indésirable venu soudain d'un autre monde...{PAGE}"
+SAY "{VOICE=08}Celui qui a détruit la ville,{WAIT}{CLEAR}c'est cet hôte indésirable venu soudain d'un autre monde..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Ah！ Rien que d'y repenser,{BREAK}j'en ai la chair de poule！"
@@ -5196,10 +5196,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x40c00000
 JMP_IFNOT 0xc L_14960
 L_14834:
 SYS_42 0x8 
-SAY "{VOICE=08}C'est affreux！ Absolument affreux！{BREAK}Notre ville est complètement en ruine！{PAGE}"
+SAY "{VOICE=08}C'est affreux！ Absolument affreux！{BREAK}Notre ville est complètement en ruine！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}À chaque pas de cet hôte indésirable{BREAK}venu du monde extérieur...{PAGE}"
+SAY "{VOICE=08}À chaque pas de cet hôte indésirable{BREAK}venu du monde extérieur..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}... le sol tremblait, et voilà dans quel{BREAK}état notre ville s'est retrouvée！"
@@ -5247,10 +5247,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41d00000
 JMP_IFNOT 0xc L_14c04
 L_14b28:
 SYS_42 0x8 
-SAY "{VOICE=08}Keuf！ Keuf keuf！{BREAK}Je n'ai plus aucune force dans le corps...{PAGE}"
+SAY "{VOICE=08}Keuf！ Keuf keuf！{BREAK}Je n'ai plus aucune force dans le corps..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}C'est ce monstre gigantesque, n'est-ce pas？{BREAK}Allons-nous disparaître comme ça...？"
+SAY "{VOICE=08}C'est ce monstre gigantesque, n'est-ce pas？{WAIT}{CLEAR}Allons-nous disparaître comme ça...？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5259,7 +5259,7 @@ L_14c04:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e00000
 JMP_IFNOT 0xc L_14cfc
 SYS_42 0x8 
-SAY "{VOICE=08}Oh！ C'est donc vous, {NAME}！{BREAK}Merci du fond du cœur！{PAGE}"
+SAY "{VOICE=08}Oh！ C'est donc vous, {NAME}！{BREAK}Merci du fond du cœur！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Si le Seigneur Hyurde était resté{BREAK}plus longtemps, nous aurions disparu！"
@@ -5271,7 +5271,7 @@ L_14cfc:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e80000
 JMP_IFNOT 0xc L_14de8
 SYS_42 0x8 
-SAY "{VOICE=08}Oh！ {NAME}！{BREAK}Merci encore pour l'autre jour！{PAGE}"
+SAY "{VOICE=08}Oh！ {NAME}！{BREAK}Merci encore pour l'autre jour！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Si le Seigneur Hyurde était resté{BREAK}plus longtemps, nous aurions disparu！"
@@ -5287,7 +5287,7 @@ JMP_IFNOT 0xc L_1569c
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_14f14
 SYS_42 0x8 
-SAY "{VOICE=08}La maison de l'Ancien se trouve{BREAK}en haut de cette échelle, cui-cui.{PAGE}"
+SAY "{VOICE=08}La maison de l'Ancien se trouve{BREAK}en haut de cette échelle, cui-cui."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}L'Ancien allait enfin prendre sa retraite,{BREAK}et voilà ce qui arrive. Le pauvre, cui-cui."
@@ -5310,10 +5310,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x40c00000
 JMP_IFNOT 0xc L_150f0
 L_14fb0:
 SYS_42 0x8 
-SAY "{VOICE=08}Kukri est effronté et a la langue bien{BREAK}pendue, mais c'est un Pipit efficace.{PAGE}"
+SAY "{VOICE=08}Kukri est effronté et a la langue bien{BREAK}pendue, mais c'est un Pipit efficace."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=08}Tiko, elle, se démène avec sa chance{BREAK}pour seule arme. Une Pipit besogneuse.{PAGE}"
+SAY "{VOICE=08}Tiko, elle, se démène avec sa chance{BREAK}pour seule arme. Une Pipit besogneuse."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}L'Ancien comptait choisir l'un des deux{BREAK}pour lui succéder, cui-cui."
@@ -5366,7 +5366,7 @@ STORE 0x18 0x0 0x42f80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x0
 JMP_IFNOT 0xc L_15414
 SYS_42 0x8 
-SAY "{VOICE=08}Tout le monde en ville se comporte{BREAK}bizarrement, cui-cui.{PAGE}"
+SAY "{VOICE=08}Tout le monde en ville se comporte{BREAK}bizarrement, cui-cui."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}... Ouuuh. Moi aussi, je perds mes{BREAK}forces et le sommeil me gagne, cui-cui..."
@@ -5383,7 +5383,7 @@ L_1541c:
 JMP_ABS 0xc L_15428
 L_15428:
 SYS_42 0x8 
-SAY "{VOICE=08}Ou... Ouuuh...{BREAK}Plus de force, tellement sommeil, cui-cui..."
+SAY "{VOICE=08}Ou... Ouuuh...{BREAK}Plus de force... Sommeil... Cui-cui..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5394,7 +5394,7 @@ L_154a4:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e00000
 JMP_IFNOT 0xc L_155a0
 SYS_42 0x8 
-SAY "{VOICE=08}Vous avez remarqué que Kukri s'était{BREAK}enfui en pleine bataille, cui-cui？{PAGE}"
+SAY "{VOICE=08}Vous avez remarqué que Kukri s'était{BREAK}enfui en pleine bataille, cui-cui？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}L'Ancien est justement en train de lui{BREAK}passer un sacré savon, cui-cui."
@@ -5406,7 +5406,7 @@ L_155a0:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e80000
 JMP_IFNOT 0xc L_15690
 SYS_42 0x8 
-SAY "{VOICE=08}Quelle chance que Kukri ne devienne{BREAK}pas le prochain Ancien, cui-cui.{PAGE}"
+SAY "{VOICE=08}Quelle chance que Kukri ne devienne{BREAK}pas le prochain Ancien, cui-cui."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=08}Sinon, j'aurais fini domestique de Kukri{BREAK}jusqu'à la fin de mes jours, cui-cui."
@@ -5422,10 +5422,10 @@ JMP_IFNOT 0xc L_16568
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_1582c
 SYS_42 0x8 
-SAY "{VOICE=07}Piou-piou！ On ne passe pas！{BREAK}Sortir maintenant serait bien trop risqué！{PAGE}"
+SAY "{VOICE=07}Piou-piou！ On ne passe pas！{BREAK}Sortir maintenant serait bien trop risqué！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Tantôt, une bête blanche a bien réussi{BREAK}à sortir en trompant ma vigilance...{PAGE}"
+SAY "{VOICE=07}Tantôt, une bête blanche a bien réussi{BREAK}à sortir en trompant ma vigilance..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Mais je ne commettrai pas deux fois{BREAK}la même erreur！ Restez sage en ville！"
@@ -5443,10 +5443,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x40800000
 JMP_IFNOT 0xc L_15bac
 L_1588c:
 SYS_42 0x8 
-SAY "{VOICE=07}Vous êtes le guerrier ramené par Tiko,{BREAK}messire {NAME}, n'est-ce pas？{PAGE}"
+SAY "{VOICE=07}Vous êtes le guerrier ramené par Tiko,{BREAK}messire {NAME}, n'est-ce pas？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Messire Lionyxeau a déjà quitté la ville.{BREAK}Tâchez de ne pas vous laisser distancer.{PAGE}"
+SAY "{VOICE=07}Messire Lionyxeau a déjà quitté la ville.{BREAK}Tâchez de ne pas vous laisser distancer."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}... Au fait, cette bête blanche,{BREAK}cela vous évoque-t-il quelque chose？{VOICE=09}"
@@ -5456,7 +5456,7 @@ SYS_7A 0x8
 STORE 0x18 0x0 0x42f60000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f60000 0x2 0x0
 JMP_IFNOT 0xc L_15ac0
-SAY "{VOICE=07}Tantôt, une bête blanche a quitté la ville{BREAK}en trompant ma vigilance.{PAGE}"
+SAY "{VOICE=07}Tantôt, une bête blanche a quitté la ville{BREAK}en trompant ma vigilance."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Si cela vous évoque quelque chose,{BREAK}vous feriez bien de la suivre sans tarder."
@@ -5469,7 +5469,7 @@ JMP_REL L_15ac8
 L_15ac8:
 JMP_ABS 0xc L_15ad4
 L_15ad4:
-SAY "{VOICE=07}Tantôt, une bête blanche a quitté la ville{BREAK}en trompant ma vigilance.{PAGE}"
+SAY "{VOICE=07}Tantôt, une bête blanche a quitté la ville{BREAK}en trompant ma vigilance."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Cette bête blanche, tout de même...{BREAK}Que pouvait-elle bien être...？"
@@ -5483,10 +5483,10 @@ L_15bac:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x40c00000
 JMP_IFNOT 0xc L_15d14
 SYS_42 0x8 
-SAY "{VOICE=07}Oh！ La bête blanche qui s'est enfuie de{BREAK}la ville l'autre jour était l'Incarnus！？{PAGE}"
+SAY "{VOICE=07}Oh！ La bête blanche qui s'est enfuie de{BREAK}la ville l'autre jour était l'Incarnus！？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}J'en avais entendu parler, mais de là{BREAK}à ce que ce soit le grand Incarnus...{PAGE}"
+SAY "{VOICE=07}J'en avais entendu parler, mais de là{BREAK}à ce que ce soit le grand Incarnus..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Quitter la ville en trompant ma sévère{BREAK}vigilance... Digne du grand Incarnus."
@@ -5539,10 +5539,10 @@ STORE 0x18 0x0 0x42f80000 0x1 0x0
 CMP_EQ 0x18 0x0 0x42f80000 0x2 0x0
 JMP_IFNOT 0xc L_16198
 SYS_42 0x8 
-SAY "{VOICE=07}... Zzz... Zzz...{PAGE}"
+SAY "{VOICE=07}... Zzz... Zzz..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Hein！{PAGE}"
+SAY "{VOICE=07}Hein！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 STORE 0x18 0x1 0x0 0x2 0x43510000
@@ -5577,10 +5577,10 @@ L_161ac:
 STORE 0x18 0x1 0x0 0x0 0x42cc0000
 SYS_99 0x8 
 SYS_42 0x8 
-SAY "{VOICE=07}Toutes mes forces m'ont quitté d'un coup{BREAK}et un sommeil terrible m'a envahi.{PAGE}"
+SAY "{VOICE=07}Toutes mes forces m'ont quitté d'un coup{BREAK}et un sommeil terrible m'a envahi."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Le palais Blanc, source de notre pouvoir,{BREAK}serait-il aux mains de l'hôte indésirable？"
+SAY "{VOICE=07}Le Palais Blanc, source de notre pouvoir,{BREAK}serait-il aux mains de l'hôte indésirable？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5591,10 +5591,10 @@ L_162b4:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e00000
 JMP_IFNOT 0xc L_16408
 SYS_42 0x8 
-SAY "{VOICE=07}Bon retour, messire {NAME}！{BREAK}Vous avez terrassé le Seigneur Hyurde！{PAGE}"
+SAY "{VOICE=07}Bon retour, messire {NAME}！{BREAK}Vous avez terrassé le Seigneur Hyurde！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Grâce à vous, les habitants de la ville{BREAK}ont retrouvé toute leur vigueur！{PAGE}"
+SAY "{VOICE=07}Grâce à vous, les habitants de la ville{BREAK}ont retrouvé toute leur vigueur！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Allez voir leurs visages réjouis,{BREAK}puis présentez-vous devant l'Ancien."
@@ -5606,10 +5606,10 @@ L_16408:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e80000
 JMP_IFNOT 0xc L_1655c
 SYS_42 0x8 
-SAY "{VOICE=07}Grâce à vous, messire {NAME},{BREAK}la ville des Pipits vit encore en paix！{PAGE}"
+SAY "{VOICE=07}Grâce à vous, messire {NAME},{BREAK}la ville des Pipits vit encore en paix！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Maintenant que le Seigneur Hyurde n'est{BREAK}plus, l'île Pipit a dû bien changer.{PAGE}"
+SAY "{VOICE=07}Maintenant que le Seigneur Hyurde n'est{BREAK}plus, l'île Pipit a dû bien changer."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}En parcourant l'île de fond en comble,{BREAK}vous ferez peut-être bien des découvertes."
@@ -5625,7 +5625,7 @@ JMP_IFNOT 0xc L_16dec
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x3f800000
 JMP_IFNOT 0xc L_16670
 SYS_42 0x8 
-SAY "{VOICE=07}Tu veux voir l'Ancien？{PAGE}"
+SAY "{VOICE=07}Tu veux voir l'Ancien？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Si tu montes la rampe que tu vois là-bas,{BREAK}tu arriveras droit chez lui."
@@ -5648,10 +5648,10 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x40c00000
 JMP_IFNOT 0xc L_16844
 L_1670c:
 SYS_42 0x8 
-SAY "{VOICE=07}Ce guerrier, Lionyxeau...{BREAK}Il se débrouille plutôt bien.{PAGE}"
+SAY "{VOICE=07}Ce guerrier, Lionyxeau...{BREAK}Il se débrouille plutôt bien."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}... Hein？ Tu aurais rencontré Lionyx,{BREAK}Lionyxeau devenu adulte？{PAGE}"
+SAY "{VOICE=07}... Hein？ Tu aurais rencontré Lionyx,{BREAK}Lionyxeau devenu adulte？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Alors ça veut dire que Kukri a remonté{BREAK}le temps pour ramener Lionyxeau."
@@ -5699,13 +5699,13 @@ CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41d00000
 JMP_IFNOT 0xc L_16b2c
 L_16a0c:
 SYS_42 0x8 
-SAY "{VOICE=07}J'ai le corps tout mou...{PAGE}"
+SAY "{VOICE=07}J'ai le corps tout mou..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Même avec un Lionyxeau aussi fort,{BREAK}l'hôte indésirable tient toujours debout...{PAGE}"
+SAY "{VOICE=07}Même avec un Lionyxeau aussi fort,{BREAK}l'hôte indésirable tient toujours debout..."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Et le roi, là-bas au palais Blanc,{BREAK}est-ce qu'il va bien...？"
+SAY "{VOICE=07}Et le roi, là-bas au Palais Blanc,{BREAK}est-ce qu'il va bien...？"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SYS_43 0x8 
@@ -5714,10 +5714,10 @@ L_16b2c:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e00000
 JMP_IFNOT 0xc L_16c80
 SYS_42 0x8 
-SAY "{VOICE=07}Bon retour, {NAME}！{BREAK}Tiko m'a tout raconté！{PAGE}"
+SAY "{VOICE=07}Bon retour, {NAME}！{BREAK}Tiko m'a tout raconté！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Tu as affronté sans broncher le Seigneur{BREAK}Hyurde, grand comme un château！{PAGE}"
+SAY "{VOICE=07}Tu as affronté sans broncher le Seigneur{BREAK}Hyurde, grand comme un château！"
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}Ouah. C'est impressionnant, {NAME}.{BREAK}Tu es le héros de l'île Pipit！"
@@ -5729,10 +5729,10 @@ L_16c80:
 CMP_EQ 0x18 0x0 0x42ca0000 0x2 0x41e80000
 JMP_IFNOT 0xc L_16de0
 SYS_42 0x8 
-SAY "{VOICE=07}Et le roi du palais Blanc, Sa Majesté le{BREAK}roi sanguini, est sain et sauf. Tant mieux.{PAGE}"
+SAY "{VOICE=07}Et le roi du Palais Blanc, Sa Majesté le{BREAK}roi Sanguini, est sain et sauf. Tant mieux."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
-SAY "{VOICE=07}Il a l'air d'un roi nonchalant comme ça,{BREAK}mais il déborde de pouvoir sacré.{PAGE}"
+SAY "{VOICE=07}Il a l'air d'un roi nonchalant comme ça,{BREAK}mais il déborde de pouvoir sacré."
 STORE 0x18 0x1 0x0 0x2 0x3f800000
 SYS_44 0x8 
 SAY "{VOICE=07}On dit que chez les sanguinis, seule la{BREAK}lignée du roi possède ce pouvoir sacré."

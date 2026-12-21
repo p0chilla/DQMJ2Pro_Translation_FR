@@ -9,6 +9,7 @@ Usage:
     apply_patches.py --rom Pro_ROM
 """
 import argparse, math, os, struct, subprocess, sys, tempfile
+import re
 from pathlib import Path
 
 BLZ = str(Path(__file__).parent / 'blz.exe')
@@ -24,6 +25,53 @@ Y9_FLAGS_OFF     = 28
 Y9_COMPRESS_FLAG = 0x01 << 24
 
 OV_RAM_BASE = 0x021d7240
+
+
+def apply_experimental_wifi(data: bytearray, module: str):
+    count = 0
+    for match in re.finditer(rb'[ -~]{6,}\x00', bytes(data)):
+        old = match.group()
+        if b'nintendowifi.net' not in old:
+            continue
+        new = old.replace(b'https://', b'http://').ljust(len(old), b'\0')
+        data[match.start():match.end()] = new
+        count += 1
+    expected = {'arm9': 16, 'ov006': 1}[module]
+    if count != expected:
+        raise ValueError(f'{module}: unexpected WFC string count {count}, expected {expected}')
+    if module != 'arm9':
+        return
+    edits = (
+        (0xBA0B4, '0a00000a', '0a0000ea'),
+        (0xD1F30,
+         '08402de944309fe50000e0e3140083e50010a0e3081083e534009fe50820a0e3041083e587dbfceb24109fe524309fe57800a0e30820a0e3',
+         '24009fe524109fe5001080e5041080e51c009fe50110a0e3141080e5041080e50810a0e3081080e51eff2fe190701d0233080c1f70701d02'),
+    )
+    for offset, before_hex, after_hex in edits:
+        before, after = bytes.fromhex(before_hex), bytes.fromhex(after_hex)
+        if data[offset:offset + len(before)] != before:
+            raise ValueError(f'Unexpected Wi-Fi code at ARM9 offset {offset:#x}')
+        data[offset:offset + len(before)] = after
+
+# RetroAchievements anti-cheat marker.  The chosen bit is the otherwise-unused
+# Rigor Mortex XY "seen" flag in the checksummed save data.  A marked ROM sets
+# it whenever the game's main save-data accessor is used; the next normal save
+# therefore makes the marker persistent.
+CHEAT_TAINT_HOOK   = 0x020633BC
+CHEAT_TAINT_CAVE   = 0x020DC708
+CHEAT_TAINT_ADDR   = 0x021C0AB8
+CHEAT_TAINT_MASK   = 0x20
+SAVE_PAYLOAD_BASE  = 0x021BD51C
+
+# Cosmetic fixes intentionally do not taint a save.
+CHEAT_TAINT_PATCHES = frozenset({
+    'xp_mult',
+    'full_reserve_exp',
+    'scout_offense',
+    'scout_penalty',
+    'synthesis_level',
+    'synthesis_polarity',
+})
 
 
 # ── BLZ helpers ───────────────────────────────────────────────────────────────
@@ -116,6 +164,55 @@ def apply_grow_actionhelp(dec: bytearray):
     print("  grow_actionhelp: using original 0x3000 actionhelp buffer")
 
 
+def apply_cheat_taint(dec: bytearray):
+    """Make gameplay-option use permanently visible to RetroAchievements.
+
+    The hook replaces the tiny accessor at 0x020633bc.  Its trampoline preserves
+    the accessor's original return value while ORing the marker into save-backed
+    RAM.  It never clears the marker.
+    """
+    hook_off = CHEAT_TAINT_HOOK - ARM9_BASE
+    cave_off = CHEAT_TAINT_CAVE - ARM9_BASE
+    expected_hook = (0xE59F0000, 0xE12FFF1E)
+    current_hook = struct.unpack_from('<II', dec, hook_off)
+    if current_hook != expected_hook:
+        sys.exit(
+            f'cheat_taint: unexpected code at 0x{CHEAT_TAINT_HOOK:08x}: '
+            f'{current_hook[0]:08x} {current_hook[1]:08x}'
+        )
+
+    cave_size = 0x20
+    if cave_off < 0 or cave_off + cave_size > len(dec):
+        sys.exit('cheat_taint: ARM9 code cave is outside the decompressed image')
+    if any(dec[cave_off:cave_off + cave_size]):
+        sys.exit(f'cheat_taint: code cave at 0x{CHEAT_TAINT_CAVE:08x} is not empty')
+
+    # ldr r1, [pc, #0x10]       ; marker byte address
+    # ldrb r2, [r1]
+    # orr r2, r2, #0x20
+    # strb r2, [r1]
+    # ldr r0, [pc, #4]          ; original accessor return value
+    # bx lr
+    # .word CHEAT_TAINT_ADDR, SAVE_PAYLOAD_BASE
+    cave_words = (
+        0xE59F1010,
+        0xE5D12000,
+        0xE3822020,
+        0xE5C12000,
+        0xE59F0004,
+        0xE12FFF1E,
+        CHEAT_TAINT_ADDR,
+        SAVE_PAYLOAD_BASE,
+    )
+    struct.pack_into('<8I', dec, cave_off, *cave_words)
+    branch = 0xEA000000 | (((CHEAT_TAINT_CAVE - CHEAT_TAINT_HOOK - 8) // 4) & 0xFFFFFF)
+    struct.pack_into('<I', dec, hook_off, branch)
+    print(
+        f'  cheat_taint: gameplay options mark RAM 0x{CHEAT_TAINT_ADDR:08x} '
+        f'with mask 0x{CHEAT_TAINT_MASK:02x}'
+    )
+
+
 
 def apply_xp_mult(dec: bytearray, mult: float):
     off = 0x021e3c4c - OV_RAM_BASE
@@ -127,6 +224,40 @@ def apply_xp_mult(dec: bytearray, mult: float):
     print(f'  xp_mult: {mult}× → nearest {2.0**n}× '
           f'({"LSL" if n >= 0 else "LSR"} #{abs(n)}): '
           f'0x{cur:08x} → 0x{new_inst:08x}')
+
+
+def apply_full_reserve_exp(dec: bytearray):
+    """Give substitutes and Monster Pen monsters the main party's full EXP."""
+    guards = (
+        (0x021E3B74, 0xEBF98508),
+        (0x021E3C90, 0xE1A08004),
+    )
+    patches = (
+        (0x021E4B74, 0xE5950038, 0xE5952030),
+        (0x021E4B7C, 0xE280100B, 0xEA000002),
+        (0x021E4C90, 0xE5900038, 0xE5903030),
+        (0x021E4C98, 0xE2801017, 0xEA000002),
+    )
+
+    for addr, expected in guards:
+        off = addr - OV_RAM_BASE
+        current = struct.unpack_from('<I', dec, off)[0]
+        if current != expected:
+            sys.exit(
+                f'full_reserve_exp: unexpected guard at 0x{addr:08x}: '
+                f'0x{current:08x} (expected 0x{expected:08x})'
+            )
+
+    for addr, expected, new in patches:
+        off = addr - OV_RAM_BASE
+        current = struct.unpack_from('<I', dec, off)[0]
+        if current != expected:
+            sys.exit(
+                f'full_reserve_exp: unexpected code at 0x{addr:08x}: '
+                f'0x{current:08x} (expected 0x{expected:08x})'
+            )
+        struct.pack_into('<I', dec, off, new)
+        print(f'  full_reserve_exp: 0x{addr:08x}: 0x{current:08x} → 0x{new:08x}')
 
 
 def apply_xvariant_suffix(dec: bytearray):
@@ -237,6 +368,9 @@ PATCHES = [
          param=dict(default=2.0, fmt=str, parse=float,
                     validate=lambda v: 0.0625 <= v <= 256.0,
                     validate_msg='must be between 0.0625 and 256.0')),
+
+    dict(key='full_reserve_exp',   label='Give Substitutes and Monster Pen Full Party EXP',
+         required=False, target='ov0001', param=None),
 
     dict(key='xvariant_suffix',    label='Apply X/XY Variant Suffix Fix',
          required=False, target='arm9',   param=None),
@@ -398,6 +532,8 @@ def main():
     def sel(key): return state[key]['selected']
     def val(key): return state[key]['value']
 
+    taint_save = any(sel(key) for key in CHEAT_TAINT_PATCHES)
+
     print()
     print('Applying patches...')
     print()
@@ -408,6 +544,8 @@ def main():
         arm9_path = files['arm9']
         dec = arm9_decompress(arm9_path)
         apply_grow_msg_pool(dec, val('grow_msg_pool'))
+        if taint_save:
+            apply_cheat_taint(dec)
         if sel('xvariant_suffix'):
             apply_xvariant_suffix(dec)
         final = arm9_compress(dec)
@@ -415,6 +553,8 @@ def main():
         print(f'  wrote {arm9_path} ({len(final):#x} bytes)')
         print()
     else:
+        if taint_save:
+            sys.exit('arm9.bin not found — refusing to create an unmarked gameplay-patched ROM')
         print('WARNING: arm9.bin not found — skipping arm9 patches')
 
     # ── overlay_0001 ──────────────────────────────────────────────────────────
@@ -425,6 +565,7 @@ def main():
         dec  = overlay_decompress(ov1)
         apply_grow_actionhelp(dec)
         if sel('xp_mult'):       apply_xp_mult(dec, val('xp_mult'))
+        if sel('full_reserve_exp'): apply_full_reserve_exp(dec)
         if sel('scout_offense'): apply_scout_offense(dec)
         if sel('scout_penalty'): apply_scout_penalty(dec)
         comp = overlay_compress(bytes(dec))

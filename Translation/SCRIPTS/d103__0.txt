@@ -85,11 +85,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Voilà ce que tous les fans du Vrai Championnat des Dresseurs attendaient！{PAGE}{WAIT}{CLEAR}Les titans vont s'affronter au cours d'un spectaculaire combat amical！{PAGE}"
+SAY "{VOICE=07}Voilà ce que tous les fans du Vrai Championnat des Dresseurs attendaient！{WAIT}{CLEAR}Les titans vont s'affronter au cours d'un spectaculaire combat amical！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}{E321}{NAME} nous montrera-t-il ce qu'un vrai champion a dans le ventre？{PAGE}"
+SAY "{VOICE=07}{NAME} nous montrera-t-il ce qu'un vrai champion a dans le ventre？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -105,7 +105,7 @@ STORE 0x18 0x1 0x0 0x2 0x42700000
 SYS_14 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Allons-y！ ... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}Allons-y！ ... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 STORE 0x18 0x1 0x0 0x2 0x41a00000
@@ -165,7 +165,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}... Nous avons un vainqueur！!!{PAGE}"
+SAY "{VOICE=07}... Nous avons un vainqueur！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -236,7 +236,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}IMPOSSIBLE！ Je ne peux pas avoir ENCORE perdu face à cette tête de hérisson！{PAGE}"
+SAY "{VOICE=08}C'est... IMPOSSIBLE！ Moi, perdre en un seul tour！？ Non mais sérieusement！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -276,11 +276,11 @@ STORE 0x18 0x1 0x3f800000 0x0 0x40c00000
 SYS_A8 0x8 
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Cela dit, c'est pathétique de voir qu'il t'a fallu {E322} tours pour gagner.{PAGE}"
+SAY "{VOICE=08}Hein！？ C'est terminé！？ C'est une plaisanterie！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Mais Patience n'a pas dit son dernier mot. J'ai soif de vengeance, sache-le！"
+SAY "{VOICE=08}Et il ne t'a fallu que {E322} tours pour me battre！？ Je n'en reviens pas..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -309,7 +309,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43160000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}La prochaine fois, je ne perdrai pas.{BREAK}Tiens-toi prêt, monsieur le champion！"
+SAY "{VOICE=08}Mais Patience n'a pas dit son dernier mot. J'ai soif de vengeance, sache-le！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -358,7 +358,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}C'est pas vrai！ J'ai encore perdu！？{BREAK}Pourquoi ça finit toujours comme ça！{PAGE}"
+SAY "{VOICE=08}IMPOSSIBLE！ Je ne peux pas avoir ENCORE perdu face à cette tête de hérisson！"
 SYS_44 0x8 
 CMP_LE 0x18 0x2 0x42c60000 0x0 0x40c00000
 JMP_IFNOT 0xc L_18c8
@@ -401,11 +401,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43140000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}H-Hmpf！ Mais ce n'est pas fini.{BREAK}Tu n'as pas encore vu ma vraie force！{PAGE}"
+SAY "{VOICE=08}H-Hmpf！ Mais ce n'est pas fini.{BREAK}Tu n'as pas encore vu ma vraie force！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Allez, voici la récompense de cette fois.{BREAK}Prends-la, et sois-en reconnaissant."
+SAY "{VOICE=08}Méfie-toi, M. le champion toutes catégories！ Je me vengerai！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -434,7 +434,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43160000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}IMPOSSIBLE！ Je ne peux pas avoir ENCORE perdu face à cette tête de hérisson！{PAGE}"
+SAY "{VOICE=08}La prochaine fois, je ne perdrai pas.{BREAK}Tiens-toi prêt, monsieur le champion！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -483,7 +483,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Et il ne t'a fallu que {E322} tours pour me battre！? Je n'en reviens pas...{PAGE}"
+SAY "{VOICE=08}C'est pas vrai！ J'ai encore perdu！？{BREAK}Pourquoi ça finit toujours comme ça！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 CMP_LE 0x18 0x2 0x42c60000 0x0 0x40c00000
@@ -495,11 +495,11 @@ STORE 0x18 0x1 0x0 0x2 0x3f800000
 STORE 0x18 0x1 0x3f800000 0x0 0x40c00000
 SYS_A8 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Mmpf. Bon, je t'avais promis un combo spécial pour la synthèse, alors voilà...{PAGE}"
+SAY "{VOICE=08}Et il ne t'a fallu que {E322} tours pour me battre！？ Je n'en reviens pas..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Tu es prêt？ J'espère que tu vas prendre des notes. Ouvre bien tes oreilles...{PAGE}{WAIT}{CLEAR}Synthétise  et . Résultat garanti.{PAGE}"
+SAY "{VOICE=08}Tu dois être une sorte de monstre..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -533,11 +533,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43140000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Et n'oublie pas... je me vengerai！"
+SAY "{VOICE=08}Ce n'est pas fini！ Loin de là！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Hein！? C'est terminé！? C'est une plaisanterie！{PAGE}"
+SAY "{VOICE=08}Allez, voici la récompense de cette fois.{BREAK}Prends-la, et sois-en reconnaissant."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -627,7 +627,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43250000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}... Nous avons un vainqueur！!!{PAGE}"
+SAY "{VOICE=07}... Nous avons un vainqueur！！！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -651,7 +651,7 @@ SYS_8C 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Tout le monde est ébahi... notre champion a été vaincu！{PAGE}{WAIT}{CLEAR}Voilà un événement dont on se souviendra pendant des années！"
+SAY "{VOICE=07}Tout le monde est ébahi... notre champion a été vaincu！{WAIT}{CLEAR}Voilà un événement dont on se souviendra pendant des années！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -666,11 +666,11 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Finalement, ta victoire au Championnat des Dresseurs n'était qu'un coup de bol！{PAGE}"
+SAY "{VOICE=08}Finalement, ta victoire au Championnat des Dresseurs n'était qu'un coup de bol！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Au prochain Vrai Championnat des Dresseurs, je gagnerai. Tu verras！{PAGE}"
+SAY "{VOICE=08}Au prochain Vrai Championnat des Dresseurs, je gagnerai. Tu verras！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"

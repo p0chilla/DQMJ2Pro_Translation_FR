@@ -66,11 +66,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x43480000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}La tension monte alors que nous approchons de la finale du tournoi！{PAGE}"
+SAY "{VOICE=07}La tension monte alors que nous approchons de la finale du tournoi！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Voici les deux jeunes dresseurs de talent qui vont s'affronter en finale...{PAGE}"
+SAY "{VOICE=07}Voici les deux jeunes dresseurs de talent qui vont s'affronter en finale..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -117,7 +117,7 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41600000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}D'abord, l'étalon de la course, l'outsider du tournoi, le joker du jeu...{PAGE}{WAIT}{CLEAR}... l'énigmatique manœuvre de vaisseau, {NAME}！{PAGE}"
+SAY "{VOICE=07}D'abord, l'étalon de la course, l'outsider du tournoi, le joker du jeu...{WAIT}{CLEAR}... l'énigmatique manœuvre de vaisseau, {NAME}！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -163,7 +163,7 @@ SYS_18 0x8
 WAIT 0x10 0x2 0x41a00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Et face à lui, notre championne en titre... celle à qui rien ne semble résister...{PAGE}"
+SAY "{VOICE=07}Et face à lui, notre championne en titre... celle à qui rien ne semble résister..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x42780000
@@ -188,11 +188,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x43140000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Patience"
-SAY "{VOICE=08}Alors comme ça, tu es manœuvre dans ce vaisseau qui a mystérieusement disparu？{PAGE}"
+SAY "{VOICE=08}Alors comme ça, tu es manœuvre dans ce vaisseau qui a mystérieusement disparu？"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
-SAY "{VOICE=08}Dire qu'au départ, je devais voyager dans cette poubelle volante！{PAGE}{WAIT}{CLEAR}J'y ai échappé de justesse！ Je crois que je suis née sous une bonne étoile...{PAGE}"
+SAY "{VOICE=08}Dire qu'au départ, je devais voyager dans cette poubelle volante！{WAIT}{CLEAR}J'y ai échappé de justesse！ Je crois que je suis née sous une bonne étoile..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Patience"
@@ -218,7 +218,7 @@ SYS_8C 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Excusez-moi de vous interrompre, mais je dois rappeler les règles.{PAGE}"
+SAY "{VOICE=07}Excusez-moi de vous interrompre, mais je dois rappeler les règles."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x2 0x428e0000
@@ -229,15 +229,15 @@ STORE 0x18 0x1 0x3f800000 0x2 0x41f00000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x41f00000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Il s'agit d'un combat extrême en une seule manche, sans limite de temps.{PAGE}{WAIT}{CLEAR}Il ne peut y avoir qu'un vainqueur！{PAGE}"
+SAY "{VOICE=07}Il s'agit d'un combat extrême en une seule manche, sans limite de temps.{WAIT}{CLEAR}Il ne peut y avoir qu'un vainqueur！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}Remplaçants, fuite, dressage et objets sont interdits！{PAGE}"
+SAY "{VOICE=07}Remplaçants, fuite, dressage et objets sont interdits！"
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Arbitre"
-SAY "{VOICE=07}L'heure de la finale a sonné！ Voyons qui aura les faveurs de Dame Fortune.{PAGE}"
+SAY "{VOICE=07}L'heure de la finale a sonné！ Voyons qui aura les faveurs de Dame Fortune."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -263,7 +263,7 @@ SYS_8C 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Notre championne en titre gardera-t-elle sa couronne？{PAGE}"
+SAY "{VOICE=07}Notre championne en titre gardera-t-elle sa couronne？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -289,7 +289,7 @@ SYS_8C 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}Ou {NAME}, encore inconnu jusque-là, lui ravira-t-il son titre？{PAGE}"
+SAY "{VOICE=07}Ou {NAME}, encore inconnu jusque-là, lui ravira-t-il son titre？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -368,7 +368,7 @@ SYS_14 0x8
 WAIT 0x10 0x2 0x40a00000
 SYS_42 0x8 
 SETNAME "Arbitre"
-SAY "{VOICE=07}... À vos marques！ ... Prêts！ ... FRAPPEZ！!!"
+SAY "{VOICE=07}... À vos marques！ ... Prêts！ ... FRAPPEZ！！！"
 WAIT 0x10 0x2 0x41c80000
 STORE 0x18 0x1 0x0 0x2 0x42200000
 SYS_9C 0x8 

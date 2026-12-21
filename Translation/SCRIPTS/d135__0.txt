@@ -196,7 +196,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x40a00000
 SYS_17 0x8 
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
-SAY "{VOICE=08}Vous pensiez vous faire emmener à l'œil au championnat, hein？{PAGE}"
+SAY "{VOICE=08}Vous pensiez vous faire emmener à l'œil au championnat, hein？"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -225,7 +225,7 @@ STORE 0x18 0x1 0x0 0x0 0x0
 STORE 0x18 0x1 0x3f800000 0x2 0x42d40000
 SYS_18 0x8 
 SYS_42 0x8 
-SAY "{VOICE=08}Vous êtes le capitaine de ce tas de ferraille, n'est-ce pas？{PAGE}{WAIT}{CLEAR}J'insiste pour que vous vous débarrassiez de ce clandestin crasseux sur-le-champ！"
+SAY "{VOICE=08}Vous êtes le capitaine de ce tas de ferraille, n'est-ce pas？{WAIT}{CLEAR}J'insiste pour que vous vous débarrassiez de ce clandestin crasseux sur-le-champ！"
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -238,11 +238,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Hé-ho！ Doucement！ Ne nous emballons pas.{PAGE}"
+SAY "{VOICE=07}Hé-ho！ Doucement！ Ne nous emballons pas."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Allons, vous êtes vous-même une dresseuse, Mademoiselle Fleurdelys.{PAGE}{WAIT}{CLEAR}Vous pouvez comprendre ce qui motive ce jeune homme.{PAGE}"
+SAY "{VOICE=07}Allons, vous êtes vous-même une dresseuse, Mademoiselle Fleurdelys.{WAIT}{CLEAR}Vous pouvez comprendre ce qui motive ce jeune homme."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 STORE 0x18 0x1 0x0 0x0 0x0
@@ -315,7 +315,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42d00000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Félicie Fleurdelys"
-SAY "{VOICE=08}Capitaine, vous avez dû remarquer que je suis une femme distinguée.{PAGE}{WAIT}{CLEAR}Je n'ai aucune idée de ce qui peut passer par la tête de ce clandestin crasseux."
+SAY "{VOICE=08}Capitaine, vous avez dû remarquer que je suis une femme distinguée.{WAIT}{CLEAR}Je n'ai aucune idée de ce qui peut passer par la tête de ce clandestin crasseux."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -328,11 +328,11 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Écoutez, je ne vous dis pas qu'il va s'en sortir comme ça.{PAGE}{WAIT}{CLEAR}Embarquer clandestinement est une infraction sérieuse à mon code.{PAGE}"
+SAY "{VOICE=07}Écoutez, je ne vous dis pas qu'il va s'en sortir comme ça.{WAIT}{CLEAR}Embarquer clandestinement est une infraction sérieuse à mon code."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Voilà ce que j'ai décidé...{PAGE}"
+SAY "{VOICE=07}Voilà ce que j'ai décidé..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -402,7 +402,7 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41200000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Je vous annonce que nous avons un nouveau membre d'équipage à bord.{PAGE}{WAIT}{CLEAR}Notre jeune ami clandestin va payer son billet en travaillant comme manœuvre.{PAGE}"
+SAY "{VOICE=07}Je vous annonce que nous avons un nouveau membre d'équipage à bord.{WAIT}{CLEAR}Notre jeune ami clandestin va payer son billet en travaillant comme manœuvre."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
@@ -461,7 +461,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42d40000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Félicie Fleurdelys"
-SAY "{VOICE=08}Mmpf. Eh bien, je reste convaincue que vous auriez dû vous en débarrasser...{PAGE}"
+SAY "{VOICE=08}Mmpf. Eh bien, je reste convaincue que vous auriez dû vous en débarrasser..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Félicie Fleurdelys"
@@ -587,11 +587,11 @@ SYS_02 0x8
 WAIT 0x10 0x2 0x41f00000
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Très bien, le bleu...{PAGE}"
+SAY "{VOICE=07}Très bien, le bleu..."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Attends un peu！ Tu travailles pour moi, mais je ne connais pas ton nom...{PAGE}"
+SAY "{VOICE=07}Attends un peu！ Tu travailles pour moi, mais je ne connais pas ton nom..."
 SYS_44 0x8 
 SYS_43 0x8 
 WAIT 0x10 0x2 0x41200000
@@ -605,7 +605,7 @@ STORE 0x18 0x1 0x3f800000 0x2 0x42700000
 SYS_18 0x8 
 SYS_42 0x8 
 SETNAME "Capitaine Eliès Hoess"
-SAY "{VOICE=07}Hein？ {E321}{NAME}？{BREAK}Hum. Je préfère \"le bleu\".{PAGE}"
+SAY "{VOICE=07}Hein？ {E321}{NAME}？{BREAK}Hum. Je préfère \"le bleu\"."
 SYS_44 0x8 
 WAIT 0x10 0x2 0x41200000
 SETNAME "Capitaine Eliès Hoess"
