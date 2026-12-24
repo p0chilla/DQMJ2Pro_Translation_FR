@@ -20,6 +20,7 @@ class ProRandomizerConfig:
     level_up_mode: str = "none"  # none, swap, random
     level_up_variance: int = 110
     skill_points_mode: str = "none"  # none, swap, random
+    randomize_skillsets: bool = False
     randomize_generic_synthesis: bool = False
     settings_summary: str = ""
 
@@ -64,50 +65,28 @@ def _append_spoiler(path: Path, text: str) -> None:
     else:
         _write_spoiler(path, text)
 
-def _norm_name(name: str) -> str:
-    return (
-        name.strip()
-        .lower()
-        .replace("’", "'")
-        .replace(" ", "")
-        .replace("-", "")
-    )
+def _load_monster_catalog(data_dir: Path) -> dict[int, dict[str, str]]:
+    """Rang, famille et taille de chaque monstre, lus dans la table du jeu (EnmyKindTbl.bin).
 
+    Ne dépend d'aucun nom de monstre, donc fonctionne quelle que soit la langue.
+    Octet 4 : rang (4 bits bas), famille (4 bits hauts) ; octet 5 : croissance et taille.
+    """
+    raw = (Path(data_dir) / "EnmyKindTbl.bin").read_bytes()
+    header_size, record_size = 8, 100
+    count = int.from_bytes(raw[4:8], "little")
+    if raw[:3] != b"EKT" or len(raw) != header_size + count * record_size:
+        raise ValueError("EnmyKindTbl.bin has an unexpected layout")
 
-def _load_monster_catalog(repo: Path) -> dict[int, dict[str, str]]:
-    """Load J2P catalog metadata keyed by monster ID."""
-    import csv
-
-    db_path = Path(__file__).resolve().parent / "monster_database.csv"
-    names_path = repo / "Translation" / "STRINGS" / "msg_monstername.txt"
-
-    if not db_path.is_file() or not names_path.is_file():
-        return {}
-
-    name_to_id = {}
-    for monster_id, line in enumerate(names_path.read_text(encoding="utf-8", errors="replace").splitlines()):
-        name = line.strip()
-        if name:
-            name_to_id[_norm_name(name)] = monster_id
+    ranks = {1: "F", 2: "E", 3: "D", 4: "C", 5: "B", 6: "A", 7: "S", 8: "SS", 9: "SS"}
+    families = {1: "slime", 2: "dragon", 3: "nature", 4: "beast", 5: "material", 6: "demon", 7: "zombie", 8: "???"}
 
     catalog = {}
-    with db_path.open("r", encoding="utf-8-sig", errors="replace", newline="") as f:
-        for row in csv.DictReader(f):
-            name = (row.get("Monster (Eng)") or "").strip()
-            monster_id = name_to_id.get(_norm_name(name))
-            if not monster_id:
-                continue
-
-            family = (row.get("Family") or "").strip()
-            if family in ("？？？系", "???系"):
-                family = "???"
-
-            catalog[monster_id] = {
-                "rank": (row.get("Rank") or "").strip().upper(),
-                "family": family.lower(),
-                "size": (row.get("Sz.") or "").strip(),
-            }
-
+    for monster_id in range(1, count):
+        off = header_size + monster_id * record_size
+        rank = ranks.get(raw[off + 4] & 0x0F)
+        family = families.get(raw[off + 4] >> 4)
+        if rank and family:
+            catalog[monster_id] = {"rank": rank, "family": family, "size": str((raw[off + 5] & 0x0F) // 3 + 1)}
     return catalog
 
 
@@ -187,7 +166,7 @@ def randomize_battle_monsters(data_dir: Path, output_dir: Path, repo: Path, conf
     ]
 
     monster_names = _load_monster_names(repo)
-    monster_catalog = _load_monster_catalog(repo)
+    monster_catalog = _load_monster_catalog(data_dir)
 
     valid_indices = []
     for i, entry in enumerate(entries):
@@ -583,6 +562,70 @@ def randomize_skill_points(data_dir: Path, output_dir: Path, config: ProRandomiz
             _write_spoiler(spoiler, f"Level {i}: {points} skill points\n")
 
 
+def randomize_skillsets(data_dir: Path, output_dir: Path, config: ProRandomizerConfig, log=print):
+    """Shuffle complete three-record skillset families while preserving Pro's extra record."""
+    path = data_dir / "SkillTbl.bin"
+    if not path.is_file():
+        raise FileNotFoundError(path)
+
+    data = path.read_bytes()
+    header_size = 8
+    record_size = 60
+    records_per_group = 3
+    group_size = record_size * records_per_group
+
+    if len(data) < header_size or data[:4] != b"SKIL":
+        raise ValueError("SkillTbl.bin has an unexpected header")
+
+    record_count = int.from_bytes(data[4:8], "little")
+    body = data[header_size:]
+    if len(body) != record_count * record_size:
+        raise ValueError(
+            f"SkillTbl.bin unexpected size: header says {record_count} records, "
+            f"body contains {len(body)} bytes"
+        )
+
+    complete_group_count = record_count // records_per_group
+    grouped_size = complete_group_count * group_size
+    groups = [
+        body[i * group_size:(i + 1) * group_size]
+        for i in range(complete_group_count)
+    ]
+    shuffled_order = list(range(complete_group_count))
+    random.shuffle(shuffled_order)
+    preserved_tail = body[grouped_size:]
+
+    path.write_bytes(
+        data[:header_size]
+        + b"".join(groups[source] for source in shuffled_order)
+        + preserved_tail
+    )
+    trailing_records = record_count % records_per_group
+    log(
+        f"Randomized SkillTbl.bin: {complete_group_count} three-record skillset groups shuffled; "
+        f"{trailing_records} trailing Pro record preserved"
+    )
+
+    if config.generate_spoiler:
+        output_dir.mkdir(parents=True, exist_ok=True)
+        spoiler = output_dir / f"randomizer_spoiler_{config.seed}.txt"
+        mappings = [
+            f"Skillset group {target + 1:02d} <- group {source + 1:02d}"
+            for target, source in enumerate(shuffled_order)
+        ]
+        _append_spoiler(
+            spoiler,
+            "\n".join([
+                "--- Skillset Randomisation ---",
+                f"Three-record skillset groups shuffled: {complete_group_count}",
+                f"Trailing Pro records preserved: {trailing_records}",
+                "",
+                *mappings,
+            ]) + "\n",
+        )
+        log(f"Spoiler file: {spoiler}")
+
+
 def run_pro_randomizer(pro_rom: Path, output_dir: Path, repo: Path, config: ProRandomizerConfig, log=print):
     pro_rom = Path(pro_rom)
     data_dir = pro_rom / "data_dir"
@@ -623,6 +666,10 @@ def run_pro_randomizer(pro_rom: Path, output_dir: Path, repo: Path, config: ProR
 
     if config.skill_points_mode != "none":
         randomize_skill_points(data_dir, Path(output_dir), config, log=log)
+        did_anything = True
+
+    if config.randomize_skillsets:
+        randomize_skillsets(data_dir, Path(output_dir), config, log=log)
         did_anything = True
 
     if not did_anything:

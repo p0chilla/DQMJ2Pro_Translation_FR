@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 import argparse
 import atexit
+import csv
 import os
 import importlib.util
 import shutil
+import struct
 import subprocess
 import sys
 from pathlib import Path
@@ -218,9 +220,11 @@ def build_randomizer_settings_summary(args):
         'Options du patch :',
         '- Anti-piratage : on',
         f"- Nouvelles recettes de synthèse : {'on' if args.new_synths else 'off'}",
+        f"- Objets impossibles à obtenir (boutique de Pipit) : {'on' if args.postgame_pipit_vendor_items else 'off'}",
         f"- Suffixes de monstres X/XY : {'on' if args.xvariant_suffix else 'off'}",
         f"- Icônes de genre : {'on' if args.gender_icons else 'off'}",
         f"- Multiplicateur d'expérience : {'on' if bool(args.xp_mult) else 'off'}",
+        f"- EXP complète pour les remplaçants et l'enclos : {'on' if args.full_reserve_exp else 'off'}",
         f"- Bonus d'attaque au dressage : {'on' if args.scout_offense else 'off'}",
         f"- Modif. des malus de dressage : {'on' if args.scout_penalty else 'off'}",
         f"- Modif. des niveaux de synthèse : {'on' if args.synthesis_level else 'off'}",
@@ -236,6 +240,7 @@ def build_randomizer_settings_summary(args):
         f"- Mode d'exp. de niveau : {args.randomizer_level_up}",
         f"- Variance de l'exp. de niveau : {args.randomizer_level_up_variance}",
         f"- Mode points de compétence : {args.randomizer_skill_points}",
+        f"- Sets de compétences : {'on' if args.randomizer_skillsets else 'off'}",
         f"- Synthèse générique : {'on' if args.randomizer_generic_synthesis else 'off'}",
         f"- Rangs exclus : {args.randomizer_rank_excludes or 'none'}",
         f"- Familles exclues : {args.randomizer_family_excludes or 'none'}",
@@ -246,6 +251,49 @@ def build_randomizer_settings_summary(args):
 
     return "\n".join(lines)
 
+def apply_postgame_pipit_vendor_items(repo, pro_rom):
+    """Met en vente à la boutique de l'île Pipit (après le boss final) les objets
+    réservés à l'origine au tournoi Wi-Fi."""
+    csv_path = Path(repo) / 'Database' / 'postgame_pipit_vendor_items.csv'
+    store_path = Path(pro_rom) / 'data_dir' / 'StoreTbl_B.bin'
+
+    if not csv_path.is_file():
+        raise SystemExit(f"Liste des objets de la boutique de Pipit introuvable : {csv_path}")
+    if not store_path.is_file():
+        raise SystemExit(f"StoreTbl_B.bin introuvable : {store_path}")
+
+    data = bytearray(store_path.read_bytes())
+    if data[:4] != b'STRE':
+        raise SystemExit(f"En-tête inattendu dans {store_path}")
+    count = struct.unpack_from('<I', data, 4)[0]
+
+    with csv_path.open(newline='', encoding='utf-8-sig') as f:
+        rows = list(csv.DictReader(f))
+
+    changed = 0
+    for row in rows:
+        item_id = int(row['ID'], 0)
+        if not 0 <= item_id < count:
+            raise SystemExit(f"Numéro d'objet hors limites : {item_id}")
+        off = 8 + item_id * 4
+        old = struct.unpack_from('<HBB', data, off)
+        new = (int(row['Rank'], 0), int(row['ForSale'], 0), 0)
+        struct.pack_into('<HBB', data, off, *new)
+        if old != new:
+            changed += 1
+            print(f"  objet {item_id:>3} {row.get('Name', '')} : {old[0]},{old[1]} -> {new[0]},{new[1]}")
+
+    store_path.write_bytes(data)
+    print(f"  {changed} entrées de StoreTbl_B modifiées")
+
+
+def ensure_blz(repo):
+    """Le dépôt fournit blz_win.exe ; les outils cherchent Pro_Tools/blz.exe."""
+    tools = Path(repo) / 'Pro_Tools'
+    if sys.platform.startswith('win') and not (tools / 'blz.exe').exists() and (tools / 'blz_win.exe').exists():
+        shutil.copy2(tools / 'blz_win.exe', tools / 'blz.exe')
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Moteur de patch de l'interface DQMJ2P")
     ap.add_argument("--rom", required=True)
@@ -255,8 +303,10 @@ def main(argv=None):
     ap.add_argument("--repo", default="AUTO")
 
     ap.add_argument("--new-synths", action="store_true")
+    ap.add_argument("--postgame-pipit-vendor-items", action="store_true")
     ap.add_argument("--anti-piracy", action="store_true")
     ap.add_argument("--xp-mult", type=float, default=None)
+    ap.add_argument("--full-reserve-exp", action="store_true")
     ap.add_argument("--xvariant-suffix", action="store_true")
     ap.add_argument("--gender-icons", action="store_true")
     ap.add_argument("--scout-offense", action="store_true")
@@ -264,6 +314,8 @@ def main(argv=None):
     ap.add_argument("--synthesis-level", type=int, default=None)
     ap.add_argument("--synthesis-polarity", action="store_true")
 
+    # Envoyé par l'interface quand le randomiseur est activé ; chaque module a sa propre option.
+    ap.add_argument("--randomizer-enabled", action="store_true")
     ap.add_argument("--randomizer-monsters", action="store_true")
     ap.add_argument("--randomizer-seed", type=int, default=0)
     ap.add_argument("--randomizer-spoiler", action="store_true")
@@ -275,6 +327,7 @@ def main(argv=None):
     ap.add_argument("--randomizer-level-up", choices=["none", "swap", "random"], default="none")
     ap.add_argument("--randomizer-level-up-variance", type=int, default=110)
     ap.add_argument("--randomizer-skill-points", choices=["none", "swap", "random"], default="none")
+    ap.add_argument("--randomizer-skillsets", action="store_true")
     ap.add_argument("--randomizer-generic-synthesis", action="store_true")
     ap.add_argument("--randomizer-rank-excludes", default="")
     ap.add_argument("--randomizer-family-excludes", default="")
@@ -307,6 +360,7 @@ def main(argv=None):
 
     atexit.register(_cleanup_work)
 
+    ensure_blz(repo)
     sys.path.insert(0, str(repo / 'Pro_Tools'))
 
     import msgtool
@@ -318,6 +372,7 @@ def main(argv=None):
         apply_grow_msg_pool,
         apply_grow_actionhelp,
         apply_xp_mult,
+        apply_full_reserve_exp,
         apply_xvariant_suffix,
         apply_gender_icons,
         apply_scout_offense,
@@ -397,6 +452,8 @@ def main(argv=None):
     # apply_grow_actionhelp(dec)
     if args.xp_mult is not None:
         apply_xp_mult(dec, args.xp_mult)
+    if args.full_reserve_exp:
+        apply_full_reserve_exp(dec)
 
     if args.scout_offense:
         apply_scout_offense(dec)
@@ -466,11 +523,16 @@ def main(argv=None):
             "--type", "4g",
         ])
 
+    if args.postgame_pipit_vendor_items:
+        print('Ajout des objets impossibles à obtenir à la boutique de Pipit...')
+        apply_postgame_pipit_vendor_items(repo, pro_rom)
+
     if (
         args.randomizer_monsters
         or args.randomizer_xp
         or args.randomizer_level_up != "none"
         or args.randomizer_skill_points != "none"
+        or args.randomizer_skillsets
         or args.randomizer_generic_synthesis
     ):
         sys.path.insert(0, str(root))
@@ -488,6 +550,7 @@ def main(argv=None):
             level_up_mode=args.randomizer_level_up,
             level_up_variance=args.randomizer_level_up_variance,
             skill_points_mode=args.randomizer_skill_points,
+            randomize_skillsets=args.randomizer_skillsets,
             randomize_generic_synthesis=args.randomizer_generic_synthesis,
             rank_excludes=_csv_set(args.randomizer_rank_excludes),
             family_excludes=_csv_set(args.randomizer_family_excludes),

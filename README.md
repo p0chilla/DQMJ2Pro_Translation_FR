@@ -3,14 +3,11 @@
 Traduction française intégrale de *Dragon Quest Monsters: Joker 2 Professional*
 (Nintendo DS, 2011), jamais sorti hors du Japon.
 
-<img src="./Database/credits.png" width="700">
-
 Ce dépôt est un fork du projet [DQMJ2 Professional Translation](https://github.com/saneezore07/DQMJ2Pro_Translation)
 de **Ceris White** et de son équipe, qui a rendu le jeu modifiable et l'a traduit
 en anglais après quinze ans de blocage technique. Nous en reprenons l'outillage
 et le patcheur pour proposer une version **française**.
 
-<img src="./Database/GUI_Patcher/gui.png" width="300">
 ---
 
 ## Fonctionnalités
@@ -19,14 +16,18 @@ et le patcheur pour proposer une version **française**.
   français (terminologie officielle Square Enix, voir plus bas).
 - **Nouvelles recettes de synthèse** pour des monstres présents dans les fichiers
   du jeu mais normalement inobtenables (exclusifs à des évènements Wi-Fi fermés).
-- **Interface de patch** conviviale : sélectionnez votre ROM, cochez vos options,
+- **Écran de démarrage en français** (crédits et remerciements).
+- **Objets exclusifs au Wi-Fi** en vente à la boutique de l'île Pipit, une fois le
+  boss final vaincu.
+- **Interface de patch** interactive : sélectionnez votre ROM, cochez vos options,
   patchez.
 - **Patch anti-piracy appliqué automatiquement** par le patcheur : jouable sur
   console réelle (DS / 3DS) sans aucune manipulation supplémentaire.
-- **Options de confort** facultatives : multiplicateur d'XP, niveau minimum de
-  synthèse, assouplissement des conditions de dressage.
-- **Randomiseur** avec filtrage par rang, famille et taille, XP aléatoire et
-  options de challenge.
+- **Options de confort** facultatives : multiplicateur d'XP, XP complète pour les
+  remplaçants et l'enclos, niveau minimum et polarité de synthèse, assouplissement
+  des conditions de dressage.
+- **Randomiseur** avec filtrage par rang, famille et taille, XP, recettes et
+  sets de compétences aléatoires, et options de challenge.
 
 ### La terminologie officielle Square Enix
 
@@ -40,29 +41,26 @@ exactement de même avec la traduction officielle anglaise.)
 
 ---
 
-## Bases de données (référence)
-
-Tableaux consultables, générés en **mappant** chaque terme vers la terminologie
-officielle française du jeu (donc cohérents avec ce que vous voyez à l'écran) :
-
-- Recettes de [synthèse](traduction_fr/Database_FR/synthesis_database.csv)
-- [Stats et traits](traduction_fr/Database_FR/monster_database.csv) des monstres
-- [Résistances](traduction_fr/Database_FR/monster_resistance_database.csv) élémentaires et de statut
-
----
-
-## Installation (à préciser)
+## Installation
 
 1. Procurez-vous **votre propre ROM japonaise** de *Joker 2 Professional*
    (fichier `.nds`, environ 256 Mo). **Aucune ROM n'est distribuée ici**, ni avant
    ni après patch.
-2. Lancez le patcheur (`DQMJ2PPatcher-FR.exe`), sélectionnez votre ROM, choisissez
-   vos options, patchez. **La traduction, le patch mémoire (arm9) et l'anti-piracy
-   sont appliqués automatiquement.**
-3. Jouez sur émulateur en **mode DS** (et non DSi) - melonDS ou DeSmuME - ou sur
+2. Téléchargez **`DQMJ2PPatcher-FR.exe`** depuis la dernière
+   [release](https://github.com/p0chilla/DQMJ2Pro_Translation_FR/releases)
+   (Windows, rien d'autre à installer). L'exe n'étant pas signé, Windows peut
+   afficher un avertissement au premier lancement.
+3. Lancez le patcheur, sélectionnez votre ROM, choisissez vos options, patchez.
+   **La traduction, les images, le patch mémoire (arm9) et l'anti-piracy sont
+   appliqués automatiquement.**
+4. Jouez sur émulateur en **mode DS** (et non DSi) - melonDS ou DeSmuME - ou sur
    une vraie DS / 3DS (custom firmware requis pour la 3DS).
 
-Le guide joueur détaille la procédure pas à pas.
+Pour lancer le patcheur depuis les sources (Windows, Python 3.10 ou plus récent) :
+
+```
+python Database/GUI_Patcher/GUI/patcher_gui.py
+```
 
 ---
 
@@ -78,7 +76,9 @@ Le guide joueur détaille la procédure pas à pas.
 - **Renommer un monstre** dont le nom d'origine dépasse 13 caractères provoque un
   défaut d'affichage du clavier tactile. C'est purement visuel, la saisie
   fonctionne.
-
+- En cas de nom de joueur trop long, certaines **boîtes de dialogue** peuvent dépasser
+  de l'écran. Cela est dû au limitations techniques mais cela n'apparait que très
+  rarement au cours du jeu.
 ---
 
 ## Crédits
